@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d9789b">
+  <title>PHUMA UNAH | Preparación</title>
+  <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-view="inicio">
+      <span class="brand-mark">P</span>
+      <span>PHUMA<span class="brand-light"> UNAH</span><small>Tu espacio de preparación</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="mainNav">
+      <button class="nav-link active" data-view="inicio">Inicio</button>
+      <button class="nav-link" data-view="estudiar">Estudiar</button>
+      <button class="nav-link" data-view="elementos">Elementos químicos</button>
+      <button class="nav-link" data-view="simulacro">Simulacro</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="view active" id="inicio">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">PREPÁRATE A TU RITMO</span>
+          <h1>¡Tu próxima meta<br><em>comienza aquí!</em></h1>
+          <p>Un espacio para repasar, aprender y practicar para la Prueba PHUMA de la UNAH.</p>
+          <button class="btn btn-primary" data-go="estudiar">Comenzar a estudiar <span>→</span></button>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+          <div class="book-emoji">📚</div><span class="sparkle s1">✦</span><span class="sparkle s2">✧</span>
+          <div class="art-note">Paso a paso<br><b>¡Tú puedes amor, confío en ti!</b></div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div><span class="eyebrow">TU ESPACIO DE ESTUDIO</span><h2>¿Qué quieres hacer hoy?</h2></div>
+        <span class="soft-pill">Material ampliado</span>
+      </div>
+      <div class="feature-grid">
+        <button class="feature-card" data-go="estudiar"><span class="feature-icon pink-icon">✎</span><span class="feature-title">Repasar preguntas</span><span class="feature-desc">Lee las preguntas y descubre sus respuestas.</span><span class="card-arrow">Explorar →</span></button>
+        <button class="feature-card" data-go="elementos"><span class="feature-icon beige-icon">⚗</span><span class="feature-title">Elementos químicos</span><span class="feature-desc">Practica los nombres y símbolos de los elementos.</span><span class="card-arrow">Explorar →</span></button>
+        <button class="feature-card" data-go="simulacro"><span class="feature-icon white-icon">✓</span><span class="feature-title">Hacer un simulacro</span><span class="feature-desc">Responde preguntas aleatorias y revisa tu resultado.</span><span class="card-arrow">Comenzar →</span></button>
+      </div>
+      <div class="welcome-strip"><span>🌷</span><p><b>Mateo 11:28</b><br>Vamos amor, tú puedes, tú serás mi doctora, así que con calma y un pasito a la vez.</p></div>
+    </section>
+
+    <section class="view" id="estudiar">
+      <div class="page-heading"><span class="eyebrow">MATERIAL DE ESTUDIO</span><h1>Preguntas y respuestas</h1><p>Preguntas organizadas por materia para preparar la PHUMA.</p></div>
+      <div class="study-layout">
+        <aside class="subject-list">
+          <button class="subject active" data-subject="Historia de Honduras">Historia de Honduras <span>6</span></button>
+          <button class="subject" data-subject="Historia Universal">Historia Universal <span>1</span></button>
+          <button class="subject" data-subject="Geografía">Geografía <span>1</span></button>
+          <button class="subject" data-subject="Educación Cívica">Educación Cívica <span>2</span></button>
+          <button class="subject" data-subject="Sociología">Sociología <span>1</span></button>
+          <button class="subject" data-subject="Filosofía">Filosofía <span>1</span></button>
+          <button class="subject" data-subject="Antropología">Antropología <span>1</span></button>
+          <button class="subject" data-subject="Días relevantes de Honduras">Días relevantes de Honduras <span>30</span></button>
+        </aside>
+        <div class="question-area" id="questionArea"></div>
+      </div>
+    </section>
+
+    <section class="view" id="elementos">
+      <div class="page-heading"><span class="eyebrow">REPASO DE QUÍMICA</span><h1>Elementos químicos</h1><p>Aprende los nombres y símbolos incluidos en la tabla que compartiste.</p></div>
+      <div class="element-tools"><input id="elementSearch" type="search" placeholder="Buscar elemento o símbolo..."><span id="elementCount">40 elementos</span></div>
+      <div class="element-grid" id="elementGrid"></div>
+    </section>
+
+    <section class="view" id="simulacro">
+      <div class="page-heading"><span class="eyebrow">PON A PRUEBA LO QUE SABES</span><h1>Mini simulacro</h1><p>Una práctica corta con preguntas de los documentos disponibles.</p></div>
+      <div class="quiz-card" id="quizCard">
+        <div class="quiz-intro"><div class="quiz-symbol">✿</div><h2>¿Lista para practicar?</h2><p>Elige cuántas preguntas quieres responder. Al terminar podrás revisar tu resultado.</p><div class="quiz-count"><label for="quizCount">Cantidad de preguntas</label><select id="quizCount"><option value="5">5 preguntas</option><option value="10">10 preguntas</option><option value="25">25 preguntas</option><option value="50">50 preguntas</option><option value="100">100 preguntas</option><option value="all">Todas las preguntas</option></select></div><button class="btn btn-primary" id="startQuiz">Iniciar simulacro <span>→</span></button></div>
+      </div>
+    </section>
+  </main>
+  <footer><span class="footer-mark">P</span><span>PHUMA UNAH · Página de prueba</span><span>Hecho para aprender con calma ♡</span></footer>
+  <script src="JS/script.js"></script>
+</body>
+</html>
