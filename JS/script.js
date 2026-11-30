@@ -1,86 +1,3335 @@
 const preguntas = [
- {materia:"Historia de Honduras",n:1,p:"¿A qué le podemos denominar Historia de Honduras?",r:"A los diferentes hechos a lo largo del tiempo desde su conquista o descubrimiento hasta la actualidad."},
- {materia:"Historia de Honduras",n:2,p:"¿Cuándo y cómo se dio la independencia de Honduras?",r:"El 15 de septiembre de 1821, cuando las provincias de Centroamérica declararon su independencia de España de forma pacífica."},
- {materia:"Historia de Honduras",n:3,p:"¿A qué se refiere la federación centroamericana?",r:"Fue la unión política de Guatemala, El Salvador, Honduras, Nicaragua y Costa Rica entre 1824 y 1839."},
- {materia:"Historia de Honduras",n:4,p:"¿Qué se denomina enclave bananero?",r:"Modelo de dominación económica y territorial en el que empresas extranjeras, principalmente estadounidenses, controlaban la producción y exportación de banano en países de América Latina."},
- {materia:"Historia de Honduras",n:5,p:"¿Qué situación política estuvo relacionada al enclave bananero?",r:"Las compañías bananeras tuvieron gran influencia en las decisiones políticas y económicas del país. En este tiempo se dio la Huelga Bananera de 1954."},
- {materia:"Historia de Honduras",n:6,p:"¿Cómo era Honduras en la mitad del siglo XX?",r:"Era un país principalmente agrícola, con crecimiento de la industria bananera, gobiernos militares, dependencia de productos primarios e inestabilidad política."},
- {materia:"Historia Universal",n:9,p:"¿Qué y cuáles son las civilizaciones antiguas?",r:"Fueron las primeras grandes sociedades organizadas. Entre ellas están Mesopotamia, Egipto, India, China, Grecia y Roma."},
- {materia:"Geografía",n:14,p:"¿Qué son los husos horarios?",r:"Son las 24 zonas horarias imaginarias de 15° en que se divide la Tierra para calcular la hora tomando como base el Meridiano de Greenwich. UTC significa Tiempo Universal Coordinado."},
- {materia:"Educación Cívica",n:15,p:"¿Qué es la Constitución de la República?",r:"Es el documento jurídico fundamental de un país. En ella se establecen los derechos y deberes de los ciudadanos. Define a Honduras como un Estado de derecho, libre, soberano e independiente."},
- {materia:"Educación Cívica",n:16,p:"¿Qué son los derechos humanos?",r:"Son derechos y libertades que pertenecen a todas las personas por el hecho de ser humanas."},
- {materia:"Sociología",n:17,p:"¿Qué es la sociología?",r:"Es la ciencia que estudia la sociedad y las relaciones entre las personas."},
- {materia:"Filosofía",n:21,p:"¿Qué es la filosofía?",r:"Es el estudio que busca entender la realidad, el conocimiento, la existencia y el comportamiento humano por medio de la razón y la reflexión."},
- {materia:"Antropología",n:25,p:"¿Qué es la antropología?",r:"Es una ciencia que estudia a la humanidad, sus culturas y sociedades."}
+    {
+        materia: "Historia de Honduras",
+        n: 1,
+        p: "¿A qué le podemos denominar Historia de Honduras?",
+        r: "A los diferentes hechos a lo largo del tiempo desde su conquista o descubrimiento hasta la actualidad."
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 2,
+        p: "¿Cuándo y cómo se dio la independencia de Honduras?",
+        r: "El 15 de septiembre de 1821, cuando las provincias de Centroamérica declararon su independencia de España de forma pacífica."
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 3,
+        p: "¿A qué se refiere la federación centroamericana?",
+        r: "Fue la unión política de Guatemala, El Salvador, Honduras, Nicaragua y Costa Rica entre 1824 y 1839."
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 4,
+        p: "¿Qué se denomina enclave bananero?",
+        r: "Modelo de dominación económica y territorial en el que empresas extranjeras, principalmente estadounidenses, controlaban la producción y exportación de banano en países de América Latina."
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 5,
+        p: "¿Qué situación política estuvo relacionada al enclave bananero?",
+        r: "Las compañías bananeras tuvieron gran influencia en las decisiones políticas y económicas del país. En este tiempo se dio la Huelga Bananera de 1954."
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 6,
+        p: "¿Cómo era Honduras en la mitad del siglo XX?",
+        r: "Era un país principalmente agrícola, con crecimiento de la industria bananera, gobiernos militares, dependencia de productos primarios e inestabilidad política."
+    },
+    {
+        materia: "Historia Universal",
+        n: 9,
+        p: "¿Qué y cuáles son las civilizaciones antiguas?",
+        r: "Fueron las primeras grandes sociedades organizadas. Entre ellas están Mesopotamia, Egipto, India, China, Grecia y Roma."
+    },
+    {
+        materia: "Geografía",
+        n: 14,
+        p: "¿Qué son los husos horarios?",
+        r: "Son las 24 zonas horarias imaginarias de 15° en que se divide la Tierra para calcular la hora tomando como base el Meridiano de Greenwich. UTC significa Tiempo Universal Coordinado."
+    },
+    {
+        materia: "Educación Cívica",
+        n: 15,
+        p: "¿Qué es la Constitución de la República?",
+        r: "Es el documento jurídico fundamental de un país. En ella se establecen los derechos y deberes de los ciudadanos. Define a Honduras como un Estado de derecho, libre, soberano e independiente."
+    },
+    {
+        materia: "Educación Cívica",
+        n: 16,
+        p: "¿Qué son los derechos humanos?",
+        r: "Son derechos y libertades que pertenecen a todas las personas por el hecho de ser humanas."
+    },
+    {
+        materia: "Sociología",
+        n: 17,
+        p: "¿Qué es la sociología?",
+        r: "Es la ciencia que estudia la sociedad y las relaciones entre las personas."
+    },
+    {
+        materia: "Filosofía",
+        n: 21,
+        p: "¿Qué es la filosofía?",
+        r: "Es el estudio que busca entender la realidad, el conocimiento, la existencia y el comportamiento humano por medio de la razón y la reflexión."
+    },
+    {
+        materia: "Antropología",
+        n: 25,
+        p: "¿Qué es la antropología?",
+        r: "Es una ciencia que estudia a la humanidad, sus culturas y sociedades."
+    }
 ];
-const diasHonduras = [["¿En qué fecha se celebra el Día del Árbol en Honduras?", ["22 de abril", "30 de mayo", "5 de junio", "15 de septiembre"], 1], ["¿Cuándo se celebra la Independencia de Honduras?", ["15 de septiembre", "1 de septiembre", "3 de octubre", "12 de octubre"], 0], ["¿Qué se celebra el 1 de septiembre?", ["Día del Maestro", "Día del Árbol", "Día de la Bandera Nacional", "Día del Niño"], 2], ["¿Qué se conmemora el 10 de septiembre?", ["Día del Estudiante", "Día del Niño", "Día del Profesor", "Día del Padre"], 1], ["¿Qué se conmemora el 14 de septiembre en Honduras?", ["Día del Maestro", "Día de la Bandera", "Día cívico en honor a Francisco Morazán", "Día de la Independencia"], 2], ["¿Qué se celebra el 20 de julio?", ["Día del Indio Lempira", "Día del Árbol", "Día del Trabajador", "Día del Padre"], 0], ["¿En qué fecha se celebra el Día del Maestro Hondureño?", ["17 de septiembre", "14 de abril", "30 de mayo", "3 de octubre"], 0], ["¿Qué se celebra el 17 de septiembre?", ["Día del agua", "Día del Maestro", "Día del Estudiante", "Día del Árbol"], 1], ["¿Qué se celebra el 1 de mayo?", ["Día del Padre", "Día del Trabajador", "Día de la Madre", "Día del Estudiante"], 1], ["¿En qué fecha se celebra el Día de la Madre en Honduras?", ["10 de mayo", "Segundo domingo de mayo", "Último domingo de mayo", "30 de mayo"], 1], ["¿Cuándo se celebra el Día del Padre en Honduras?", ["19 de marzo", "Tercer domingo de junio", "15 de junio", "20 de junio"], 0], ["¿Qué se celebra el 3 de febrero?", ["Día del Árbol", "Día de la Virgen de Suyapa", "Día del Niño", "Día del Maestro"], 1], ["¿Qué se conmemora el 3 de octubre en Honduras?", ["Nacimiento de Francisco Morazán", "Día del Árbol", "Día de la Bandera", "Día del Profesor"], 0], ["¿Qué se celebra el 12 de octubre?", ["Día de la Raza", "Día del Árbol", "Día del Maestro", "Día del Padre"], 0], ["¿Qué se celebra el 25 de diciembre?", ["Año Nuevo", "Navidad", "Día del Árbol", "Día del Niño"], 1], ["¿Qué se celebra el 1 de enero?", ["Navidad", "Año Nuevo", "Día del Padre", "Día del Maestro"], 1], ["¿Qué se celebra el 22 de abril?", ["Día Mundial de la Tierra", "Día del Árbol", "Día del Medio Ambiente", "Día del Agua"], 0], ["¿Qué se celebra el 5 de junio?", ["Día Mundial del Medio Ambiente", "Día del Árbol", "Día de la Bandera", "Día del Niño"], 0], ["¿En qué mes se celebra el Día del Árbol en Honduras?", ["Abril", "Mayo", "Julio", "Septiembre"], 1], ["¿Cuál de estas fechas corresponde a una celebración cívica nacional de Honduras?", ["15 de septiembre", "30 de mayo", "14 de abril", "2 de febrero"], 0], ["¿Qué símbolo patrio se celebra el 1 de septiembre?", ["El Escudo Nacional", "La Bandera Nacional", "La Flor Nacional", "El Ave Nacional"], 1], ["¿Cuál es el mes cívico de Honduras?", ["Mayo", "Julio", "Septiembre", "Octubre"], 2], ["¿Qué fecha recuerda la firma del Acta de Independencia de Centroamérica?", ["15 de septiembre de 1821", "14 de septiembre de 1821", "3 de octubre de 1822", "12 de octubre de 1821"], 0], ["¿Qué se celebra el 22 de marzo?", ["Día de la Mujer", "Día Mundial del Agua", "Día del Bosque", "Día del Niño"], 1], ["¿Cuál de las siguientes fechas corresponde a una celebración ambiental en Honduras?", ["30 de mayo", "19 de marzo", "3 de octubre", "10 de septiembre"], 0], ["¿Qué fecha celebra la niñez hondureña?", ["30 de mayo", "10 de septiembre", "15 de septiembre", "17 de septiembre"], 1], ["¿Qué fecha se dedica a los trabajadores?", ["14 de abril", "1 de mayo", "19 de marzo", "30 de mayo"], 1], ["¿Qué se conmemora el 21 de octubre en Honduras?", ["Día de las Fuerzas Armadas", "Día del Soldado Hondureño", "Día de la Bandera Nacional", "Día de la Paz"], 1], ["¿Qué fecha honra a Francisco Morazán?", ["3 de octubre", "15 de septiembre", "14 de julio", "22 de abril"], 0], ["¿Cuál de las siguientes fechas corresponde a una festividad religiosa muy importante en Honduras?", ["3 de febrero", "10 de septiembre", "30 de mayo", "1 de mayo"], 0]];
-diasHonduras[27][2]=0;
-const diasHondurasPreguntas = diasHonduras.map((item, i) => ({
- materia:"Días relevantes de Honduras", n:i+1, p:item[0],
- r:`Respuesta correcta: ${item[1][item[2]]}.`
-}));
+
+
+/* =========================================
+   DÍAS RELEVANTES DE HONDURAS
+========================================= */
+
+const diasHonduras = [
+
+    [
+        "¿En qué fecha se celebra el Día del Árbol en Honduras?",
+        [
+            "22 de abril",
+            "30 de mayo",
+            "5 de junio",
+            "15 de septiembre"
+        ],
+        1
+    ],
+
+    [
+        "¿Cuándo se celebra la Independencia de Honduras?",
+        [
+            "15 de septiembre",
+            "1 de septiembre",
+            "3 de octubre",
+            "12 de octubre"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué se celebra el 1 de septiembre?",
+        [
+            "Día del Maestro",
+            "Día del Árbol",
+            "Día de la Bandera Nacional",
+            "Día del Niño"
+        ],
+        2
+    ],
+
+    [
+        "¿Qué se conmemora el 10 de septiembre?",
+        [
+            "Día del Estudiante",
+            "Día del Niño",
+            "Día del Profesor",
+            "Día del Padre"
+        ],
+        1
+    ],
+
+    [
+        "¿Qué se conmemora el 14 de septiembre en Honduras?",
+        [
+            "Día del Maestro",
+            "Día de la Bandera",
+            "Día cívico en honor a Francisco Morazán",
+            "Día de la Independencia"
+        ],
+        2
+    ],
+
+    [
+        "¿Qué se celebra el 20 de julio?",
+        [
+            "Día del Indio Lempira",
+            "Día del Árbol",
+            "Día del Trabajador",
+            "Día del Padre"
+        ],
+        0
+    ],
+
+    [
+        "¿En qué fecha se celebra el Día del Maestro Hondureño?",
+        [
+            "17 de septiembre",
+            "14 de abril",
+            "30 de mayo",
+            "3 de octubre"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué se celebra el 17 de septiembre?",
+        [
+            "Día del agua",
+            "Día del Maestro",
+            "Día del Estudiante",
+            "Día del Árbol"
+        ],
+        1
+    ],
+
+    [
+        "¿Qué se celebra el 1 de mayo?",
+        [
+            "Día del Padre",
+            "Día del Trabajador",
+            "Día de la Madre",
+            "Día del Estudiante"
+        ],
+        1
+    ],
+
+    [
+        "¿En qué fecha se celebra el Día de la Madre en Honduras?",
+        [
+            "10 de mayo",
+            "Segundo domingo de mayo",
+            "Último domingo de mayo",
+            "30 de mayo"
+        ],
+        1
+    ],
+
+    [
+        "¿Cuándo se celebra el Día del Padre en Honduras?",
+        [
+            "19 de marzo",
+            "Tercer domingo de junio",
+            "15 de junio",
+            "20 de junio"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué se celebra el 3 de febrero?",
+        [
+            "Día del Árbol",
+            "Día de la Virgen de Suyapa",
+            "Día del Niño",
+            "Día del Maestro"
+        ],
+        1
+    ],
+
+    [
+        "¿Qué se conmemora el 3 de octubre en Honduras?",
+        [
+            "Nacimiento de Francisco Morazán",
+            "Día del Árbol",
+            "Día de la Bandera",
+            "Día del Profesor"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué se celebra el 12 de octubre?",
+        [
+            "Día de la Raza",
+            "Día del Árbol",
+            "Día del Maestro",
+            "Día del Padre"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué se celebra el 25 de diciembre?",
+        [
+            "Año Nuevo",
+            "Navidad",
+            "Día del Árbol",
+            "Día del Niño"
+        ],
+        1
+    ],
+
+    [
+        "¿Qué se celebra el 1 de enero?",
+        [
+            "Navidad",
+            "Año Nuevo",
+            "Día del Padre",
+            "Día del Maestro"
+        ],
+        1
+    ],
+
+    [
+        "¿Qué se celebra el 22 de abril?",
+        [
+            "Día Mundial de la Tierra",
+            "Día del Árbol",
+            "Día del Medio Ambiente",
+            "Día del Agua"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué se celebra el 5 de junio?",
+        [
+            "Día Mundial del Medio Ambiente",
+            "Día del Árbol",
+            "Día de la Bandera",
+            "Día del Niño"
+        ],
+        0
+    ],
+
+    [
+        "¿En qué mes se celebra el Día del Árbol en Honduras?",
+        [
+            "Abril",
+            "Mayo",
+            "Julio",
+            "Septiembre"
+        ],
+        1
+    ],
+
+    [
+        "¿Cuál de estas fechas corresponde a una celebración cívica nacional de Honduras?",
+        [
+            "15 de septiembre",
+            "30 de mayo",
+            "14 de abril",
+            "2 de febrero"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué símbolo patrio se celebra el 1 de septiembre?",
+        [
+            "El Escudo Nacional",
+            "La Bandera Nacional",
+            "La Flor Nacional",
+            "El Ave Nacional"
+        ],
+        1
+    ],
+
+    [
+        "¿Cuál es el mes cívico de Honduras?",
+        [
+            "Mayo",
+            "Julio",
+            "Septiembre",
+            "Octubre"
+        ],
+        2
+    ],
+
+    [
+        "¿Qué fecha recuerda la firma del Acta de Independencia de Centroamérica?",
+        [
+            "15 de septiembre de 1821",
+            "14 de septiembre de 1821",
+            "3 de octubre de 1822",
+            "12 de octubre de 1821"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué se celebra el 22 de marzo?",
+        [
+            "Día de la Mujer",
+            "Día Mundial del Agua",
+            "Día del Bosque",
+            "Día del Niño"
+        ],
+        1
+    ],
+
+    [
+        "¿Cuál de las siguientes fechas corresponde a una celebración ambiental en Honduras?",
+        [
+            "30 de mayo",
+            "19 de marzo",
+            "3 de octubre",
+            "10 de septiembre"
+        ],
+        0
+    ],
+
+    [
+        "¿Qué fecha celebra la niñez hondureña?",
+        [
+            "30 de mayo",
+            "10 de septiembre",
+            "15 de septiembre",
+            "17 de septiembre"
+        ],
+        1
+    ],
+
+    [
+        "¿Qué fecha se dedica a los trabajadores?",
+        [
+            "14 de abril",
+            "1 de mayo",
+            "19 de marzo",
+            "30 de mayo"
+        ],
+        1
+    ],
+
+    [
+        "¿Qué se conmemora el 21 de octubre en Honduras?",
+        [
+            "Día de las Fuerzas Armadas",
+            "Día del Soldado Hondureño",
+            "Día de la Bandera Nacional",
+            "Día de la Paz"
+        ],
+        1
+    ],
+
+    [
+        "¿Qué fecha honra a Francisco Morazán?",
+        [
+            "3 de octubre",
+            "15 de septiembre",
+            "14 de julio",
+            "22 de abril"
+        ],
+        0
+    ],
+
+    [
+        "¿Cuál de las siguientes fechas corresponde a una festividad religiosa muy importante en Honduras?",
+        [
+            "3 de febrero",
+            "10 de septiembre",
+            "30 de mayo",
+            "1 de mayo"
+        ],
+        0
+    ]
+
+];
+
+
+/* =========================================
+   INTEGRAR PREGUNTAS DE FECHAS CÍVICAS
+========================================= */
+
+diasHonduras[27][2] = 0;
+
+const diasHondurasPreguntas = diasHonduras.map(
+    (item, i) => ({
+        materia: "Días relevantes de Honduras",
+        n: i + 1,
+        p: item[0],
+        r: `Respuesta correcta: ${item[1][item[2]]}.`
+    })
+);
+
 preguntas.push(...diasHondurasPreguntas);
+/* =========================================
+   BANCO ADICIONAL DE CIENCIAS SOCIALES
+========================================= */
 
-preguntas.push(...[{"materia": "Historia de Honduras", "n": 1, "p": "¿En qué año declaró Honduras su independencia de España?", "r": "Respuesta: 1821"}, {"materia": "Historia de Honduras", "n": 2, "p": "¿Quién fue uno de los principales defensores de la Federación Centroamericana?", "r": "Respuesta: Francisco Morazán"}, {"materia": "Historia de Honduras", "n": 3, "p": "El término \"enclave bananero\" se refiere a:", "r": "Respuesta: El control de la economía bananera por empresas extranjeras."}, {"materia": "Historia de Honduras", "n": 4, "p": "Durante la segunda mitad del siglo XX, Honduras se caracterizó por:", "r": "Respuesta: Alternancia entre gobiernos militares y civiles."}, {"materia": "Historia de Honduras", "n": 5, "p": "Una característica del neoliberalismo en Honduras es:", "r": "Respuesta: Privatización de empresas públicas."}, {"materia": "Historia Universal", "n": 6, "p": "¿Cuál fue una de las primeras civilizaciones de la humanidad?", "r": "Respuesta: Egipcia"}, {"materia": "Historia Universal", "n": 7, "p": "La Revolución Francesa comenzó en:", "r": "Respuesta: 1789"}, {"materia": "Historia Universal", "n": 8, "p": "La Revolución Industrial inició en:", "r": "Respuesta: Inglaterra"}, {"materia": "Historia Universal", "n": 9, "p": "Uno de los conflictos internacionales actuales es:", "r": "Respuesta: El conflicto entre Rusia y Ucrania."}, {"materia": "Geografía", "n": 10, "p": "Un índice sociodemográfico mide:", "r": "Respuesta: Características de la población."}, {"materia": "Geografía", "n": 11, "p": "Los husos horarios sirven para:", "r": "Respuesta: Dividir el planeta según la hora oficial."}, {"materia": "Educación Cívica", "n": 12, "p": "La Constitución de la República es:", "r": "Respuesta: La ley suprema del país."}, {"materia": "Educación Cívica", "n": 13, "p": "Los derechos humanos son:", "r": "Respuesta: Derechos inherentes a todas las personas."}, {"materia": "Sociología", "n": 14, "p": "La sociología estudia principalmente:", "r": "Respuesta: La sociedad y las relaciones humanas."}, {"materia": "Sociología", "n": 15, "p": "La estratificación social se refiere a:", "r": "Respuesta: La división de la sociedad en diferentes niveles."}, {"materia": "Sociología", "n": 16, "p": "¿Cuál de las siguientes es una institución social?", "r": "Respuesta: La familia."}, {"materia": "Filosofía", "n": 17, "p": "La filosofía busca principalmente:", "r": "Respuesta: Reflexionar sobre la realidad y el conocimiento."}, {"materia": "Filosofía", "n": 18, "p": "¿Por qué es importante la filosofía?", "r": "Respuesta: Porque desarrolla el pensamiento crítico."}, {"materia": "Antropología", "n": 19, "p": "La teoría de la evolución del ser humano fue desarrollada principalmente por:", "r": "Respuesta: Charles Darwin."}, {"materia": "Antropología", "n": 20, "p": "La cultura de los pueblos hondureños incluye:", "r": "Respuesta: Tradiciones, costumbres, lenguas y patrimonio cultural."}, {"materia": "Elementos químicos y fórmulas", "n": 1, "p": "¿Cuál es el símbolo químico del hidrógeno?", "r": "Respuesta: H"}, {"materia": "Elementos químicos y fórmulas", "n": 2, "p": "¿Cuál es el símbolo del oxígeno?", "r": "Respuesta: O"}, {"materia": "Elementos químicos y fórmulas", "n": 3, "p": "¿Cuál es el símbolo químico del sodio?", "r": "Respuesta: Na"}, {"materia": "Elementos químicos y fórmulas", "n": 4, "p": "¿Cuál es el símbolo del potasio?", "r": "Respuesta: K"}, {"materia": "Elementos químicos y fórmulas", "n": 5, "p": "¿Cuál es el símbolo del hierro?", "r": "Respuesta: Fe"}, {"materia": "Elementos químicos y fórmulas", "n": 6, "p": "¿Cuál es el símbolo del cobre?", "r": "Respuesta: Cu"}, {"materia": "Elementos químicos y fórmulas", "n": 7, "p": "¿Cuál es el símbolo químico del oro?", "r": "Respuesta: Au"}, {"materia": "Elementos químicos y fórmulas", "n": 8, "p": "¿Cuál es el símbolo de la plata?", "r": "Respuesta: Ag"}, {"materia": "Elementos químicos y fórmulas", "n": 9, "p": "¿Cuál es el símbolo del calcio?", "r": "Respuesta: Ca"}, {"materia": "Elementos químicos y fórmulas", "n": 10, "p": "¿Cuál es el símbolo químico del magnesio?", "r": "Respuesta: Mg"}, {"materia": "Elementos químicos y fórmulas", "n": 11, "p": "¿Cuál es el símbolo del cloro?", "r": "Respuesta: Cl"}, {"materia": "Elementos químicos y fórmulas", "n": 12, "p": "¿Cuál es el símbolo del carbono?", "r": "Respuesta: C"}, {"materia": "Elementos químicos y fórmulas", "n": 13, "p": "¿Cuál es el símbolo del nitrógeno?", "r": "Respuesta: N"}, {"materia": "Elementos químicos y fórmulas", "n": 14, "p": "¿Cuál es el símbolo del fósforo?", "r": "Respuesta: P"}, {"materia": "Elementos químicos y fórmulas", "n": 15, "p": "¿Cuál es el símbolo del azufre?", "r": "Respuesta: S"}, {"materia": "Elementos químicos y fórmulas", "n": 16, "p": "¿Cuál es la fórmula química del agua?", "r": "Respuesta: H₂O"}, {"materia": "Elementos químicos y fórmulas", "n": 17, "p": "¿Cuál es la fórmula del dióxido de carbono?", "r": "Respuesta: CO₂"}, {"materia": "Elementos químicos y fórmulas", "n": 18, "p": "¿Cuál es la fórmula del cloruro de sodio (sal de mesa)?", "r": "Respuesta: NaCl"}, {"materia": "Elementos químicos y fórmulas", "n": 19, "p": "¿Cuál es la fórmula del amoníaco?", "r": "Respuesta: NH₃"}, {"materia": "Elementos químicos y fórmulas", "n": 20, "p": "¿Cuál es la fórmula del metano?", "r": "Respuesta: CH₄"}, {"materia": "Elementos químicos y fórmulas", "n": 21, "p": "¿Cuál es la fórmula del ácido clorhídrico?", "r": "Respuesta: HCl"}, {"materia": "Elementos químicos y fórmulas", "n": 22, "p": "¿Cuál es la fórmula del ácido sulfúrico?", "r": "Respuesta: H₂SO₄"}, {"materia": "Elementos químicos y fórmulas", "n": 23, "p": "¿Cuál es la fórmula del ácido nítrico?", "r": "Respuesta: HNO₃"}, {"materia": "Elementos químicos y fórmulas", "n": 24, "p": "¿Cuál es la fórmula del hidróxido de sodio?", "r": "Respuesta: NaOH"}, {"materia": "Elementos químicos y fórmulas", "n": 25, "p": "¿Cuál es la fórmula del carbonato de calcio?", "r": "Respuesta: CaCO₃"}, {"materia": "Elementos químicos y fórmulas", "n": 26, "p": "¿Qué elemento tiene el símbolo Al?", "r": "Respuesta: Aluminio"}, {"materia": "Elementos químicos y fórmulas", "n": 27, "p": "¿Qué elemento tiene el símbolo Zn?", "r": "Respuesta: Zinc"}, {"materia": "Elementos químicos y fórmulas", "n": 28, "p": "¿Qué elemento tiene el símbolo Hg?", "r": "Respuesta: Mercurio"}, {"materia": "Elementos químicos y fórmulas", "n": 29, "p": "¿Cuál es la fórmula del oxígeno molecular que respiramos?", "r": "Respuesta: O₂"}, {"materia": "Elementos químicos y fórmulas", "n": 30, "p": "¿Cuál es la fórmula química del ozono?", "r": "Respuesta: O₃"}, {"materia": "Elementos químicos y fórmulas", "n": 31, "p": "¿Cuál es el símbolo químico del helio?", "r": "Respuesta: He"}, {"materia": "Elementos químicos y fórmulas", "n": 32, "p": "¿Cuál es el símbolo químico del plomo?", "r": "Respuesta: Pb"}, {"materia": "Elementos químicos y fórmulas", "n": 33, "p": "¿Cuál es el símbolo químico del estaño?", "r": "Respuesta: Sn"}, {"materia": "Elementos químicos y fórmulas", "n": 34, "p": "¿Cuál es el símbolo químico del yodo?", "r": "Respuesta: I"}, {"materia": "Elementos químicos y fórmulas", "n": 35, "p": "¿Cuál es la fórmula química del peróxido de hidrógeno (agua oxigenada)?", "r": "Respuesta: H₂O₂"}, {"materia": "Elementos químicos y fórmulas", "n": 36, "p": "¿Cuál es la fórmula química del bicarbonato de sodio?", "r": "Respuesta: NaHCO₃"}, {"materia": "Elementos químicos y fórmulas", "n": 37, "p": "¿Cuál es la fórmula química del óxido de calcio?", "r": "Respuesta: CaO"}, {"materia": "Elementos químicos y fórmulas", "n": 38, "p": "¿Cuál es el símbolo químico del cromo?", "r": "Respuesta: Cr"}, {"materia": "Elementos químicos y fórmulas", "n": 39, "p": "¿Cuál es la fórmula química del nitrato de potasio?", "r": "Respuesta: KNO₃"}, {"materia": "Elementos químicos y fórmulas", "n": 40, "p": "¿Cuál es la fórmula química del dióxido de silicio?", "r": "Respuesta: SiO₂"}, {"materia": "Español", "n": 1, "p": "¿Qué es la morfología?", "r": "Rama de la gramática que estudia la estructura interna de las palabras. Estructura interna de las palabras Lexema: raíz de las palabras Morfema: completación de los lexemas Ejemplo: Libro Libr-o Libr-ería Libr-ero Libr-eto"}, {"materia": "Español", "n": 2, "p": "¿Qué son las categorías gramaticales y cuales son algunas de ellas?", "r": "Son esas categorías que agrupan todas las palabras de un idioma. Sustantivo: palabras que se usan para nombrar objetos, animales, personas, etc. Verbo: sirven para expresar acciones Pronombres: sustitutos de los sustantivos Artículos: acompañan al sustantivo dentro de una oración. Adjetivos: describe o califica al sustantivo."}, {"materia": "Español", "n": 3, "p": "¿Qué es la morfosintaxis?", "r": "Estudio de cómo se forman las palabras y se combinan para crear oraciones con sentido. Parte de la lingüística que estudia las reglas y elementos que componen una oración. Sujeto y predicado El perro está triste."}, {"materia": "Español", "n": 4, "p": "¿Qué es la adecuación?", "r": "Es la propiedad de un texto o mensaje que garantiza que se adapte perfectamente a la situación comunicativa. Propiedad del texto para adaptarse al mensaje."}, {"materia": "Español", "n": 5, "p": "¿Qué es la cohesión?", "r": "Es la propiedad textual que permite que las palabras, oraciones y párrafos de un texto se conecten entre sí de forma lógica y ordenada. Mecanismos para unir y crear sentido en los textos."}, {"materia": "Español", "n": 6, "p": "¿Qué es la coherencia?", "r": "Garantiza sentido lógico, unificado, y un propósito claro. Es la relación lógica y armónica entre distintas partes de un todo, lo que evita contradicciones."}, {"materia": "Español", "n": 7, "p": "¿Que es la corrección?", "r": "Cumplimiento de las normas gramaticales, ortográficas y lingüísticas de un idioma. Relaciones Semánticas cómo estrategias de comprensión de lecturas en lo cotidiano y profesional"}, {"materia": "Español", "n": 8, "p": "¿Qué son las relaciones semánticas?", "r": "Conexión de palabras según su significado."}, {"materia": "Español", "n": 9, "p": "¿Qué es la sinonimia?", "r": "Palabras que tienen el mismo significado Feliz Alegre Contento"}, {"materia": "Español", "n": 10, "p": "¿Qué es la antonimia?", "r": "Palabras que tienen significados opuestos Feliz Triste Enojado Amargado"}, {"materia": "Español", "n": 11, "p": "Qué es la hiperonimia?", "r": "Relación entre palabras con significado general y otro especifico. Fruta (general), manzana (especifico)"}, {"materia": "Español", "n": 12, "p": "¿Qué es la polisemia?", "r": "Son palabras con varios significados. Banco: de sentarse Banco: institución financiera"}, {"materia": "Español", "n": 13, "p": "¿Qué es la homonimia?", "r": "Coincidencia en la escritura o pronunciación pero que tienen significados diferentes. Hola: saludo Ola: de mar"}, {"materia": "Español", "n": 14, "p": "¿Qué significa ser explícito?", "r": "Decir algo de manera clara y directa. Ser especicifico. Ejemplo: creo que vamos muy rápido."}, {"materia": "Español", "n": 15, "p": "¿Qué significa ser implícito?", "r": "Información indirecta o no especificada. Ejemplo: el lic cree que somos rayos."}, {"materia": "Español", "n": 16, "p": "¿Qué es la lexicología?", "r": "Rama de la lingüística que se encarga de estudiar el vocabulario de un idioma, significado, uso, origen y evolución."}, {"materia": "Español", "n": 17, "p": "¿Qué es el vocabulario?", "r": "Conjunto de palabras escuchadas y habladas de un idioma. Vocabulario oral: hablar y escuchar Vocabulario de lectura: leídas y escritas"}, {"materia": "Español", "n": 18, "p": "¿Qué es la comprensión de palabras?", "r": "Capacidad de entender el significado de las palabras y usarlas correctamente."}, {"materia": "Español", "n": 19, "p": "¿Qué es la coherencia pragmática?", "r": "Es la propiedad que asegura que un mensaje se adapte perfectamente al contexto en el que se emite. Ejemplo: de la prueba PHUMA /del mundial, Gokú,"}, {"materia": "Español", "n": 20, "p": "¿Qué es la coherencia de contenido?", "r": "Que las ideas se relacionen dentro de un texto. Es la conexión lógica entre las ideas en un texto. Ejemplo: prueba PHUMA (hay que estudiar para ella, puede ser difícil, prepararnos mentalmente)"}, {"materia": "Español", "n": 21, "p": "¿Qué es el mantenimiento del referente?", "r": "Continuidad en el uso de elementos claves a lo largo del texto. Preguntas de Razonamiento Verbal/Comprensión Lectora Fases y aspectos del proceso integral de la comprensión lectora"}, {"materia": "Español", "n": 22, "p": "¿Qué es la comprensión literal?", "r": "Es la capacidad de entender la información que aparece de forma explícita en un texto, es decir, lo que el autor dice directamente, sin hacer interpretaciones."}, {"materia": "Español", "n": 23, "p": "¿Qué es la comprensión inferencial?", "r": "Es la habilidad cognitiva y lectora que nos permite \"leer entre líneas\". Consiste en extraer información implícita (oculta) de un texto o mensaje, combinando las ideas explícitas del autor con nuestros conocimientos previos y experiencias."}, {"materia": "Español", "n": 24, "p": "¿Qué es compression criterial?", "r": "Es la capacidad de analizar, valorar y dar una opinión sobre un texto, basándose en su contenido y en los propios conocimientos del lector. Guía de Estudio para la PHUMA: es amplia en sus temas, se ve difícil, es lógica. Textos literarios y no literarios y sus propiedades textuales (coherencia pragmática, de contenido y mantenimiento de contenido)"}, {"materia": "Español", "n": 25, "p": "¿Qué son los textos literarios?", "r": "Buscan expresión artística y transmitir emociones. Ejemplos: novelas, cuentos, poemas."}, {"materia": "Español", "n": 26, "p": "¿Qué son los textos no literarios?", "r": "Al contrario de los textos literarios no buscan lo artístico sino tiene una finalidad práctica, informativa, expositiva o instructiva. Ejemplo: noticias, documentales, informes, manuales."}, {"materia": "Español", "n": 27, "p": "¿Qué es el lenguaje literal?", "r": "Es cuando las palabras se usan con su significado exacto y directo. Ejemplo: El cielo está nublado."}, {"materia": "Español", "n": 28, "p": "¿Qué es el lenguaje figurado?", "r": "Es aquel en el cual las palabras tienen un significado distinto al original. Ejemplo: Tengo mil cosas que hacer. Mi corazón está en llamas por ella."}, {"materia": "Español", "n": 29, "p": "¿Qué es la intencionalidad del autor?", "r": "Es el propósito o la intención que tiene el autor al escribir un texto. Es decir, lo que quiere lograr o transmitir al lector."}, {"materia": "Español", "n": 30, "p": "¿Son otros aspectos semánticos de las palabras?", "r": "Léxico: conjunto de palabras y expresiones de un idioma. La gramática: estudia las reglas que rigen la construcción de frases, oraciones y párrafos de un idioma. El contexto: circunstancias que rodean aun mensaje y permiten entenderlo correctamente. La estructura de las palabras: organización de palabras y frases. Figuras retóricas en lo cotidiano, ámbito profesional, en literatura nacional y universal"}, {"materia": "Español", "n": 31, "p": "¿Qué son las figuras retóricas y concepto de algunas de ellas?", "r": "Son recursos del lenguaje usados para darle belleza a las palabras en un texto. Algunas figuras retóricas Símil: comparación de un elemento con otro. Ejemplo: Los ojos brillan como estrellas. Hipérbole: exageración de una idea o concepto. Ejemplo: Te lo dije un millón de veces. Metáfora: compara algo literal con algo no literal. Ejemplo: Rizos de oro. Prosopopeya o personificación: Atribuirles rasgos u acciones humanas a objetos inanimados. Ejemplo: El sol me saluda esta mañana. Onomatopeya: representar con palabras los sonidos. Ejemplo: Miau, boom. Hipérbaton: alterar el orden de palabras o frases. Ejemplo desordenado: Miedo me da lo que pueda pasar. Ejemplo ordenado: Me da miedo lo que pueda pasar. Ironía: Cuando se dice lo contrario a lo que realmente se piensa o se describe una situación contradictoria o absurda. Ejemplo: Qué bueno haber reprobado el examen PHUMA Antítesis: dos ideas que se oponen entre sí. Ejemplo: Es tan corto el amor, y tan largo el olvido."}, {"materia": "Biología", "n": 1, "p": "¿Qué es la biología y cuál es su aplicación?", "r": "La biología es la ciencia que estudia los seres vivos, su origen, estructura, funcionamiento y evolución. Aplicación: medicina, agricultura, veterinaria, conservación del ambiente y biotecnología."}, {"materia": "Biología", "n": 2, "p": "¿Cuál es la historia de la biología?", "r": "Se originó con las observaciones de los antiguos griegos. Avanzó con el uso del microscopio, la teoría celular, la evolución de Darwin y la genética moderna."}, {"materia": "Biología", "n": 3, "p": "¿Cuáles son las ramas de la biología?", "r": "• Zoología: estudia los animales. • Botánica: estudia las plantas. • Microbiología: estudia los microorganismos. • Genética: estudia la herencia. • Ecología: estudia las relaciones entre seres vivos y ambiente. • Anatomía y Fisiología: estudian la estructura y funciones del cuerpo."}, {"materia": "Biología", "n": 4, "p": "¿Qué importancia tiene la biología?", "r": "Permite comprender la vida, prevenir enfermedades, proteger el ambiente y mejorar la producción de alimentos."}, {"materia": "Biología", "n": 5, "p": "¿Cuáles son los constituyentes de los seres vivos?", "r": "Están formados por células, agua, biomoléculas (proteínas, lípidos, carbohidratos y ácidos nucleicos) y elementos químicos."}, {"materia": "Biología", "n": 6, "p": "¿Cómo se clasifican los seres vivos?", "r": "Depende del sistema de clasificación que se use: Clasificación de 5 reinos (tradicional): • Monera: organismos procariotas (sin núcleo definido), como bacterias. • Protista: organismos principalmente unicelulares con núcleo definido, como protozoos y algas. • Fungi: seres vivos como los hongos, que absorben nutrientes del ambiente. • Plantae: organismos vegetales que realizan fotosíntesis. • Animalia: organismos animales, generalmente multicelulares y con capacidad de movimiento. Clasificación de 6 reinos (actualizada): • Archaea: microorganismos procariotas que viven en ambientes extremos. • Bacteria: microorganismos procariotas comunes, como muchas bacterias. • Protista: seres eucariotas simples, como algas y protozoos. • Fungi: hongos que obtienen alimento por absorción. • Plantae: plantas que producen su alimento mediante fotosíntesis. • Animalia: animales multicelulares que se alimentan de otros organismos."}, {"materia": "Biología", "n": 7, "p": "¿Cuáles son algunas características de los seres vivos?", "r": "• Nacen. • Crecen. • Se alimentan. • Respiran. • Se reproducen. • Responden a estímulos. • Mueren."}, {"materia": "Biología", "n": 8, "p": "¿Qué son los elementos biogenéticos?", "r": "Son los elementos químicos que forman los seres vivos: carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre."}, {"materia": "Biología", "n": 9, "p": "¿Qué son las biomoléculas?", "r": "Son moléculas presentes en los seres vivos: • Carbohidratos: biomoléculas que proporcionan energía rápida al organismo (ejemplo: azúcares y almidones). • Lípidos: biomoléculas que sirven como reserva de energía, forman membranas celulares y ayudan a proteger órganos. • Proteínas: moléculas formadas por aminoácidos que cumplen funciones como formar tejidos, transportar sustancias y actuar como enzimas. • Ácidos nucleicos: moléculas que guardan y transmiten la información genética (ADN y ARN)."}, {"materia": "Biología", "n": 10, "p": "¿Qué es la célula?", "r": "Es la unidad básica de estructura y función de todos los seres vivos. Tipos de células • Procariota: sin núcleo definido (bacterias). • Eucariota: con núcleo definido. • Vegetal: tiene pared celular, cloroplastos y gran vacuola. • Animal: no posee pared celular ni cloroplastos. División celular • Mitosis: forma dos células iguales para crecimiento y reparación. • Meiosis: forma cuatro células sexuales con la mitad de cromosomas. Fotosíntesis Proceso por el cual las plantas producen su alimento usando luz solar, agua y dióxido de carbono, liberando oxígeno."}, {"materia": "Biología", "n": 11, "p": "¿Qué es la reproducción humana?", "r": "Es el proceso mediante el cual se origina un nuevo ser humano. Fertilidad: capacidad de tener hijos. Fecundación: unión del óvulo y el espermatozoide."}, {"materia": "Biología", "n": 12, "p": "¿Qué es la teoría de la herencia?", "r": "Explica cómo los caracteres se transmiten de padres a hijos mediante los genes."}, {"materia": "Biología", "n": 13, "p": "¿Qué es la teoría cromosómica?", "r": "Afirma que los genes se encuentran en los cromosomas y se heredan durante la reproducción."}, {"materia": "Biología", "n": 14, "p": "¿Qué es la genética?", "r": "Es la ciencia que estudia la herencia y la variación de los seres vivos. • ADN (Ácido desoxirribonucleico): molécula que contiene y guarda la información genética que determina las características de los seres vivos. • ARN (Ácido ribonucleico): molécula que ayuda a copiar y utilizar la información del ADN para fabricar proteínas."}, {"materia": "Biología", "n": 15, "p": "¿Qué es la genética humana?", "r": "Estudia la herencia y las enfermedades genéticas en los seres humanos. Genoma humano: conjunto completo del ADN humano. Anomalías hereditarias: enfermedades transmitidas por los genes, como el daltonismo o la hemofilia."}, {"materia": "Biología", "n": 16, "p": "¿Qué es la anatomía y fisiología humana?", "r": "• Anatomía: estudia la estructura del cuerpo. • Fisiología: estudia cómo funcionan sus órganos. Sistema esquelético: sostiene y protege el cuerpo. Sistema digestivo: transforma los alimentos en nutrientes. Sistema respiratorio: realiza el intercambio de oxígeno y dióxido de carbono. Sistema circulatorio: transporta sangre, oxígeno y nutrientes."}, {"materia": "Biología", "n": 17, "p": "¿Qué es el método científico?", "r": "Es un procedimiento para obtener conocimientos mediante la investigación. o Investigación científica: búsqueda organizada de información. o Etapas del método científico: • Observación: identificar y estudiar un fenómeno o situación. • Planteamiento del problema: formular la pregunta o problema que se quiere investigar. • Hipótesis: propuesta o explicación posible que se puede comprobar. • Experimentación: realizar pruebas o procedimientos para comprobar la hipótesis. • Análisis de resultados: estudiar e interpretar los datos obtenidos. • Conclusión: determinar si la hipótesis fue aceptada o rechazada según los resultados. o Hipótesis: posible respuesta al problema. o Variables: factores que cambian durante un experimento. o Planteamiento del problema: pregunta que se desea resolver. o Bases teóricas: información previa sobre el tema. o Métodos y diseños de proyectos científicos: planificación de la investigación y forma de obtener datos."}, {"materia": "Química", "n": 18, "p": "¿Qué es la química como ciencia, ramas y su aplicación?", "r": "La química estudia la composición, propiedades y transformaciones de la materia. Ramas: • Química orgánica: estudia los compuestos que contienen carbono, especialmente los de los seres vivos. • Química inorgánica: estudia los compuestos que no pertenecen principalmente a los orgánicos, como minerales y metales. • Química analítica: estudia la composición de las sustancias y cómo identificarlas o medirlas. • Química física: estudia los principios físicos que explican los cambios y propiedades de la materia. • Bioquímica: estudia las reacciones químicas de los seres vivos. Aplicaciones: medicina, alimentos, industria, agricultura y medio ambiente."}, {"materia": "Química", "n": 19, "p": "¿Qué y cuáles son los tipos de compuestos químicos inorgánicos?", "r": "• Óxidos: oxígeno + otro elemento. • Hidruros: hidrógeno + metal. • Ácidos: producen hidrógeno en solución. • Peróxidos: contienen oxígeno en forma especial (O₂²⁻). • Hidróxidos: bases con el grupo OH. • Sales: resultado de la reacción entre un ácido y una base."}, {"materia": "Química", "n": 20, "p": "¿Cómo se da la contaminación por sustancias químicas de uso diario?", "r": "Por el uso y desecho inadecuado de detergentes, pinturas, pilas, medicamentos, aerosoles y productos de limpieza."}, {"materia": "Química", "n": 21, "p": "¿Cómo se da la contaminación del suelo y del agua?", "r": "Por basura, aguas residuales, derrames de petróleo, fertilizantes, pesticidas y desechos industriales."}, {"materia": "Química", "n": 22, "p": "¿Cuáles son las sustancias químicas de uso en el hogar?", "r": "• Detergentes. • Cloro. • Jabones. • Desinfectantes. • Insecticidas. • Pinturas. • Limpiadores."}, {"materia": "Química", "n": 23, "p": "¿Qué son los agroquímicos?", "r": "Son productos químicos utilizados para proteger cultivos y mejorar la producción. • Herbicidas: eliminan malezas. • Insecticidas: eliminan insectos. • Fungicidas: combaten hongos. • Nematicidas: eliminan nematodos. • Acaricidas: eliminan ácaros. • Fertilizantes: aportan nutrientes al suelo. • Otros: reguladores de crecimiento y bioestimulantes."}, {"materia": "Química", "n": 24, "p": "¿Cómo impactan los agroquímicos en los productos alimenticios?", "r": "Si se usan en exceso pueden dejar residuos en hortalizas, frutas y vegetales, afectar la salud y contaminar el ambiente."}, {"materia": "Física", "n": 25, "p": "¿Qué es la física?", "r": "Es la ciencia que estudia la materia, la energía, el movimiento y las fuerzas."}, {"materia": "Física", "n": 26, "p": "¿Cuáles son las ramas de la física?", "r": "• Mecánica. • Termodinámica. • Óptica. • Acústica. • Electricidad y magnetismo. • Física moderna."}, {"materia": "Física", "n": 27, "p": "Tipos de movimiento", "r": "Movimiento Rectilíneo Uniforme (MRU): movimiento en línea recta con velocidad constante. Otros movimientos: • Movimiento Rectilíneo Uniformemente Variado (MRUV): movimiento en línea recta donde la velocidad cambia de manera constante (tiene aceleración constante). • Movimiento Circular: movimiento en una trayectoria circular alrededor de un punto o eje. • Movimiento Parabólico: movimiento que sigue una trayectoria en forma de parábola, como un objeto lanzado al aire. • Movimiento Armónico Simple (MAS): movimiento de ida y vuelta alrededor de una posición de equilibrio (ejemplo: un péndulo o resorte). • Movimiento Uniforme: movimiento donde un cuerpo recorre distancias iguales en tiempos iguales con velocidad constante. • Movimiento Acelerado: movimiento donde la velocidad aumenta con el tiempo. • Movimiento Desacelerado: movimiento donde la velocidad disminuye con el tiempo. • Movimiento Oscilatorio: movimiento repetitivo de un lado a otro alrededor de un punto de equilibrio."}, {"materia": "Física", "n": 28, "p": "¿Qué es el trabajo mecánico?", "r": "Es la energía transferida cuando una fuerza mueve un objeto. Fuerza: acción que cambia el movimiento o forma de un cuerpo. Trabajo mecánico: fuerza aplicada × distancia recorrida. Energía mecánica: suma de la energía cinética y potencial. Energía cinética: energía del movimiento. Energía potencial: energía almacenada por la posición o altura."}, {"materia": "Física", "n": 29, "p": "¿Qué y cuáles son los tipos de energía en la naturaleza?", "r": "La energía es la capacidad para realizar trabajo o producir cambios. • Eólica: proviene del viento. • Eléctrica: producida por el movimiento de cargas eléctricas. • Química: almacenada en sustancias y alimentos. • Nuclear: proviene del núcleo de los átomos. • Mareomotriz: obtenida del movimiento de las mareas. • Biomasa: producida a partir de materia orgánica. • Hídrica: obtenida del movimiento del agua."}, {"materia": "Matemáticas", "n": 1, "p": "Un cuaderno y un lápiz cuestan 25 lempiras. Dos cuadernos y un lápiz cuestan 40 lempiras. ¿Cuánto cuesta cada uno?", "r": "Respuesta: Cuaderno L 15, Lápiz L 10"}, {"materia": "Matemáticas", "n": 2, "p": "Una botella de agua y una bolsa de papas cuestan 30 lempiras. Tres bolsas de papas y una botella de agua cuestan 50 lempiras. ¿Cuánto cuesta cada producto?", "r": "Respuesta: Papas L 10, Agua L 20"}, {"materia": "Matemáticas", "n": 3, "p": "Una camisa y una gorra cuestan 180 lempiras. Dos camisas y una gorra cuestan 280 lempiras. ¿Cuánto cuesta cada artículo?", "r": "Respuesta: Camisa L 100, Gorra L 80"}, {"materia": "Matemáticas", "n": 4, "p": "Un refresco y una hamburguesa cuestan 90 lempiras. Dos hamburguesas y un refresco cuestan 150 lempiras. ¿Cuánto cuesta cada producto?", "r": "Respuesta: Hamburguesa L 60, Refresco L 30"}, {"materia": "Matemáticas", "n": 5, "p": "Un pastel y un café cuestan 70 lempiras. Dos pasteles y un café cuestan 110 lempiras. ¿Cuánto cuesta cada uno?", "r": "Respuesta: Pastel L 40, Café L 30"}, {"materia": "Matemáticas", "n": 6, "p": "Un maestro desea repartir 18 lápices, 36 borradores y 54 reglas en partes iguales. ¿Cuál es la mayor cantidad de estudiantes?", "r": "Respuesta: 18"}, {"materia": "Matemáticas", "n": 7, "p": "Se quieren repartir 20 manzanas, 40 peras y 60 naranjas en partes iguales. ¿Cuál es la mayor cantidad de personas?", "r": "Respuesta: 20"}, {"materia": "Matemáticas", "n": 8, "p": "Una profesora tiene 16 cuadernos, 32 libros y 48 lápices para repartir. ¿Cuál es la mayor cantidad de estudiantes?", "r": "Respuesta: 16"}, {"materia": "Matemáticas", "n": 9, "p": "Se deben distribuir 15 chocolates, 45 caramelos y 75 galletas en partes iguales. ¿Cuál es la mayor cantidad de niños?", "r": "Respuesta: 15"}, {"materia": "Matemáticas", "n": 10, "p": "Una tienda reparte 24 jugos, 36 panes y 60 dulces en partes iguales. ¿Cuál es la mayor cantidad de personas?", "r": "Respuesta: 12"}, {"materia": "Matemáticas", "n": 11, "p": "Se desea cercar un terreno triangular cuyos lados miden 5, 7 y 9 metros. El metro de malla cuesta L 60 y la mano de obra cuesta L 900. ¿Cuánto se gastará?", "r": "Respuesta: L 2,160"}, {"materia": "Matemáticas", "n": 12, "p": "Un terreno triangular tiene lados de 8, 9 y 10 metros. El metro de malla cuesta L 40 y la mano de obra L 800. ¿Cuál es el costo total?", "r": "Respuesta: L 1,880"}, {"materia": "Matemáticas", "n": 13, "p": "Se cercará un terreno con lados de 12, 13 y 15 metros. La malla cuesta L 30 por metro y la mano de obra L 1,200. ¿Cuánto costará?", "r": "Respuesta: L 2,400"}, {"materia": "Matemáticas", "n": 14, "p": "Los lados de un terreno triangular miden 9, 11 y 14 metros. El metro de malla vale L 45 y la mano de obra L 900. ¿Cuánto dinero se gastará?", "r": "Respuesta: L 2,430"}, {"materia": "Matemáticas", "n": 15, "p": "Un terreno triangular tiene lados de 10, 10 y 12 metros. El metro de malla cuesta L 55 y la mano de obra L 1,000. ¿Cuál será el costo total?", "r": "Respuesta: L 2,760"}, {"materia": "Matemáticas", "n": 16, "p": "Observa la siguiente secuencia: 2, 3, 5, 8, 13, 21, 34, __, 89 ¿Cuál es el número faltante?", "r": "Respuesta: 55"}, {"materia": "Matemáticas", "n": 17, "p": "Completa la sucesión: 3, 6, 9, 12, 15, __, 21", "r": "Respuesta: 18"}, {"materia": "Matemáticas", "n": 18, "p": "Encuentra el número que falta. 5, 10, 20, 40, __, 160", "r": "Respuesta: 80"}, {"materia": "Matemáticas", "n": 19, "p": "Completa la secuencia. 100, 90, 80, 70, __, 50", "r": "Respuesta: 60"}, {"materia": "Matemáticas", "n": 20, "p": "Observa la sucesión. 1, 4, 9, 16, 25, __, 49", "r": "Respuesta: 36"}, {"materia": "Matemáticas", "n": 21, "p": "En un equipo deportivo, por cada 4 niñas hay 5 niños. Si hay 20 niños, ¿cuántas niñas hay?", "r": "Respuesta: 16"}, {"materia": "Matemáticas", "n": 22, "p": "En una biblioteca, por cada 2 libros de ciencia hay 5 de historia. Si hay 10 libros de ciencia, ¿cuántos libros de historia hay?", "r": "Respuesta: 25"}, {"materia": "Matemáticas", "n": 23, "p": "En una granja, por cada 3 vacas hay 7 ovejas. Si hay 21 ovejas, ¿cuántas vacas hay?", "r": "Respuesta: 9"}, {"materia": "Matemáticas", "n": 24, "p": "En una caja, por cada 5 lápices hay 2 borradores. Si hay 25 lápices, ¿cuántos borradores hay?", "r": "Respuesta: 10"}, {"materia": "Matemáticas", "n": 25, "p": "Por cada 6 bicicletas hay 4 motocicletas. Si hay 18 bicicletas, ¿cuántas motocicletas hay?", "r": "Respuesta: 12"}, {"materia": "Matemáticas", "n": 26, "p": "La suma de dos números es 18. El doble del primero más el triple del segundo es 44. ¿Cuáles son los números?", "r": "Respuesta: x = 10, y = 8"}, {"materia": "Matemáticas", "n": 27, "p": "La suma de dos números es 15. El triple del primero más el doble del segundo es 40. ¿Cuáles son los números?", "r": "Respuesta: x = 10, y = 5"}, {"materia": "Matemáticas", "n": 28, "p": "La suma de dos números es 20. El doble del primero más el segundo es 32. ¿Cuáles son los números?", "r": "Respuesta: x = 12, y = 8"}, {"materia": "Matemáticas", "n": 29, "p": "La suma de dos números es 16. El primer número más el doble del segundo es 22. ¿Cuáles son los números?", "r": "Respuesta: x = 10, y = 6"}, {"materia": "Matemáticas", "n": 30, "p": "La suma de dos números es 14. El triple del primero más el segundo es 30. ¿Cuáles son los números?", "r": "Respuesta: x = 8, y = 6"}, {"materia": "Matemáticas", "n": 31, "p": "Un montacargas puede levantar como máximo 3,000 libras. Cada caja pesa 25 libras y el operador pesa 150 libras. ¿Cuál es el número máximo de cajas que puede transportar en un solo viaje?", "r": "Respuesta: 114"}, {"materia": "Matemáticas", "n": 32, "p": "Un ascensor soporta un peso máximo de 2,500 libras. Cada saco pesa 30 libras y el trabajador pesa 100 libras. ¿Cuál es la mayor cantidad de sacos que puede subir?", "r": "Respuesta: 80"}, {"materia": "Matemáticas", "n": 33, "p": "Una plataforma puede cargar hasta 1,800 libras. Cada barril pesa 40 libras y el empleado pesa 160 libras. ¿Cuántos barriles puede transportar como máximo?", "r": "Respuesta: 41"}, {"materia": "Matemáticas", "n": 34, "p": "Un elevador industrial soporta un peso máximo de 2,200 libras. Cada caja pesa 18 libras y el trabajador pesa 130 libras. ¿Cuál es el mayor número de cajas que puede transportar?", "r": "Respuesta: 115"}, {"materia": "Matemáticas", "n": 35, "p": "Un ascensor tiene una capacidad máxima de 1,500 libras. Cada paquete pesa 35 libras y el empleado pesa 100 libras. ¿Cuál es el número máximo de paquetes que puede subir?", "r": "Respuesta: 40"}, {"materia": "Matemáticas", "n": 36, "p": "En una empresa, los salarios de los empleados están entre L 14,000.00 y L 22,000.00. ¿Cuál es el promedio de los salarios y cuál es la desviación estándar?", "r": "El enunciado no permite determinar una respuesta válida con los datos dados."}, {"materia": "Matemáticas", "n": 37, "p": "Los ingresos mensuales de un grupo de trabajadores están entre L 20,000.00 y L 30,000.00. ¿Cuál es el promedio de los ingresos y cuál es la desviación estándar?", "r": "El enunciado no permite determinar una respuesta válida con los datos dados."}, {"materia": "Matemáticas", "n": 38, "p": "Los precios de unos equipos están entre L 8,000.00 y L 16,000.00. ¿Cuál es el promedio de los precios y cuál es la desviación estándar?", "r": "El enunciado no permite determinar una respuesta válida con los datos dados."}, {"materia": "Matemáticas", "n": 39, "p": "El precio de unas motocicletas está entre L 60,000.00 y L 80,000.00. ¿Cuál es el promedio de los precios y cuál es la desviación estándar?", "r": "El enunciado no permite determinar una respuesta válida con los datos dados."}, {"materia": "Matemáticas", "n": 40, "p": "Los costos de unas computadoras están entre L 25,000.00 y L 35,000.00. ¿Cuál es el promedio de los costos y cuál es la desviación estándar?", "r": "El enunciado no permite determinar una respuesta válida con los datos dados."}, {"materia": "Matemáticas", "n": 41, "p": "El ISV en Honduras es del 15%. Si una refrigeradora cuesta L 8,000.00, ¿cuánto se paga de impuesto?", "r": "Respuesta: L 1,200"}, {"materia": "Matemáticas", "n": 42, "p": "Una computadora tiene un precio de L 12,000.00. Si el ISV es del 15%, ¿cuál es el impuesto?", "r": "Respuesta: L 1,800"}, {"materia": "Matemáticas", "n": 43, "p": "Un celular cuesta L 5,000.00. ¿Cuánto se paga de ISV si el impuesto es del 15%?", "r": "Respuesta: L 750"}, {"materia": "Matemáticas", "n": 44, "p": "Una estufa cuesta L 9,000.00. ¿Cuál es el impuesto sobre venta (15%)?", "r": "Respuesta: L 1,350"}, {"materia": "Matemáticas", "n": 45, "p": "Un juego de sala cuesta L 20,000.00. ¿Cuánto corresponde pagar de ISV (15%)?", "r": "Respuesta: L 3,000"}, {"materia": "Matemáticas", "n": 46, "p": "Una cisterna mide 6 m de largo, 4 m de ancho y 3 m de profundidad. ¿Cuál es su capacidad máxima?", "r": "Respuesta: 72 m³"}, {"materia": "Matemáticas", "n": 47, "p": "Una caja de agua mide 5 m de largo, 2 m de ancho y 4 m de alto. ¿Cuál es su volumen?", "r": "Respuesta: 40 m³"}, {"materia": "Matemáticas", "n": 48, "p": "Un depósito tiene 8 m de largo, 3 m de ancho y 2 m de alto. ¿Cuántos metros cúbicos puede contener?", "r": "Respuesta: 48 m³"}, {"materia": "Matemáticas", "n": 49, "p": "Una piscina mide 10 m de largo, 5 m de ancho y 2 m de profundidad. ¿Cuál es su capacidad máxima?", "r": "Respuesta: 100 m³"}, {"materia": "Matemáticas", "n": 50, "p": "Una caja tiene 7 m de largo, 2 m de ancho y 3 m de alto. ¿Cuál es su volumen?", "r": "Respuesta: 42 m³"}, {"materia": "Matemáticas", "n": 51, "p": "Dos números suman 14. El doble del primero más el segundo es 20. ¿Cuál es el mayor número?", "r": "Respuesta: 8"}, {"materia": "Matemáticas", "n": 52, "p": "Dos números suman 18. El triple del primero más el segundo es 30. ¿Cuál es el mayor número?", "r": "Respuesta: 12"}, {"materia": "Matemáticas", "n": 53, "p": "Dos números suman 16. El doble del primero más el segundo es 22. ¿Cuál es el mayor número?", "r": "Respuesta: 10"}, {"materia": "Matemáticas", "n": 54, "p": "Dos números suman 22. El doble del primero más el segundo es 34. ¿Cuál es el mayor número?", "r": "Respuesta: 12"}, {"materia": "Matemáticas", "n": 55, "p": "Dos números suman 30. El doble del primero más el segundo es 40. ¿Cuál es el mayor número?", "r": "Respuesta: 20"}, {"materia": "Matemáticas", "n": 56, "p": "Un jardín rectangular tiene un área de 32 m². Su largo es 4 m mayor que el ancho. ¿Cuáles son sus dimensiones?", "r": "Respuesta: 8 m de largo y 4 m de ancho"}, {"materia": "Matemáticas", "n": 57, "p": "Una cancha infantil tiene un área de 45 m². Su largo mide 4 m más que su ancho. ¿Cuáles son sus dimensiones?", "r": "Respuesta: 9 m de largo y 5 m de ancho"}, {"materia": "Matemáticas", "n": 58, "p": "Un terreno rectangular tiene un área de 60 m². Su largo es 5 m mayor que el ancho. ¿Cuáles son sus dimensiones?", "r": "El enunciado no permite determinar una respuesta válida con los datos dados."}, {"materia": "Matemáticas", "n": 59, "p": "Un cartel publicitario tiene un área de 72 m². Su largo es 2 m mayor que su ancho. ¿Cuáles son sus dimensiones?", "r": "El enunciado no permite determinar una respuesta válida con los datos dados."}, {"materia": "Matemáticas", "n": 60, "p": "Un huerto rectangular tiene un área de 84 m². Su largo es 5 m mayor que su ancho. ¿Cuáles son sus dimensiones?", "r": "Respuesta: 12 m de largo y 7 m de ancho"}, {"materia": "Matemáticas", "n": 61, "p": "En una fábrica, el promedio de la estatura de los trabajadores es de 170 cm, con una desviación estándar de 5 cm. ¿En qué intervalo de estaturas es más probable que se encuentre un trabajador?", "r": "Respuesta: Entre 165 cm y 175 cm"}, {"materia": "Matemáticas", "n": 62, "p": "En una universidad, el promedio de las calificaciones de los estudiantes es de 80 puntos, con una desviación estándar de 4 puntos. ¿En qué intervalo de calificaciones es más probable que se encuentre un estudiante?", "r": "Respuesta: Entre 76 y 84 puntos"}, {"materia": "Matemáticas", "n": 63, "p": "En una empresa, el promedio del peso de los empleados es de 70 kg, con una desviación estándar de 3 kg. ¿En qué intervalo de peso es más probable que se encuentre un empleado?", "r": "Respuesta: Entre 67 kg y 73 kg"}, {"materia": "Matemáticas", "n": 64, "p": "En una escuela, el promedio del tiempo que tardan los estudiantes en completar un examen es de 60 minutos, con una desviación estándar de 8 minutos. ¿En qué intervalo de tiempo es más probable que se encuentre un estudiante?", "r": "Respuesta: Entre 52 y 68 minutos"}, {"materia": "Matemáticas", "n": 65, "p": "En un hospital, el promedio de la presión arterial sistólica de un grupo de pacientes es de 120 mmHg, con una desviación estándar de 10 mmHg. ¿En qué intervalo de presión arterial es más probable que se encuentre un paciente?", "r": "Respuesta: Entre 110 y 130 mmHg"}, {"materia": "Matemáticas", "n": 66, "p": "Dados los números 12 y 18, ¿Cuál es el máximo común divisor?", "r": "Respuesta: 6"}, {"materia": "Matemáticas", "n": 67, "p": "Dados los números 15 y 25, ¿Cuál es el máximo común divisor?", "r": "Respuesta: 5"}, {"materia": "Matemáticas", "n": 68, "p": "Dados los números 24 y 36, ¿Cuál es el máximo común divisor?", "r": "Respuesta: 12"}, {"materia": "Matemáticas", "n": 69, "p": "Dados los números 14 y 35, ¿Cuál es el máximo común divisor?", "r": "Respuesta: 7"}, {"materia": "Matemáticas", "n": 70, "p": "Dados los números 16 y 20, ¿Cuál es el máximo común divisor?", "r": "Respuesta: 4"}, {"materia": "Matemáticas", "n": 71, "p": "Un agricultor coloca una escalera apoyada contra una pared. La base de la escalera está a 5 metros de la pared y la altura que alcanza es de 12 metros. ¿Cuánto mide la escalera?", "r": "Respuesta: 13 metros"}, {"materia": "Matemáticas", "n": 72, "p": "Un cable sostiene un poste desde la parte superior hasta un punto en el suelo. La distancia desde la base del poste hasta el punto donde está sujeto el cable es de 7 metros, y el poste mide 24 metros de altura. ¿Cuánto mide el cable?", "r": "Respuesta: 25 metros"}, {"materia": "Matemáticas", "n": 73, "p": "Un niño eleva una cometa con una cuerda. La cometa se encuentra a 15 metros de altura y la distancia horizontal desde el niño hasta el punto debajo de la cometa es de 8 metros. ¿Cuánto mide la cuerda de la cometa?", "r": "Respuesta: 17 metros"}, {"materia": "Matemáticas", "n": 74, "p": "Una rampa para personas con discapacidad tiene una altura de 9 metros y ocupa una distancia horizontal de 12 metros. ¿Cuánto mide la rampa?", "r": "Respuesta: 15 metros"}, {"materia": "Matemáticas", "n": 75, "p": "Un bombero coloca una escalera desde el suelo hasta una ventana ubicada a 40 metros de altura. La base de la escalera se encuentra a 9 metros de distancia de la pared. ¿Cuánto mide la escalera?", "r": "Respuesta: 41 metros"}, {"materia": "Matemáticas", "n": 76, "p": "Un agricultor quiere colocar una tubería desde una esquina de un terreno rectangular hasta la esquina opuesta. El terreno mide 7 metros de ancho y 10 metros de largo. ¿Cuánto mide la tubería?", "r": "Respuesta: √149 m"}, {"materia": "Matemáticas", "n": 77, "p": "Una escalera está apoyada contra una pared. La base de la escalera está a 4 metros de la pared y alcanza una altura de 9 metros. ¿Cuánto mide la escalera?", "r": "Respuesta: √97 m"}, {"materia": "Matemáticas", "n": 78, "p": "Un parque rectangular tiene 14 metros de largo y 8 metros de ancho. Se desea conocer la distancia diagonal entre dos esquinas opuestas. ¿Cuánto mide aproximadamente la diagonal en forma exacta?", "r": "Respuesta: √260 m"}, {"materia": "Matemáticas", "n": 79, "p": "Un dron se desplaza desde un punto del suelo hasta una altura de 13 metros, recorriendo horizontalmente 6 metros. ¿Cuál es la distancia recorrida por el dron?", "r": "Respuesta: √205 m"}, {"materia": "Matemáticas", "n": 80, "p": "Una cancha rectangular mide 18 metros de largo y 11 metros de ancho. Un jugador corre desde una esquina hasta la esquina contraria. ¿Cuál es la distancia diagonal que recorre?", "r": "Respuesta: √445 m"}, {"materia": "Matemáticas", "n": 81, "p": "Una fábrica produce latas cilíndricas de pintura. Una lata tiene un radio de 5 cm y una altura de 12 cm. ¿Cuál es el volumen de pintura que puede contener?", "r": "Respuesta: 942 cm³"}, {"materia": "Matemáticas", "n": 82, "p": "Una pecera tiene forma de prisma rectangular con 80 cm de largo, 40 cm de ancho y 50 cm de alto. ¿Cuál es la capacidad máxima de agua que puede contener?", "r": "Respuesta: 160,000 cm³"}, {"materia": "Matemáticas", "n": 83, "p": "Una empresa fabrica pelotas decorativas con forma esférica. Cada pelota tiene un radio de 6 cm. ¿Cuál es el volumen de una pelota?", "r": "Respuesta: 904.32 cm³"}, {"materia": "Matemáticas", "n": 84, "p": "Una caja de almacenamiento tiene forma de cubo y cada lado mide 15 cm. ¿Cuál es su volumen?", "r": "Respuesta: 3,375 cm³"}, {"materia": "Matemáticas", "n": 85, "p": "Un recipiente para helado tiene forma de cono con un radio de 3 cm y una altura de 10 cm. ¿Cuál es su volumen?", "r": "Respuesta: 94.2 cm³"}, {"materia": "Matemáticas", "n": 86, "p": "Un tanque de agua tiene forma cilíndrica. Su radio es de 4 metros y su altura es de 10 metros. ¿Cuántos metros cúbicos de agua puede almacenar?", "r": "Respuesta: 502.4 m³"}, {"materia": "Matemáticas", "n": 87, "p": "Un almacén tiene una habitación rectangular de 6 m de largo, 5 m de ancho y 3 m de alto. ¿Cuál es el volumen del espacio?", "r": "Respuesta: 90 m³"}, {"materia": "Matemáticas", "n": 88, "p": "Un tanque de gas decorativo tiene forma esférica y un radio de 4 metros. ¿Cuál es su volumen?", "r": "Respuesta: 267.94 m³"}, {"materia": "Matemáticas", "n": 89, "p": "Un dado gigante utilizado en una actividad escolar tiene lados de 20 cm. ¿Cuál es su volumen?", "r": "Respuesta: 8,000 cm³"}, {"materia": "Matemáticas", "n": 90, "p": "Un depósito con forma de cono tiene un radio de 7 m y una altura de 9 m. ¿Cuál es su volumen?", "r": "Respuesta: 461.58 m³"}]);
+preguntas.push(...[
+    {
+        materia: "Historia de Honduras",
+        n: 1,
+        p: "¿En qué año declaró Honduras su independencia de España?",
+        r: "Respuesta: 1821"
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 2,
+        p: "¿Quién fue uno de los principales defensores de la Federación Centroamericana?",
+        r: "Respuesta: Francisco Morazán"
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 3,
+        p: "El término enclave bananero se refiere a:",
+        r: "Respuesta: El control de la economía bananera por empresas extranjeras."
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 4,
+        p: "Durante la segunda mitad del siglo XX, Honduras se caracterizó por:",
+        r: "Respuesta: Alternancia entre gobiernos militares y civiles."
+    },
+    {
+        materia: "Historia de Honduras",
+        n: 5,
+        p: "Una característica del neoliberalismo en Honduras es:",
+        r: "Respuesta: Privatización de empresas públicas."
+    },
+    {
+        materia: "Historia Universal",
+        n: 6,
+        p: "¿Cuál fue una de las primeras civilizaciones de la humanidad?",
+        r: "Respuesta: Egipcia"
+    },
+    {
+        materia: "Historia Universal",
+        n: 7,
+        p: "La Revolución Francesa comenzó en:",
+        r: "Respuesta: 1789"
+    },
+    {
+        materia: "Historia Universal",
+        n: 8,
+        p: "La Revolución Industrial inició en:",
+        r: "Respuesta: Inglaterra"
+    },
+    {
+        materia: "Historia Universal",
+        n: 9,
+        p: "Uno de los conflictos internacionales actuales es:",
+        r: "Respuesta: El conflicto entre Rusia y Ucrania."
+    },
+    {
+        materia: "Geografía",
+        n: 10,
+        p: "Un índice sociodemográfico mide:",
+        r: "Respuesta: Características de la población."
+    },
+    {
+        materia: "Geografía",
+        n: 11,
+        p: "Los husos horarios sirven para:",
+        r: "Respuesta: Dividir el planeta según la hora oficial."
+    },
+    {
+        materia: "Educación Cívica",
+        n: 12,
+        p: "La Constitución de la República es:",
+        r: "Respuesta: La ley suprema del país."
+    },
+    {
+        materia: "Educación Cívica",
+        n: 13,
+        p: "Los derechos humanos son:",
+        r: "Respuesta: Derechos inherentes a todas las personas."
+    },
+    {
+        materia: "Sociología",
+        n: 14,
+        p: "La sociología estudia principalmente:",
+        r: "Respuesta: La sociedad y las relaciones humanas."
+    },
+    {
+        materia: "Sociología",
+        n: 15,
+        p: "La estratificación social se refiere a:",
+        r: "Respuesta: La división de la sociedad en diferentes niveles."
+    }
+]);
+/* =========================================
+   CIENCIAS SOCIALES - CONTINUACIÓN
+========================================= */
+
+preguntas.push(...[
+    {
+        materia: "Sociología",
+        n: 16,
+        p: "¿Cuál de las siguientes es una institución social?",
+        r: "Respuesta: La familia."
+    },
+    {
+        materia: "Filosofía",
+        n: 17,
+        p: "La filosofía busca principalmente:",
+        r: "Respuesta: Reflexionar sobre la realidad y el conocimiento."
+    },
+    {
+        materia: "Filosofía",
+        n: 18,
+        p: "¿Por qué es importante la filosofía?",
+        r: "Respuesta: Porque desarrolla el pensamiento crítico."
+    },
+    {
+        materia: "Antropología",
+        n: 19,
+        p: "La teoría de la evolución del ser humano fue desarrollada principalmente por:",
+        r: "Respuesta: Charles Darwin."
+    },
+    {
+        materia: "Antropología",
+        n: 20,
+        p: "La cultura de los pueblos hondureños incluye:",
+        r: "Respuesta: Tradiciones, costumbres, lenguas y patrimonio cultural."
+    }
+]);
+
+
+/* =========================================
+   ELEMENTOS QUÍMICOS Y FÓRMULAS
+========================================= */
+
+preguntas.push(...[
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 1,
+        p: "¿Cuál es el símbolo químico del hidrógeno?",
+        r: "Respuesta: H"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 2,
+        p: "¿Cuál es el símbolo del oxígeno?",
+        r: "Respuesta: O"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 3,
+        p: "¿Cuál es el símbolo químico del sodio?",
+        r: "Respuesta: Na"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 4,
+        p: "¿Cuál es el símbolo del potasio?",
+        r: "Respuesta: K"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 5,
+        p: "¿Cuál es el símbolo del hierro?",
+        r: "Respuesta: Fe"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 6,
+        p: "¿Cuál es el símbolo del cobre?",
+        r: "Respuesta: Cu"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 7,
+        p: "¿Cuál es el símbolo químico del oro?",
+        r: "Respuesta: Au"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 8,
+        p: "¿Cuál es el símbolo de la plata?",
+        r: "Respuesta: Ag"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 9,
+        p: "¿Cuál es el símbolo del calcio?",
+        r: "Respuesta: Ca"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 10,
+        p: "¿Cuál es el símbolo químico del magnesio?",
+        r: "Respuesta: Mg"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 11,
+        p: "¿Cuál es el símbolo del cloro?",
+        r: "Respuesta: Cl"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 12,
+        p: "¿Cuál es el símbolo del carbono?",
+        r: "Respuesta: C"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 13,
+        p: "¿Cuál es el símbolo del nitrógeno?",
+        r: "Respuesta: N"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 14,
+        p: "¿Cuál es el símbolo del fósforo?",
+        r: "Respuesta: P"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 15,
+        p: "¿Cuál es el símbolo del azufre?",
+        r: "Respuesta: S"
+    }
+]);
+/* =========================================
+   ELEMENTOS QUÍMICOS Y FÓRMULAS
+   CONTINUACIÓN
+========================================= */
+
+preguntas.push(...[
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 16,
+        p: "¿Cuál es la fórmula química del agua?",
+        r: "Respuesta: H₂O"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 17,
+        p: "¿Cuál es la fórmula del dióxido de carbono?",
+        r: "Respuesta: CO₂"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 18,
+        p: "¿Cuál es la fórmula del cloruro de sodio (sal de mesa)?",
+        r: "Respuesta: NaCl"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 19,
+        p: "¿Cuál es la fórmula del amoníaco?",
+        r: "Respuesta: NH₃"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 20,
+        p: "¿Cuál es la fórmula del metano?",
+        r: "Respuesta: CH₄"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 21,
+        p: "¿Cuál es la fórmula del ácido clorhídrico?",
+        r: "Respuesta: HCl"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 22,
+        p: "¿Cuál es la fórmula del ácido sulfúrico?",
+        r: "Respuesta: H₂SO₄"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 23,
+        p: "¿Cuál es la fórmula del ácido nítrico?",
+        r: "Respuesta: HNO₃"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 24,
+        p: "¿Cuál es la fórmula del hidróxido de sodio?",
+        r: "Respuesta: NaOH"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 25,
+        p: "¿Cuál es la fórmula del carbonato de calcio?",
+        r: "Respuesta: CaCO₃"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 26,
+        p: "¿Qué elemento tiene el símbolo Al?",
+        r: "Respuesta: Aluminio"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 27,
+        p: "¿Qué elemento tiene el símbolo Zn?",
+        r: "Respuesta: Zinc"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 28,
+        p: "¿Qué elemento tiene el símbolo Hg?",
+        r: "Respuesta: Mercurio"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 29,
+        p: "¿Cuál es la fórmula del oxígeno molecular que respiramos?",
+        r: "Respuesta: O₂"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 30,
+        p: "¿Cuál es la fórmula química del ozono?",
+        r: "Respuesta: O₃"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 31,
+        p: "¿Cuál es el símbolo químico del helio?",
+        r: "Respuesta: He"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 32,
+        p: "¿Cuál es el símbolo químico del plomo?",
+        r: "Respuesta: Pb"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 33,
+        p: "¿Cuál es el símbolo químico del estaño?",
+        r: "Respuesta: Sn"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 34,
+        p: "¿Cuál es el símbolo químico del yodo?",
+        r: "Respuesta: I"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 35,
+        p: "¿Cuál es la fórmula química del peróxido de hidrógeno (agua oxigenada)?",
+        r: "Respuesta: H₂O₂"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 36,
+        p: "¿Cuál es la fórmula química del bicarbonato de sodio?",
+        r: "Respuesta: NaHCO₃"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 37,
+        p: "¿Cuál es la fórmula química del óxido de calcio?",
+        r: "Respuesta: CaO"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 38,
+        p: "¿Cuál es el símbolo químico del cromo?",
+        r: "Respuesta: Cr"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 39,
+        p: "¿Cuál es la fórmula química del nitrato de potasio?",
+        r: "Respuesta: KNO₃"
+    },
+    {
+        materia: "Elementos químicos y fórmulas",
+        n: 40,
+        p: "¿Cuál es la fórmula química del dióxido de silicio?",
+        r: "Respuesta: SiO₂"
+    }
+]);
+/* =========================================
+   BANCO DE PREGUNTAS DE ESPAÑOL
+========================================= */
+
+const preguntasEspanol = [
+
+    [
+        "¿Qué es la morfología?",
+        "Rama de la gramática que estudia la estructura interna de las palabras. Estructura interna de las palabras Lexema: raíz de las palabras Morfema: completación de los lexemas Ejemplo: Libro Libr-o Libr-ería Libr-ero Libr-eto"
+    ],
+
+    [
+        "¿Qué son las categorías gramaticales y cuales son algunas de ellas?",
+        "Son esas categorías que agrupan todas las palabras de un idioma. Sustantivo: palabras que se usan para nombrar objetos, animales, personas, etc. Verbo: sirven para expresar acciones Pronombres: sustitutos de los sustantivos Artículos: acompañan al sustantivo dentro de una oración. Adjetivos: describe o califica al sustantivo."
+    ],
+
+    [
+        "¿Qué es la morfosintaxis?",
+        "Estudio de cómo se forman las palabras y se combinan para crear oraciones con sentido. Parte de la lingüística que estudia las reglas y elementos que componen una oración. Sujeto y predicado El perro está triste."
+    ],
+
+    [
+        "¿Qué es la adecuación?",
+        "Es la propiedad de un texto o mensaje que garantiza que se adapte perfectamente a la situación comunicativa. Propiedad del texto para adaptarse al mensaje."
+    ],
+
+    [
+        "¿Qué es la cohesión?",
+        "Es la propiedad textual que permite que las palabras, oraciones y párrafos de un texto se conecten entre sí de forma lógica y ordenada. Mecanismos para unir y crear sentido en los textos."
+    ],
+
+    [
+        "¿Qué es la coherencia?",
+        "Garantiza sentido lógico, unificado, y un propósito claro. Es la relación lógica y armónica entre distintas partes de un todo, lo que evita contradicciones."
+    ],
+
+    [
+        "¿Que es la corrección?",
+        "Cumplimiento de las normas gramaticales, ortográficas y lingüísticas de un idioma. Relaciones Semánticas cómo estrategias de comprensión de lecturas en lo cotidiano y profesional"
+    ],
+
+    [
+        "¿Qué son las relaciones semánticas?",
+        "Conexión de palabras según su significado."
+    ],
+
+    [
+        "¿Qué es la sinonimia?",
+        "Palabras que tienen el mismo significado Feliz Alegre Contento"
+    ],
+
+    [
+        "¿Qué es la antonimia?",
+        "Palabras que tienen significados opuestos Feliz Triste Enojado Amargado"
+    ],
+
+    [
+        "Qué es la hiperonimia?",
+        "Relación entre palabras con significado general y otro especifico. Fruta (general), manzana (especifico)"
+    ],
+
+    [
+        "¿Qué es la polisemia?",
+        "Son palabras con varios significados. Banco: de sentarse Banco: institución financiera"
+    ],
+
+    [
+        "¿Qué es la homonimia?",
+        "Coincidencia en la escritura o pronunciación pero que tienen significados diferentes. Hola: saludo Ola: de mar"
+    ],
+
+    [
+        "¿Qué significa ser explícito?",
+        "Decir algo de manera clara y directa. Ser especicifico. Ejemplo: creo que vamos muy rápido."
+    ],
+
+    [
+        "¿Qué significa ser implícito?",
+        "Información indirecta o no especificada. Ejemplo: el lic cree que somos rayos."
+    ],
+
+    [
+        "¿Qué es la lexicología?",
+        "Rama de la lingüística que se encarga de estudiar el vocabulario de un idioma, significado, uso, origen y evolución."
+    ],
+
+    [
+        "¿Qué es el vocabulario?",
+        "Conjunto de palabras escuchadas y habladas de un idioma. Vocabulario oral: hablar y escuchar Vocabulario de lectura: leídas y escritas"
+    ],
+
+    [
+        "¿Qué es la comprensión de palabras?",
+        "Capacidad de entender el significado de las palabras y usarlas correctamente."
+    ],
+
+    [
+        "¿Qué es la coherencia pragmática?",
+        "Es la propiedad que asegura que un mensaje se adapte perfectamente al contexto en el que se emite. Ejemplo: de la prueba PHUMA /del mundial, Gokú,"
+    ],
+
+    [
+        "¿Qué es la coherencia de contenido?",
+        "Que las ideas se relacionen dentro de un texto. Es la conexión lógica entre las ideas en un texto. Ejemplo: prueba PHUMA (hay que estudiar para ella, puede ser difícil, prepararnos mentalmente)"
+    ],
+
+    [
+        "¿Qué es el mantenimiento del referente?",
+        "Continuidad en el uso de elementos claves a lo largo del texto. Preguntas de Razonamiento Verbal/Comprensión Lectora Fases y aspectos del proceso integral de la comprensión lectora"
+    ],
+
+    [
+        "¿Qué es la comprensión literal?",
+        "Es la capacidad de entender la información que aparece de forma explícita en un texto, es decir, lo que el autor dice directamente, sin hacer interpretaciones."
+    ],
+
+    [
+        "¿Qué es la comprensión inferencial?",
+        "Es la habilidad cognitiva y lectora que nos permite \"leer entre líneas\". Consiste en extraer información implícita (oculta) de un texto o mensaje, combinando las ideas explícitas del autor con nuestros conocimientos previos y experiencias."
+    ],
+
+    [
+        "¿Qué es compression criterial?",
+        "Es la capacidad de analizar, valorar y dar una opinión sobre un texto, basándose en su contenido y en los propios conocimientos del lector. Guía de Estudio para la PHUMA: es amplia en sus temas, se ve difícil, es lógica. Textos literarios y no literarios y sus propiedades textuales (coherencia pragmática, de contenido y mantenimiento de contenido)"
+    ],
+
+    [
+        "¿Qué son los textos literarios?",
+        "Buscan expresión artística y transmitir emociones. Ejemplos: novelas, cuentos, poemas."
+    ],
+
+    [
+        "¿Qué son los textos no literarios?",
+        "Al contrario de los textos literarios no buscan lo artístico sino tiene una finalidad práctica, informativa, expositiva o instructiva. Ejemplo: noticias, documentales, informes, manuales."
+    ],
+
+    [
+        "¿Qué es el lenguaje literal?",
+        "Es cuando las palabras se usan con su significado exacto y directo. Ejemplo: El cielo está nublado."
+    ],
+
+    [
+        "¿Qué es el lenguaje figurado?",
+        "Es aquel en el cual las palabras tienen un significado distinto al original. Ejemplo: Tengo mil cosas que hacer. Mi corazón está en llamas por ella."
+    ],
+
+    [
+        "¿Qué es la intencionalidad del autor?",
+        "Es el propósito o la intención que tiene el autor al escribir un texto. Es decir, lo que quiere lograr o transmitir al lector."
+    ],
+
+    [
+        "¿Son otros aspectos semánticos de las palabras?",
+        "Léxico: conjunto de palabras y expresiones de un idioma. La gramática: estudia las reglas que rigen la construcción de frases, oraciones y párrafos de un idioma. El contexto: circunstancias que rodean aun mensaje y permiten entenderlo correctamente. La estructura de las palabras: organización de palabras y frases. Figuras retóricas en lo cotidiano, ámbito profesional, en literatura nacional y universal"
+    ],
+
+    [
+        "¿Qué son las figuras retóricas y concepto de algunas de ellas?",
+        "Son recursos del lenguaje usados para darle belleza a las palabras en un texto. Algunas figuras retóricas Símil: comparación de un elemento con otro. Ejemplo: Los ojos brillan como estrellas. Hipérbole: exageración de una idea o concepto. Ejemplo: Te lo dije un millón de veces. Metáfora: compara algo literal con algo no literal. Ejemplo: Rizos de oro. Prosopopeya o personificación: Atribuirles rasgos u acciones humanas a objetos inanimados. Ejemplo: El sol me saluda esta mañana. Onomatopeya: representar con palabras los sonidos. Ejemplo: Miau, boom. Hipérbaton: alterar el orden de palabras o frases. Ejemplo desordenado: Miedo me da lo que pueda pasar. Ejemplo ordenado: Me da miedo lo que pueda pasar. Ironía: Cuando se dice lo contrario a lo que realmente se piensa o se describe una situación contradictoria o absurda. Ejemplo: Qué bueno haber reprobado el examen PHUMA Antítesis: dos ideas que se oponen entre sí. Ejemplo: Es tan corto el amor, y tan largo el olvido."
+    ]
+
+];
+
+
+/* =========================================
+   INTEGRAR ESPAÑOL AL BANCO GENERAL
+========================================= */
+
+preguntas.push(
+    ...preguntasEspanol.map((item, i) => ({
+        materia: "Español",
+        n: i + 1,
+        p: item[0],
+        r: item[1]
+    }))
+);
+/* =========================================
+   CIENCIAS NATURALES - BIOLOGÍA
+========================================= */
+
+const preguntasBiologia = [
+
+    [
+        "¿Qué es la biología y cuál es su aplicación?",
+        "La biología es la ciencia que estudia los seres vivos, su origen, estructura, funcionamiento y evolución. Aplicación: medicina, agricultura, veterinaria, conservación del ambiente y biotecnología."
+    ],
+
+    [
+        "¿Cuál es la historia de la biología?",
+        "Se originó con las observaciones de los antiguos griegos. Avanzó con el uso del microscopio, la teoría celular, la evolución de Darwin y la genética moderna."
+    ],
+
+    [
+        "¿Cuáles son las ramas de la biología?",
+        "• Zoología: estudia los animales. • Botánica: estudia las plantas. • Microbiología: estudia los microorganismos. • Genética: estudia la herencia. • Ecología: estudia las relaciones entre seres vivos y ambiente. • Anatomía y Fisiología: estudian la estructura y funciones del cuerpo."
+    ],
+
+    [
+        "¿Qué importancia tiene la biología?",
+        "Permite comprender la vida, prevenir enfermedades, proteger el ambiente y mejorar la producción de alimentos."
+    ],
+
+    [
+        "¿Cuáles son los constituyentes de los seres vivos?",
+        "Están formados por células, agua, biomoléculas (proteínas, lípidos, carbohidratos y ácidos nucleicos) y elementos químicos."
+    ],
+
+    [
+        "¿Cómo se clasifican los seres vivos?",
+        "Depende del sistema de clasificación que se use: Clasificación de 5 reinos (tradicional): • Monera: organismos procariotas (sin núcleo definido), como bacterias. • Protista: organismos principalmente unicelulares con núcleo definido, como protozoos y algas. • Fungi: seres vivos como los hongos, que absorben nutrientes del ambiente. • Plantae: organismos vegetales que realizan fotosíntesis. • Animalia: organismos animales, generalmente multicelulares y con capacidad de movimiento. Clasificación de 6 reinos (actualizada): • Archaea: microorganismos procariotas que viven en ambientes extremos. • Bacteria: microorganismos procariotas comunes, como muchas bacterias. • Protista: seres eucariotas simples, como algas y protozoos. • Fungi: hongos que obtienen alimento por absorción. • Plantae: plantas que producen su alimento mediante fotosíntesis. • Animalia: animales multicelulares que se alimentan de otros organismos."
+    ],
+
+    [
+        "¿Cuáles son algunas características de los seres vivos?",
+        "• Nacen. • Crecen. • Se alimentan. • Respiran. • Se reproducen. • Responden a estímulos. • Mueren."
+    ],
+
+    [
+        "¿Qué son los elementos biogenéticos?",
+        "Son los elementos químicos que forman los seres vivos: carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre."
+    ],
+
+    [
+        "¿Qué son las biomoléculas?",
+        "Son moléculas presentes en los seres vivos: • Carbohidratos: biomoléculas que proporcionan energía rápida al organismo (ejemplo: azúcares y almidones). • Lípidos: biomoléculas que sirven como reserva de energía, forman membranas celulares y ayudan a proteger órganos. • Proteínas: moléculas formadas por aminoácidos que cumplen funciones como formar tejidos, transportar sustancias y actuar como enzimas. • Ácidos nucleicos: moléculas que guardan y transmiten la información genética (ADN y ARN)."
+    ],
+
+    [
+        "¿Qué es la célula?",
+        "Es la unidad básica de estructura y función de todos los seres vivos. Tipos de células • Procariota: sin núcleo definido (bacterias). • Eucariota: con núcleo definido. • Vegetal: tiene pared celular, cloroplastos y gran vacuola. • Animal: no posee pared celular ni cloroplastos. División celular • Mitosis: forma dos células iguales para crecimiento y reparación. • Meiosis: forma cuatro células sexuales con la mitad de cromosomas. Fotosíntesis Proceso por el cual las plantas producen su alimento usando luz solar, agua y dióxido de carbono, liberando oxígeno."
+    ],
+
+    [
+        "¿Qué es la reproducción humana?",
+        "Es el proceso mediante el cual se origina un nuevo ser humano. Fertilidad: capacidad de tener hijos. Fecundación: unión del óvulo y el espermatozoide."
+    ],
+
+    [
+        "¿Qué es la teoría de la herencia?",
+        "Explica cómo los caracteres se transmiten de padres a hijos mediante los genes."
+    ],
+
+    [
+        "¿Qué es la teoría cromosómica?",
+        "Afirma que los genes se encuentran en los cromosomas y se heredan durante la reproducción."
+    ],
+
+    [
+        "¿Qué es la genética?",
+        "Es la ciencia que estudia la herencia y la variación de los seres vivos. • ADN (Ácido desoxirribonucleico): molécula que contiene y guarda la información genética que determina las características de los seres vivos. • ARN (Ácido ribonucleico): molécula que ayuda a copiar y utilizar la información del ADN para fabricar proteínas."
+    ],
+
+    [
+        "¿Qué es la genética humana?",
+        "Estudia la herencia y las enfermedades genéticas en los seres humanos. Genoma humano: conjunto completo del ADN humano. Anomalías hereditarias: enfermedades transmitidas por los genes, como el daltonismo o la hemofilia."
+    ],
+
+    [
+        "¿Qué es la anatomía y fisiología humana?",
+        "• Anatomía: estudia la estructura del cuerpo. • Fisiología: estudia cómo funcionan sus órganos. Sistema esquelético: sostiene y protege el cuerpo. Sistema digestivo: transforma los alimentos en nutrientes. Sistema respiratorio: realiza el intercambio de oxígeno y dióxido de carbono. Sistema circulatorio: transporta sangre, oxígeno y nutrientes."
+    ],
+
+    [
+        "¿Qué es el método científico?",
+        "Es un procedimiento para obtener conocimientos mediante la investigación. o Investigación científica: búsqueda organizada de información. o Etapas del método científico: • Observación: identificar y estudiar un fenómeno o situación. • Planteamiento del problema: formular la pregunta o problema que se quiere investigar. • Hipótesis: propuesta o explicación posible que se puede comprobar. • Experimentación: realizar pruebas o procedimientos para comprobar la hipótesis. • Análisis de resultados: estudiar e interpretar los datos obtenidos. • Conclusión: determinar si la hipótesis fue aceptada o rechazada según los resultados. o Hipótesis: posible respuesta al problema. o Variables: factores que cambian durante un experimento. o Planteamiento del problema: pregunta que se desea resolver. o Bases teóricas: información previa sobre el tema. o Métodos y diseños de proyectos científicos: planificación de la investigación y forma de obtener datos."
+    ]
+
+];
+
+
+/* =========================================
+   CIENCIAS NATURALES - QUÍMICA
+========================================= */
+
+const preguntasQuimica = [
+
+    [
+        "¿Qué es la química como ciencia, ramas y su aplicación?",
+        "La química estudia la composición, propiedades y transformaciones de la materia. Ramas: • Química orgánica: estudia los compuestos que contienen carbono, especialmente los de los seres vivos. • Química inorgánica: estudia los compuestos que no pertenecen principalmente a los orgánicos, como minerales y metales. • Química analítica: estudia la composición de las sustancias y cómo identificarlas o medirlas. • Química física: estudia los principios físicos que explican los cambios y propiedades de la materia. • Bioquímica: estudia las reacciones químicas de los seres vivos. Aplicaciones: medicina, alimentos, industria, agricultura y medio ambiente."
+    ],
+
+    [
+        "¿Qué y cuáles son los tipos de compuestos químicos inorgánicos?",
+        "• Óxidos: oxígeno + otro elemento. • Hidruros: hidrógeno + metal. • Ácidos: producen hidrógeno en solución. • Peróxidos: contienen oxígeno en forma especial (O₂²⁻). • Hidróxidos: bases con el grupo OH. • Sales: resultado de la reacción entre un ácido y una base."
+    ],
+
+    [
+        "¿Cómo se da la contaminación por sustancias químicas de uso diario?",
+        "Por el uso y desecho inadecuado de detergentes, pinturas, pilas, medicamentos, aerosoles y productos de limpieza."
+    ],
+
+    [
+        "¿Cómo se da la contaminación del suelo y del agua?",
+        "Por basura, aguas residuales, derrames de petróleo, fertilizantes, pesticidas y desechos industriales."
+    ],
+
+    [
+        "¿Cuáles son las sustancias químicas de uso en el hogar?",
+        "• Detergentes. • Cloro. • Jabones. • Desinfectantes. • Insecticidas. • Pinturas. • Limpiadores."
+    ],
+
+    [
+        "¿Qué son los agroquímicos?",
+        "Son productos químicos utilizados para proteger cultivos y mejorar la producción. • Herbicidas: eliminan malezas. • Insecticidas: eliminan insectos. • Fungicidas: combaten hongos. • Nematicidas: eliminan nematodos. • Acaricidas: eliminan ácaros. • Fertilizantes: aportan nutrientes al suelo. • Otros: reguladores de crecimiento y bioestimulantes."
+    ],
+
+    [
+        "¿Cómo impactan los agroquímicos en los productos alimenticios?",
+        "Si se usan en exceso pueden dejar residuos en hortalizas, frutas y vegetales, afectar la salud y contaminar el ambiente."
+    ]
+
+];
+
+
+/* =========================================
+   CIENCIAS NATURALES - FÍSICA
+========================================= */
+
+const preguntasFisica = [
+
+    [
+        "¿Qué es la física?",
+        "Es la ciencia que estudia la materia, la energía, el movimiento y las fuerzas."
+    ],
+
+    [
+        "¿Cuáles son las ramas de la física?",
+        "• Mecánica. • Termodinámica. • Óptica. • Acústica. • Electricidad y magnetismo. • Física moderna."
+    ],
+
+    [
+        "Tipos de movimiento",
+        "Movimiento Rectilíneo Uniforme (MRU): movimiento en línea recta con velocidad constante. Otros movimientos: • Movimiento Rectilíneo Uniformemente Variado (MRUV): movimiento en línea recta donde la velocidad cambia de manera constante (tiene aceleración constante). • Movimiento Circular: movimiento en una trayectoria circular alrededor de un punto o eje. • Movimiento Parabólico: movimiento que sigue una trayectoria en forma de parábola, como un objeto lanzado al aire. • Movimiento Armónico Simple (MAS): movimiento de ida y vuelta alrededor de una posición de equilibrio (ejemplo: un péndulo o resorte). • Movimiento Uniforme: movimiento donde un cuerpo recorre distancias iguales en tiempos iguales con velocidad constante. • Movimiento Acelerado: movimiento donde la velocidad aumenta con el tiempo. • Movimiento Desacelerado: movimiento donde la velocidad disminuye con el tiempo. • Movimiento Oscilatorio: movimiento repetitivo de un lado a otro alrededor de un punto de equilibrio."
+    ],
+
+    [
+        "¿Qué es el trabajo mecánico?",
+        "Es la energía transferida cuando una fuerza mueve un objeto. Fuerza: acción que cambia el movimiento o forma de un cuerpo. Trabajo mecánico: fuerza aplicada × distancia recorrida. Energía mecánica: suma de la energía cinética y potencial. Energía cinética: energía del movimiento. Energía potencial: energía almacenada por la posición o altura."
+    ],
+
+    [
+        "¿Qué y cuáles son los tipos de energía en la naturaleza?",
+        "La energía es la capacidad para realizar trabajo o producir cambios. • Eólica: proviene del viento. • Eléctrica: producida por el movimiento de cargas eléctricas. • Química: almacenada en sustancias y alimentos. • Nuclear: proviene del núcleo de los átomos. • Mareomotriz: obtenida del movimiento de las mareas. • Biomasa: producida a partir de materia orgánica. • Hídrica: obtenida del movimiento del agua."
+    ]
+
+];
+
+
+/* =========================================
+   INTEGRAR BIOLOGÍA AL BANCO GENERAL
+========================================= */
+
+preguntas.push(
+    ...preguntasBiologia.map((item, i) => ({
+        materia: "Biología",
+        n: i + 1,
+        p: item[0],
+        r: item[1]
+    }))
+);
+
+
+/* =========================================
+   INTEGRAR QUÍMICA AL BANCO GENERAL
+========================================= */
+
+preguntas.push(
+    ...preguntasQuimica.map((item, i) => ({
+        materia: "Química",
+        n: i + 18,
+        p: item[0],
+        r: item[1]
+    }))
+);
+
+
+/* =========================================
+   INTEGRAR FÍSICA AL BANCO GENERAL
+========================================= */
+
+preguntas.push(
+    ...preguntasFisica.map((item, i) => ({
+        materia: "Física",
+        n: i + 25,
+        p: item[0],
+        r: item[1]
+    }))
+);
+/* =========================================
+   MATEMÁTICAS - EJERCICIOS DEL 1 AL 30
+========================================= */
+
+const preguntasMatematicas = [
+
+    [
+        1,
+        "Un cuaderno y un lápiz cuestan 25 lempiras. Dos cuadernos y un lápiz cuestan 40 lempiras. ¿Cuánto cuesta cada uno?",
+        "Respuesta: Cuaderno L 15, Lápiz L 10"
+    ],
+    [
+        2,
+        "Una botella de agua y una bolsa de papas cuestan 30 lempiras. Tres bolsas de papas y una botella de agua cuestan 50 lempiras. ¿Cuánto cuesta cada producto?",
+        "Respuesta: Papas L 10, Agua L 20"
+    ],
+    [
+        3,
+        "Una camisa y una gorra cuestan 180 lempiras. Dos camisas y una gorra cuestan 280 lempiras. ¿Cuánto cuesta cada artículo?",
+        "Respuesta: Camisa L 100, Gorra L 80"
+    ],
+    [
+        4,
+        "Un refresco y una hamburguesa cuestan 90 lempiras. Dos hamburguesas y un refresco cuestan 150 lempiras. ¿Cuánto cuesta cada producto?",
+        "Respuesta: Hamburguesa L 60, Refresco L 30"
+    ],
+    [
+        5,
+        "Un pastel y un café cuestan 70 lempiras. Dos pasteles y un café cuestan 110 lempiras. ¿Cuánto cuesta cada uno?",
+        "Respuesta: Pastel L 40, Café L 30"
+    ],
+    [
+        6,
+        "Un maestro desea repartir 18 lápices, 36 borradores y 54 reglas en partes iguales. ¿Cuál es la mayor cantidad de estudiantes?",
+        "Respuesta: 18"
+    ],
+    [
+        7,
+        "Se quieren repartir 20 manzanas, 40 peras y 60 naranjas en partes iguales. ¿Cuál es la mayor cantidad de personas?",
+        "Respuesta: 20"
+    ],
+    [
+        8,
+        "Una profesora tiene 16 cuadernos, 32 libros y 48 lápices para repartir. ¿Cuál es la mayor cantidad de estudiantes?",
+        "Respuesta: 16"
+    ],
+    [
+        9,
+        "Se deben distribuir 15 chocolates, 45 caramelos y 75 galletas en partes iguales. ¿Cuál es la mayor cantidad de niños?",
+        "Respuesta: 15"
+    ],
+    [
+        10,
+        "Una tienda reparte 24 jugos, 36 panes y 60 dulces en partes iguales. ¿Cuál es la mayor cantidad de personas?",
+        "Respuesta: 12"
+    ],
+    [
+        11,
+        "Se desea cercar un terreno triangular cuyos lados miden 5, 7 y 9 metros. El metro de malla cuesta L 60 y la mano de obra cuesta L 900. ¿Cuánto se gastará?",
+        "Respuesta: L 2,160"
+    ],
+    [
+        12,
+        "Un terreno triangular tiene lados de 8, 9 y 10 metros. El metro de malla cuesta L 40 y la mano de obra L 800. ¿Cuál es el costo total?",
+        "Respuesta: L 1,880"
+    ],
+    [
+        13,
+        "Se cercará un terreno con lados de 12, 13 y 15 metros. La malla cuesta L 30 por metro y la mano de obra L 1,200. ¿Cuánto costará?",
+        "Respuesta: L 2,400"
+    ],
+    [
+        14,
+        "Los lados de un terreno triangular miden 9, 11 y 14 metros. El metro de malla vale L 45 y la mano de obra L 900. ¿Cuánto dinero se gastará?",
+        "Respuesta: L 2,430"
+    ],
+    [
+        15,
+        "Un terreno triangular tiene lados de 10, 10 y 12 metros. El metro de malla cuesta L 55 y la mano de obra L 1,000. ¿Cuál será el costo total?",
+        "Respuesta: L 2,760"
+    ],
+    [
+        16,
+        "Observa la siguiente secuencia: 2, 3, 5, 8, 13, 21, 34, __, 89 ¿Cuál es el número faltante?",
+        "Respuesta: 55"
+    ],
+    [
+        17,
+        "Completa la sucesión: 3, 6, 9, 12, 15, __, 21",
+        "Respuesta: 18"
+    ],
+    [
+        18,
+        "Encuentra el número que falta. 5, 10, 20, 40, __, 160",
+        "Respuesta: 80"
+    ],
+    [
+        19,
+        "Completa la secuencia. 100, 90, 80, 70, __, 50",
+        "Respuesta: 60"
+    ],
+    [
+        20,
+        "Observa la sucesión. 1, 4, 9, 16, 25, __, 49",
+        "Respuesta: 36"
+    ],
+    [
+        21,
+        "En un equipo deportivo, por cada 4 niñas hay 5 niños. Si hay 20 niños, ¿cuántas niñas hay?",
+        "Respuesta: 16"
+    ],
+    [
+        22,
+        "En una biblioteca, por cada 2 libros de ciencia hay 5 de historia. Si hay 10 libros de ciencia, ¿cuántos libros de historia hay?",
+        "Respuesta: 25"
+    ],
+    [
+        23,
+        "En una granja, por cada 3 vacas hay 7 ovejas. Si hay 21 ovejas, ¿cuántas vacas hay?",
+        "Respuesta: 9"
+    ],
+    [
+        24,
+        "En una caja, por cada 5 lápices hay 2 borradores. Si hay 25 lápices, ¿cuántos borradores hay?",
+        "Respuesta: 10"
+    ],
+    [
+        25,
+        "Por cada 6 bicicletas hay 4 motocicletas. Si hay 18 bicicletas, ¿cuántas motocicletas hay?",
+        "Respuesta: 12"
+    ],
+    [
+        26,
+        "La suma de dos números es 18. El doble del primero más el triple del segundo es 44. ¿Cuáles son los números?",
+        "Respuesta: x = 10, y = 8"
+    ],
+    [
+        27,
+        "La suma de dos números es 15. El triple del primero más el doble del segundo es 40. ¿Cuáles son los números?",
+        "Respuesta: x = 10, y = 5"
+    ],
+    [
+        28,
+        "La suma de dos números es 20. El doble del primero más el segundo es 32. ¿Cuáles son los números?",
+        "Respuesta: x = 12, y = 8"
+    ],
+    [
+        29,
+        "La suma de dos números es 16. El primer número más el doble del segundo es 22. ¿Cuáles son los números?",
+        "Respuesta: x = 10, y = 6"
+    ],
+    [
+        30,
+        "La suma de dos números es 14. El triple del primero más el segundo es 30. ¿Cuáles son los números?",
+        "Respuesta: x = 8, y = 6"
+    ]
+
+];
+/* =========================================
+   MATEMÁTICAS - EJERCICIOS DEL 31 AL 90
+========================================= */
+
+preguntasMatematicas.push(
+
+    [
+        31,
+        "Un montacargas puede levantar como máximo 3,000 libras. Cada caja pesa 25 libras y el operador pesa 150 libras. ¿Cuál es el número máximo de cajas que puede transportar en un solo viaje?",
+        "Respuesta: 114"
+    ],
+    [
+        32,
+        "Un ascensor soporta un peso máximo de 2,500 libras. Cada saco pesa 30 libras y el trabajador pesa 100 libras. ¿Cuál es la mayor cantidad de sacos que puede subir?",
+        "Respuesta: 80"
+    ],
+    [
+        33,
+        "Una plataforma puede cargar hasta 1,800 libras. Cada barril pesa 40 libras y el empleado pesa 160 libras. ¿Cuántos barriles puede transportar como máximo?",
+        "Respuesta: 41"
+    ],
+    [
+        34,
+        "Un elevador industrial soporta un peso máximo de 2,200 libras. Cada caja pesa 18 libras y el trabajador pesa 130 libras. ¿Cuál es el mayor número de cajas que puede transportar?",
+        "Respuesta: 115"
+    ],
+    [
+        35,
+        "Un ascensor tiene una capacidad máxima de 1,500 libras. Cada paquete pesa 35 libras y el empleado pesa 100 libras. ¿Cuál es el número máximo de paquetes que puede subir?",
+        "Respuesta: 40"
+    ],
+    [
+        36,
+        "En una empresa, los salarios de los empleados están entre L 14,000.00 y L 22,000.00. ¿Cuál es el promedio de los salarios y cuál es la desviación estándar?",
+        "El enunciado no permite determinar una respuesta válida con los datos dados."
+    ],
+    [
+        37,
+        "Los ingresos mensuales de un grupo de trabajadores están entre L 20,000.00 y L 30,000.00. ¿Cuál es el promedio de los ingresos y cuál es la desviación estándar?",
+        "El enunciado no permite determinar una respuesta válida con los datos dados."
+    ],
+    [
+        38,
+        "Los precios de unos equipos están entre L 8,000.00 y L 16,000.00. ¿Cuál es el promedio de los precios y cuál es la desviación estándar?",
+        "El enunciado no permite determinar una respuesta válida con los datos dados."
+    ],
+    [
+        39,
+        "El precio de unas motocicletas está entre L 60,000.00 y L 80,000.00. ¿Cuál es el promedio de los precios y cuál es la desviación estándar?",
+        "El enunciado no permite determinar una respuesta válida con los datos dados."
+    ],
+    [
+        40,
+        "Los costos de unas computadoras están entre L 25,000.00 y L 35,000.00. ¿Cuál es el promedio de los costos y cuál es la desviación estándar?",
+        "El enunciado no permite determinar una respuesta válida con los datos dados."
+    ],
+
+    /* IMPUESTOS Y PORCENTAJES */
+
+    [
+        41,
+        "El ISV en Honduras es del 15%. Si una refrigeradora cuesta L 8,000.00, ¿cuánto se paga de impuesto?",
+        "Respuesta: L 1,200"
+    ],
+    [
+        42,
+        "Una computadora tiene un precio de L 12,000.00. Si el ISV es del 15%, ¿cuál es el impuesto?",
+        "Respuesta: L 1,800"
+    ],
+    [
+        43,
+        "Un celular cuesta L 5,000.00. ¿Cuánto se paga de ISV si el impuesto es del 15%?",
+        "Respuesta: L 750"
+    ],
+    [
+        44,
+        "Una estufa cuesta L 9,000.00. ¿Cuál es el impuesto sobre venta (15%)?",
+        "Respuesta: L 1,350"
+    ],
+    [
+        45,
+        "Un juego de sala cuesta L 20,000.00. ¿Cuánto corresponde pagar de ISV (15%)?",
+        "Respuesta: L 3,000"
+    ],
+
+    /* VOLUMEN Y CAPACIDAD */
+
+    [
+        46,
+        "Una cisterna mide 6 m de largo, 4 m de ancho y 3 m de profundidad. ¿Cuál es su capacidad máxima?",
+        "Respuesta: 72 m³"
+    ],
+    [
+        47,
+        "Una caja de agua mide 5 m de largo, 2 m de ancho y 4 m de alto. ¿Cuál es su volumen?",
+        "Respuesta: 40 m³"
+    ],
+    [
+        48,
+        "Un depósito tiene 8 m de largo, 3 m de ancho y 2 m de alto. ¿Cuántos metros cúbicos puede contener?",
+        "Respuesta: 48 m³"
+    ],
+    [
+        49,
+        "Una piscina mide 10 m de largo, 5 m de ancho y 2 m de profundidad. ¿Cuál es su capacidad máxima?",
+        "Respuesta: 100 m³"
+    ],
+    [
+        50,
+        "Una caja tiene 7 m de largo, 2 m de ancho y 3 m de alto. ¿Cuál es su volumen?",
+        "Respuesta: 42 m³"
+    ],
+
+    /* ECUACIONES */
+
+    [
+        51,
+        "Dos números suman 14. El doble del primero más el segundo es 20. ¿Cuál es el mayor número?",
+        "Respuesta: 8"
+    ],
+    [
+        52,
+        "Dos números suman 18. El triple del primero más el segundo es 30. ¿Cuál es el mayor número?",
+        "Respuesta: 12"
+    ],
+    [
+        53,
+        "Dos números suman 16. El doble del primero más el segundo es 22. ¿Cuál es el mayor número?",
+        "Respuesta: 10"
+    ],
+    [
+        54,
+        "Dos números suman 22. El doble del primero más el segundo es 34. ¿Cuál es el mayor número?",
+        "Respuesta: 12"
+    ],
+    [
+        55,
+        "Dos números suman 30. El doble del primero más el segundo es 40. ¿Cuál es el mayor número?",
+        "Respuesta: 20"
+    ],
+
+    /* ÁREAS Y DIMENSIONES */
+
+    [
+        56,
+        "Un jardín rectangular tiene un área de 32 m². Su largo es 4 m mayor que el ancho. ¿Cuáles son sus dimensiones?",
+        "Respuesta: 8 m de largo y 4 m de ancho"
+    ],
+    [
+        57,
+        "Una cancha infantil tiene un área de 45 m². Su largo mide 4 m más que su ancho. ¿Cuáles son sus dimensiones?",
+        "Respuesta: 9 m de largo y 5 m de ancho"
+    ],
+    [
+        58,
+        "Un terreno rectangular tiene un área de 60 m². Su largo es 5 m mayor que el ancho. ¿Cuáles son sus dimensiones?",
+        "El enunciado no permite determinar una respuesta válida con los datos dados."
+    ],
+    [
+        59,
+        "Un cartel publicitario tiene un área de 72 m². Su largo es 2 m mayor que su ancho. ¿Cuáles son sus dimensiones?",
+        "El enunciado no permite determinar una respuesta válida con los datos dados."
+    ],
+    [
+        60,
+        "Un huerto rectangular tiene un área de 84 m². Su largo es 5 m mayor que su ancho. ¿Cuáles son sus dimensiones?",
+        "Respuesta: 12 m de largo y 7 m de ancho"
+    ],
+
+    /* ESTADÍSTICA */
+
+    [
+        61,
+        "En una fábrica, el promedio de la estatura de los trabajadores es de 170 cm, con una desviación estándar de 5 cm. ¿En qué intervalo de estaturas es más probable que se encuentre un trabajador?",
+        "Respuesta: Entre 165 cm y 175 cm"
+    ],
+    [
+        62,
+        "En una universidad, el promedio de las calificaciones de los estudiantes es de 80 puntos, con una desviación estándar de 4 puntos. ¿En qué intervalo de calificaciones es más probable que se encuentre un estudiante?",
+        "Respuesta: Entre 76 y 84 puntos"
+    ],
+    [
+        63,
+        "En una empresa, el promedio del peso de los empleados es de 70 kg, con una desviación estándar de 3 kg. ¿En qué intervalo de peso es más probable que se encuentre un empleado?",
+        "Respuesta: Entre 67 kg y 73 kg"
+    ],
+    [
+        64,
+        "En una escuela, el promedio del tiempo que tardan los estudiantes en completar un examen es de 60 minutos, con una desviación estándar de 8 minutos. ¿En qué intervalo de tiempo es más probable que se encuentre un estudiante?",
+        "Respuesta: Entre 52 y 68 minutos"
+    ],
+    [
+        65,
+        "En un hospital, el promedio de la presión arterial sistólica de un grupo de pacientes es de 120 mmHg, con una desviación estándar de 10 mmHg. ¿En qué intervalo de presión arterial es más probable que se encuentre un paciente?",
+        "Respuesta: Entre 110 y 130 mmHg"
+    ],
+
+    /* MÁXIMO COMÚN DIVISOR */
+
+    [
+        66,
+        "Dados los números 12 y 18, ¿Cuál es el máximo común divisor?",
+        "Respuesta: 6"
+    ],
+    [
+        67,
+        "Dados los números 15 y 25, ¿Cuál es el máximo común divisor?",
+        "Respuesta: 5"
+    ],
+    [
+        68,
+        "Dados los números 24 y 36, ¿Cuál es el máximo común divisor?",
+        "Respuesta: 12"
+    ],
+    [
+        69,
+        "Dados los números 14 y 35, ¿Cuál es el máximo común divisor?",
+        "Respuesta: 7"
+    ],
+    [
+        70,
+        "Dados los números 16 y 20, ¿Cuál es el máximo común divisor?",
+        "Respuesta: 4"
+    ],
+
+    /* TEOREMA DE PITÁGORAS */
+
+    [
+        71,
+        "Un agricultor coloca una escalera apoyada contra una pared. La base de la escalera está a 5 metros de la pared y la altura que alcanza es de 12 metros. ¿Cuánto mide la escalera?",
+        "Respuesta: 13 metros"
+    ],
+    [
+        72,
+        "Un cable sostiene un poste desde la parte superior hasta un punto en el suelo. La distancia desde la base del poste hasta el punto donde está sujeto el cable es de 7 metros, y el poste mide 24 metros de altura. ¿Cuánto mide el cable?",
+        "Respuesta: 25 metros"
+    ],
+    [
+        73,
+        "Un niño eleva una cometa con una cuerda. La cometa se encuentra a 15 metros de altura y la distancia horizontal desde el niño hasta el punto debajo de la cometa es de 8 metros. ¿Cuánto mide la cuerda de la cometa?",
+        "Respuesta: 17 metros"
+    ],
+    [
+        74,
+        "Una rampa para personas con discapacidad tiene una altura de 9 metros y ocupa una distancia horizontal de 12 metros. ¿Cuánto mide la rampa?",
+        "Respuesta: 15 metros"
+    ],
+    [
+        75,
+        "Un bombero coloca una escalera desde el suelo hasta una ventana ubicada a 40 metros de altura. La base de la escalera se encuentra a 9 metros de distancia de la pared. ¿Cuánto mide la escalera?",
+        "Respuesta: 41 metros"
+    ],
+    [
+        76,
+        "Un agricultor quiere colocar una tubería desde una esquina de un terreno rectangular hasta la esquina opuesta. El terreno mide 7 metros de ancho y 10 metros de largo. ¿Cuánto mide la tubería?",
+        "Respuesta: √149 m"
+    ],
+    [
+        77,
+        "Una escalera está apoyada contra una pared. La base de la escalera está a 4 metros de la pared y alcanza una altura de 9 metros. ¿Cuánto mide la escalera?",
+        "Respuesta: √97 m"
+    ],
+    [
+        78,
+        "Un parque rectangular tiene 14 metros de largo y 8 metros de ancho. Se desea conocer la distancia diagonal entre dos esquinas opuestas. ¿Cuánto mide aproximadamente la diagonal en forma exacta?",
+        "Respuesta: √260 m"
+    ],
+    [
+        79,
+        "Un dron se desplaza desde un punto del suelo hasta una altura de 13 metros, recorriendo horizontalmente 6 metros. ¿Cuál es la distancia recorrida por el dron?",
+        "Respuesta: √205 m"
+    ],
+    [
+        80,
+        "Una cancha rectangular mide 18 metros de largo y 11 metros de ancho. Un jugador corre desde una esquina hasta la esquina contraria. ¿Cuál es la distancia diagonal que recorre?",
+        "Respuesta: √445 m"
+    ],
+
+    /* VOLUMEN DE FIGURAS GEOMÉTRICAS */
+
+    [
+        81,
+        "Una fábrica produce latas cilíndricas de pintura. Una lata tiene un radio de 5 cm y una altura de 12 cm. ¿Cuál es el volumen de pintura que puede contener?",
+        "Respuesta: 942 cm³"
+    ],
+    [
+        82,
+        "Una pecera tiene forma de prisma rectangular con 80 cm de largo, 40 cm de ancho y 50 cm de alto. ¿Cuál es la capacidad máxima de agua que puede contener?",
+        "Respuesta: 160,000 cm³"
+    ],
+    [
+        83,
+        "Una empresa fabrica pelotas decorativas con forma esférica. Cada pelota tiene un radio de 6 cm. ¿Cuál es el volumen de una pelota?",
+        "Respuesta: 904.32 cm³"
+    ],
+    [
+        84,
+        "Una caja de almacenamiento tiene forma de cubo y cada lado mide 15 cm. ¿Cuál es su volumen?",
+        "Respuesta: 3,375 cm³"
+    ],
+    [
+        85,
+        "Un recipiente para helado tiene forma de cono con un radio de 3 cm y una altura de 10 cm. ¿Cuál es su volumen?",
+        "Respuesta: 94.2 cm³"
+    ],
+    [
+        86,
+        "Un tanque de agua tiene forma cilíndrica. Su radio es de 4 metros y su altura es de 10 metros. ¿Cuántos metros cúbicos de agua puede almacenar?",
+        "Respuesta: 502.4 m³"
+    ],
+    [
+        87,
+        "Un almacén tiene una habitación rectangular de 6 m de largo, 5 m de ancho y 3 m de alto. ¿Cuál es el volumen del espacio?",
+        "Respuesta: 90 m³"
+    ],
+    [
+        88,
+        "Un tanque de gas decorativo tiene forma esférica y un radio de 4 metros. ¿Cuál es su volumen?",
+        "Respuesta: 267.94 m³"
+    ],
+    [
+        89,
+        "Un dado gigante utilizado en una actividad escolar tiene lados de 20 cm. ¿Cuál es su volumen?",
+        "Respuesta: 8,000 cm³"
+    ],
+    [
+        90,
+        "Un depósito con forma de cono tiene un radio de 7 m y una altura de 9 m. ¿Cuál es su volumen?",
+        "Respuesta: 461.58 m³"
+    ]
+
+);
+
+
+/* =========================================
+   INTEGRAR MATEMÁTICAS AL BANCO GENERAL
+========================================= */
+
+preguntas.push(
+    ...preguntasMatematicas.map(item => ({
+        materia: "Matemáticas",
+        n: item[0],
+        p: item[1],
+        r: item[2]
+    }))
+);
+/* =========================================
+   TABLA PERIÓDICA
+========================================= */
+
 const elementos = [
-["Hidrógeno","H"],["Oxígeno","O"],["Carbono","C"],["Nitrógeno","N"],["Sodio","Na"],["Cloro","Cl"],["Calcio","Ca"],["Potasio","K"],["Azufre","S"],["Fósforo","P"],["Magnesio","Mg"],["Aluminio","Al"],["Hierro","Fe"],["Cobre","Cu"],["Zinc","Zn"],["Plata","Ag"],["Oro","Au"],["Mercurio","Hg"],["Plomo","Pb"],["Silicio","Si"],["Litio","Li"],["Berilio","Be"],["Boro","B"],["Flúor","F"],["Bromo","Br"],["Yodo","I"],["Helio","He"],["Neón","Ne"],["Argón","Ar"],["Níquel","Ni"],["Estaño","Sn"],["Cobalto","Co"],["Cromo","Cr"],["Manganeso","Mn"],["Bario","Ba"],["Platino","Pt"],["Uranio","U"],["Cadmio","Cd"],["Arsénico","As"],["Selenio","Se"]
-];
-
-const views=[...document.querySelectorAll(".view")];
-function showView(id){views.forEach(v=>v.classList.toggle("active",v.id===id));document.querySelectorAll(".nav-link").forEach(b=>b.classList.toggle("active",b.dataset.view===id));document.getElementById("mainNav").classList.remove("open");window.scrollTo({top:0,behavior:"smooth"});}
-document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.view)));
-document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.go)));
-document.getElementById("menuToggle").addEventListener("click",()=>document.getElementById("mainNav").classList.toggle("open"));
-
-function renderQuestions(subject="Historia de Honduras"){
- const list=preguntas.filter(q=>q.materia===subject);
- document.getElementById("questionArea").innerHTML=list.map(q=>`<article class="question-card"><span class="question-number">PREGUNTA ${q.n} · ${q.materia.toUpperCase()}</span><h3>${q.p}</h3><div class="answer"><b>Respuesta:</b> ${q.r}</div></article>`).join("")||'<p class="empty">Este tema todavía no tiene preguntas en esta versión de prueba.</p>';
-}
-const sidebar=document.querySelector('.subject-list');sidebar.innerHTML='';for(const m of [...new Set(preguntas.map(q=>q.materia))]){const b=document.createElement('button');b.className='subject'+(m==='Historia de Honduras'?' active':'');b.dataset.subject=m;b.textContent=m+' ';const count=document.createElement('span');count.textContent=preguntas.filter(q=>q.materia===m).length;b.append(count);sidebar.append(b);}
- document.querySelectorAll(".subject").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".subject").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderQuestions(b.dataset.subject);}));
-renderQuestions();
-
-function renderElements(term=""){
- const filtered=elementos.filter(([name,symbol])=>(name+" "+symbol).toLowerCase().includes(term.toLowerCase()));
- document.getElementById("elementCount").textContent=`${filtered.length} elemento${filtered.length===1?"":"s"}`;
- document.getElementById("elementGrid").innerHTML=filtered.map(([name,symbol])=>`<div class="element-card"><div class="number">#${elementos.findIndex(e=>e[0]===name)+1}</div><div class="symbol">${symbol}</div><div class="name">${name}</div></div>`).join("")||'<p class="empty">No se encontraron elementos.</p>';
-}
-document.getElementById("elementSearch").addEventListener("input",e=>renderElements(e.target.value));renderElements();
-
-const quizPool=[
- {q:"¿En qué fecha se dio la independencia de Honduras?",a:["15 de septiembre de 1821","15 de septiembre de 1839","1 de julio de 1824","12 de octubre de 1492"],correct:0,why:"El cuestionario indica el 15 de septiembre de 1821."},
- {q:"¿Qué países formaron parte de la federación centroamericana mencionada en el documento?",a:["Honduras, Panamá, Belice, México y Guatemala","Guatemala, El Salvador, Honduras, Nicaragua y Costa Rica","Honduras, Cuba, Haití, Jamaica y Nicaragua","Guatemala, México, Honduras, Panamá y Costa Rica"],correct:1,why:"El documento enumera Guatemala, El Salvador, Honduras, Nicaragua y Costa Rica."},
- {q:"¿Qué estudia la sociología?",a:["Los elementos químicos","Los planetas y sus órbitas","La sociedad y las relaciones entre las personas","La estructura interna de la Tierra"],correct:2,why:"Esa es la definición que aparece en el cuestionario."},
- {q:"¿Cuál es el símbolo químico del hierro?",a:["Ir","Fe","He","H"],correct:1,why:"En la tabla de elementos, Hierro corresponde al símbolo Fe."},
- {q:"¿Qué son los husos horarios?",a:["Las capas de la atmósfera","Las 24 zonas horarias imaginarias de la Tierra","Los movimientos de la Luna","Las estaciones del año"],correct:1,why:"El documento los define como 24 zonas horarias imaginarias de 15°."},
- {q:"¿Cuál de estas es una civilización antigua incluida en el documento?",a:["Mesopotamia","Canadá","Australia","Islandia"],correct:0,why:"Mesopotamia aparece entre las civilizaciones antiguas enumeradas."},
- {q:"¿Cuál es el símbolo químico del oro?",a:["Or","O","Au","Ag"],correct:2,why:"En la tabla de elementos, Oro corresponde al símbolo Au."},
- {q:"¿Qué es la Constitución de la República?",a:["Un tratado comercial","El documento jurídico fundamental de un país","Una organización internacional","Un reglamento escolar"],correct:1,why:"Así la define el cuestionario de Ciencias Sociales."}
-];
-
-const diasQuiz = diasHonduras.map(item => ({
- q:item[0], a:item[1], correct:item[2],
- why:`La respuesta señalada en el documento de práctica es: ${item[1][item[2]]}.`
+    ["H", "Hidrógeno"],
+    ["He", "Helio"],
+    ["Li", "Litio"],
+    ["Be", "Berilio"],
+    ["B", "Boro"],
+    ["C", "Carbono"],
+    ["N", "Nitrógeno"],
+    ["O", "Oxígeno"],
+    ["F", "Flúor"],
+    ["Ne", "Neón"],
+    ["Na", "Sodio"],
+    ["Mg", "Magnesio"],
+    ["Al", "Aluminio"],
+    ["Si", "Silicio"],
+    ["P", "Fósforo"],
+    ["S", "Azufre"],
+    ["Cl", "Cloro"],
+    ["Ar", "Argón"],
+    ["K", "Potasio"],
+    ["Ca", "Calcio"],
+    ["Sc", "Escandio"],
+    ["Ti", "Titanio"],
+    ["V", "Vanadio"],
+    ["Cr", "Cromo"],
+    ["Mn", "Manganeso"],
+    ["Fe", "Hierro"],
+    ["Co", "Cobalto"],
+    ["Ni", "Níquel"],
+    ["Cu", "Cobre"],
+    ["Zn", "Zinc"],
+    ["Ga", "Galio"],
+    ["Ge", "Germanio"],
+    ["As", "Arsénico"],
+    ["Se", "Selenio"],
+    ["Br", "Bromo"],
+    ["Kr", "Kriptón"],
+    ["Rb", "Rubidio"],
+    ["Sr", "Estroncio"],
+    ["Y", "Itrio"],
+    ["Zr", "Circonio"],
+    ["Nb", "Niobio"],
+    ["Mo", "Molibdeno"],
+    ["Tc", "Tecnecio"],
+    ["Ru", "Rutenio"],
+    ["Rh", "Rodio"],
+    ["Pd", "Paladio"],
+    ["Ag", "Plata"],
+    ["Cd", "Cadmio"],
+    ["In", "Indio"],
+    ["Sn", "Estaño"],
+    ["Sb", "Antimonio"],
+    ["Te", "Telurio"],
+    ["I", "Yodo"],
+    ["Xe", "Xenón"],
+    ["Cs", "Cesio"],
+    ["Ba", "Bario"],
+    ["La", "Lantano"],
+    ["Ce", "Cerio"],
+    ["Pr", "Praseodimio"],
+    ["Nd", "Neodimio"],
+    ["Pm", "Prometio"],
+    ["Sm", "Samario"],
+    ["Eu", "Europio"],
+    ["Gd", "Gadolinio"],
+    ["Tb", "Terbio"],
+    ["Dy", "Disprosio"],
+    ["Ho", "Holmio"],
+    ["Er", "Erbio"],
+    ["Tm", "Tulio"],
+    ["Yb", "Iterbio"],
+    ["Lu", "Lutecio"],
+    ["Hf", "Hafnio"],
+    ["Ta", "Tantalio"],
+    ["W", "Wolframio"],
+    ["Re", "Renio"],
+    ["Os", "Osmio"],
+    ["Ir", "Iridio"],
+    ["Pt", "Platino"],
+    ["Au", "Oro"],
+    ["Hg", "Mercurio"],
+    ["Tl", "Talio"],
+    ["Pb", "Plomo"],
+    ["Bi", "Bismuto"],
+    ["Po", "Polonio"],
+    ["At", "Astato"],
+    ["Rn", "Radón"],
+    ["Fr", "Francio"],
+    ["Ra", "Radio"],
+    ["Ac", "Actinio"],
+    ["Th", "Torio"],
+    ["Pa", "Protactinio"],
+    ["U", "Uranio"],
+    ["Np", "Neptunio"],
+    ["Pu", "Plutonio"],
+    ["Am", "Americio"],
+    ["Cm", "Curio"],
+    ["Bk", "Berkelio"],
+    ["Cf", "Californio"],
+    ["Es", "Einstenio"],
+    ["Fm", "Fermio"],
+    ["Md", "Mendelevio"],
+    ["No", "Nobelio"],
+    ["Lr", "Lawrencio"],
+    ["Rf", "Rutherfordio"],
+    ["Db", "Dubnio"],
+    ["Sg", "Seaborgio"],
+    ["Bh", "Bohrio"],
+    ["Hs", "Hasio"],
+    ["Mt", "Meitnerio"],
+    ["Ds", "Darmstatio"],
+    ["Rg", "Roentgenio"],
+    ["Cn", "Copernicio"],
+    ["Nh", "Nihonio"],
+    ["Fl", "Flerovio"],
+    ["Mc", "Moscovio"],
+    ["Lv", "Livermorio"],
+    ["Ts", "Teneso"],
+    ["Og", "Oganesón"]
+].map(([simbolo, nombre], i) => ({
+    numero: i + 1,
+    simbolo,
+    nombre
 }));
-quizPool.push(...diasQuiz);
 
-quizPool.push(...[{"q": "¿En qué año declaró Honduras su independencia de España?", "a": ["1810", "1821", "1824", "1838"], "correct": 1, "why": "Respuesta: 1821", "materia": "Historia de Honduras"}, {"q": "¿Quién fue uno de los principales defensores de la Federación Centroamericana?", "a": ["Francisco Morazán", "José Cecilio del Valle", "José Trinidad Cabañas", "Dionisio de Herrera"], "correct": 0, "why": "Respuesta: Francisco Morazán", "materia": "Historia de Honduras"}, {"q": "El término \"enclave bananero\" se refiere a:", "a": ["La producción de café.", "El control de la economía bananera por empresas extranjeras.", "La minería nacional.", "La ganadería extensiva."], "correct": 1, "why": "Respuesta: El control de la economía bananera por empresas extranjeras.", "materia": "Historia de Honduras"}, {"q": "Durante la segunda mitad del siglo XX, Honduras se caracterizó por:", "a": ["La monarquía.", "La ausencia total de elecciones.", "Alternancia entre gobiernos militares y civiles.", "La conquista española."], "correct": 2, "why": "Respuesta: Alternancia entre gobiernos militares y civiles.", "materia": "Historia de Honduras"}, {"q": "Una característica del neoliberalismo en Honduras es:", "a": ["Mayor intervención del Estado en toda la economía.", "Cierre del comercio internacional.", "Eliminación de la propiedad privada.", "Privatización de empresas públicas."], "correct": 3, "why": "Respuesta: Privatización de empresas públicas.", "materia": "Historia de Honduras"}, {"q": "¿Cuál fue una de las primeras civilizaciones de la humanidad?", "a": ["Romana", "Egipcia", "Canadiense", "Australiana"], "correct": 1, "why": "Respuesta: Egipcia", "materia": "Historia Universal"}, {"q": "La Revolución Francesa comenzó en:", "a": ["1492", "1789", "1914", "1945"], "correct": 1, "why": "Respuesta: 1789", "materia": "Historia Universal"}, {"q": "La Revolución Industrial inició en:", "a": ["Inglaterra", "Francia", "España", "Rusia"], "correct": 0, "why": "Respuesta: Inglaterra", "materia": "Historia Universal"}, {"q": "Uno de los conflictos internacionales actuales es:", "a": ["La Guerra Fría.", "Las Cruzadas.", "La Guerra de los Cien Años.", "El conflicto entre Rusia y Ucrania."], "correct": 3, "why": "Respuesta: El conflicto entre Rusia y Ucrania.", "materia": "Historia Universal"}, {"q": "Un índice sociodemográfico mide:", "a": ["La altura de las montañas.", "Características de la población.", "La velocidad del viento.", "La profundidad de los océanos."], "correct": 1, "why": "Respuesta: Características de la población.", "materia": "Geografía"}, {"q": "Los husos horarios sirven para:", "a": ["Medir la lluvia.", "Dividir el planeta según la hora oficial.", "Calcular la población.", "Medir la temperatura."], "correct": 1, "why": "Respuesta: Dividir el planeta según la hora oficial.", "materia": "Geografía"}, {"q": "La Constitución de la República es:", "a": ["Un periódico.", "Un reglamento escolar.", "La ley suprema del país.", "Un tratado internacional."], "correct": 2, "why": "Respuesta: La ley suprema del país.", "materia": "Educación Cívica"}, {"q": "Los derechos humanos son:", "a": ["Privilegios para algunos ciudadanos.", "Leyes municipales.", "Beneficios exclusivos del gobierno.", "Derechos inherentes a todas las personas."], "correct": 3, "why": "Respuesta: Derechos inherentes a todas las personas.", "materia": "Educación Cívica"}, {"q": "La sociología estudia principalmente:", "a": ["Los planetas.", "La sociedad y las relaciones humanas.", "Los animales.", "Las plantas."], "correct": 1, "why": "Respuesta: La sociedad y las relaciones humanas.", "materia": "Sociología"}, {"q": "La estratificación social se refiere a:", "a": ["La división de la sociedad en diferentes niveles.", "La formación de montañas.", "El crecimiento de las plantas.", "La clasificación de animales."], "correct": 0, "why": "Respuesta: La división de la sociedad en diferentes niveles.", "materia": "Sociología"}, {"q": "¿Cuál de las siguientes es una institución social?", "a": ["La familia.", "Un volcán.", "Un río.", "Una carretera."], "correct": 0, "why": "Respuesta: La familia.", "materia": "Sociología"}, {"q": "La filosofía busca principalmente:", "a": ["Memorizar fechas.", "Reflexionar sobre la realidad y el conocimiento.", "Construir edificios.", "Clasificar animales."], "correct": 1, "why": "Respuesta: Reflexionar sobre la realidad y el conocimiento.", "materia": "Filosofía"}, {"q": "¿Por qué es importante la filosofía?", "a": ["Porque desarrolla el pensamiento crítico.", "Porque elimina las leyes.", "Porque reemplaza la ciencia.", "Porque estudia únicamente la religión."], "correct": 0, "why": "Respuesta: Porque desarrolla el pensamiento crítico.", "materia": "Filosofía"}, {"q": "La teoría de la evolución del ser humano fue desarrollada principalmente por:", "a": ["Isaac Newton.", "Charles Darwin.", "Galileo Galilei.", "Aristóteles."], "correct": 1, "why": "Respuesta: Charles Darwin.", "materia": "Antropología"}, {"q": "La cultura de los pueblos hondureños incluye:", "a": ["Solo el idioma español.", "Solo la gastronomía.", "Únicamente la música.", "Tradiciones, costumbres, lenguas y patrimonio cultural."], "correct": 3, "why": "Respuesta: Tradiciones, costumbres, lenguas y patrimonio cultural.", "materia": "Antropología"}, {"q": "¿Cuál es el símbolo químico del hidrógeno?", "a": ["H", "He", "Hg", "Ho"], "correct": 0, "why": "Respuesta: H", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del oxígeno?", "a": ["Ox", "O", "Os", "Om"], "correct": 1, "why": "Respuesta: O", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo químico del sodio?", "a": ["So", "Sd", "Na", "S"], "correct": 2, "why": "Respuesta: Na", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del potasio?", "a": ["P", "K", "Pt", "Po"], "correct": 1, "why": "Respuesta: K", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del hierro?", "a": ["H", "Fe", "F", "Fr"], "correct": 1, "why": "Respuesta: Fe", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del cobre?", "a": ["Co", "Cu", "Cr", "Cb"], "correct": 1, "why": "Respuesta: Cu", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo químico del oro?", "a": ["Ag", "Au", "O", "Or"], "correct": 1, "why": "Respuesta: Au", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo de la plata?", "a": ["Pt", "Ag", "Al", "Au"], "correct": 1, "why": "Respuesta: Ag", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del calcio?", "a": ["Cl", "C", "Ca", "Co"], "correct": 2, "why": "Respuesta: Ca", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo químico del magnesio?", "a": ["Mn", "Mg", "Ma", "M"], "correct": 1, "why": "Respuesta: Mg", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del cloro?", "a": ["Cr", "Cl", "C", "Co"], "correct": 1, "why": "Respuesta: Cl", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del carbono?", "a": ["C", "Ca", "Co", "Cr"], "correct": 0, "why": "Respuesta: C", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del nitrógeno?", "a": ["Nt", "N", "Ni", "Ne"], "correct": 1, "why": "Respuesta: N", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del fósforo?", "a": ["P", "F", "Po", "Ph"], "correct": 0, "why": "Respuesta: P", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo del azufre?", "a": ["Az", "S", "Su", "Sc"], "correct": 1, "why": "Respuesta: S", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula química del agua?", "a": ["CO₂", "H₂O", "NaCl", "O₂"], "correct": 1, "why": "Respuesta: H₂O", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del dióxido de carbono?", "a": ["CO", "CO₂", "C₂O", "O₂"], "correct": 1, "why": "Respuesta: CO₂", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del cloruro de sodio (sal de mesa)?", "a": ["NaCl", "NaO", "KCl", "CaCl₂"], "correct": 0, "why": "Respuesta: NaCl", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del amoníaco?", "a": ["NH₃", "NO₂", "N₂O", "NH₂"], "correct": 0, "why": "Respuesta: NH₃", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del metano?", "a": ["CH₂", "CH₃", "CH₄", "C₂H₄"], "correct": 2, "why": "Respuesta: CH₄", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del ácido clorhídrico?", "a": ["H₂SO₄", "HCl", "HNO₃", "H₂CO₃"], "correct": 1, "why": "Respuesta: HCl", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del ácido sulfúrico?", "a": ["H₂SO₄", "H₂SO₃", "HCl", "HNO₂"], "correct": 0, "why": "Respuesta: H₂SO₄", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del ácido nítrico?", "a": ["HNO₂", "HNO₃", "H₂CO₃", "HCl"], "correct": 1, "why": "Respuesta: HNO₃", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del hidróxido de sodio?", "a": ["NaOH", "Na₂O", "NaCl", "KOH"], "correct": 0, "why": "Respuesta: NaOH", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del carbonato de calcio?", "a": ["CaO", "CaCO₃", "CaCl₂", "CaSO₄"], "correct": 1, "why": "Respuesta: CaCO₃", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Qué elemento tiene el símbolo Al?", "a": ["Argón", "Aluminio", "Azufre", "Arsénico"], "correct": 1, "why": "Respuesta: Aluminio", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Qué elemento tiene el símbolo Zn?", "a": ["Zirconio", "Zinc", "Xenón", "Azufre"], "correct": 1, "why": "Respuesta: Zinc", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Qué elemento tiene el símbolo Hg?", "a": ["Helio", "Mercurio", "Magnesio", "Hidrógeno"], "correct": 1, "why": "Respuesta: Mercurio", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula del oxígeno molecular que respiramos?", "a": ["O", "O₂", "O₃", "H₂O"], "correct": 1, "why": "Respuesta: O₂", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula química del ozono?", "a": ["O₂", "O₄", "O₃", "CO₂"], "correct": 2, "why": "Respuesta: O₃", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo químico del helio?", "a": ["H", "Hl", "He", "Ho"], "correct": 2, "why": "Respuesta: He", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo químico del plomo?", "a": ["Pb", "Pl", "Pm", "Po"], "correct": 0, "why": "Respuesta: Pb", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo químico del estaño?", "a": ["Es", "Sn", "St", "Sc"], "correct": 1, "why": "Respuesta: Sn", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo químico del yodo?", "a": ["Yo", "I", "Y", "Id"], "correct": 1, "why": "Respuesta: I", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula química del peróxido de hidrógeno (agua oxigenada)?", "a": ["H₂O", "HO₂", "H₂O₂", "H₂"], "correct": 2, "why": "Respuesta: H₂O₂", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula química del bicarbonato de sodio?", "a": ["NaCl", "NaHCO₃", "Na₂CO₃", "NaOH"], "correct": 1, "why": "Respuesta: NaHCO₃", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula química del óxido de calcio?", "a": ["CaO", "CaO₂", "CaCO₃", "Ca(OH)₂"], "correct": 0, "why": "Respuesta: CaO", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es el símbolo químico del cromo?", "a": ["Cr", "Cm", "Co", "Cl"], "correct": 0, "why": "Respuesta: Cr", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula química del nitrato de potasio?", "a": ["KNO₃", "KNO₂", "NaNO₃", "K₂SO₄"], "correct": 0, "why": "Respuesta: KNO₃", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Cuál es la fórmula química del dióxido de silicio?", "a": ["SiO", "SiO₂", "Si₂O", "SO₂"], "correct": 1, "why": "Respuesta: SiO₂", "materia": "Elementos químicos y fórmulas"}, {"q": "¿Qué es la morfología?", "a": ["Estudio de cómo se forman las palabras y se combinan para crear oraciones con sentido. Parte de la lingüística que estudia las reglas y elementos que componen una oración. Sujeto y predicado El perro está triste.", "Rama de la gramática que estudia la estructura interna de las palabras. Estructura interna de las palabras Lexema: raíz de las palabras Morfema: completación de los lexemas Ejemplo: Libro Libr-o Libr-ería Libr-ero Libr-eto", "Son esas categorías que agrupan todas las palabras de un idioma. Sustantivo: palabras que se usan para nombrar objetos, animales, personas, etc. Verbo: sirven para expresar acciones Pronombres: sustitutos de los sustantivos Artículos: acompañan al sustantivo dentro de una oración. Adjetivos: describe o califica al sustantivo.", "Es la propiedad de un texto o mensaje que garantiza que se adapte perfectamente a la situación comunicativa. Propiedad del texto para adaptarse al mensaje."], "correct": 1, "why": "Rama de la gramática que estudia la estructura interna de las palabras. Estructura interna de las palabras Lexema: raíz de las palabras Morfema: completación de los lexemas Ejemplo: Libro Libr-o Libr-ería Libr-ero Libr-eto", "materia": "Español"}, {"q": "¿Qué son las categorías gramaticales y cuales son algunas de ellas?", "a": ["Es la propiedad textual que permite que las palabras, oraciones y párrafos de un texto se conecten entre sí de forma lógica y ordenada. Mecanismos para unir y crear sentido en los textos.", "Son esas categorías que agrupan todas las palabras de un idioma. Sustantivo: palabras que se usan para nombrar objetos, animales, personas, etc. Verbo: sirven para expresar acciones Pronombres: sustitutos de los sustantivos Artículos: acompañan al sustantivo dentro de una oración. Adjetivos: describe o califica al sustantivo.", "Es la propiedad de un texto o mensaje que garantiza que se adapte perfectamente a la situación comunicativa. Propiedad del texto para adaptarse al mensaje.", "Estudio de cómo se forman las palabras y se combinan para crear oraciones con sentido. Parte de la lingüística que estudia las reglas y elementos que componen una oración. Sujeto y predicado El perro está triste."], "correct": 1, "why": "Son esas categorías que agrupan todas las palabras de un idioma. Sustantivo: palabras que se usan para nombrar objetos, animales, personas, etc. Verbo: sirven para expresar acciones Pronombres: sustitutos de los sustantivos Artículos: acompañan al sustantivo dentro de una oración. Adjetivos: describe o califica al sustantivo.", "materia": "Español"}, {"q": "¿Qué es la morfosintaxis?", "a": ["Es la propiedad de un texto o mensaje que garantiza que se adapte perfectamente a la situación comunicativa. Propiedad del texto para adaptarse al mensaje.", "Es la propiedad textual que permite que las palabras, oraciones y párrafos de un texto se conecten entre sí de forma lógica y ordenada. Mecanismos para unir y crear sentido en los textos.", "Garantiza sentido lógico, unificado, y un propósito claro. Es la relación lógica y armónica entre distintas partes de un todo, lo que evita contradicciones.", "Estudio de cómo se forman las palabras y se combinan para crear oraciones con sentido. Parte de la lingüística que estudia las reglas y elementos que componen una oración. Sujeto y predicado El perro está triste."], "correct": 3, "why": "Estudio de cómo se forman las palabras y se combinan para crear oraciones con sentido. Parte de la lingüística que estudia las reglas y elementos que componen una oración. Sujeto y predicado El perro está triste.", "materia": "Español"}, {"q": "¿Qué es la adecuación?", "a": ["Cumplimiento de las normas gramaticales, ortográficas y lingüísticas de un idioma. Relaciones Semánticas cómo estrategias de comprensión de lecturas en lo cotidiano y profesional", "Es la propiedad de un texto o mensaje que garantiza que se adapte perfectamente a la situación comunicativa. Propiedad del texto para adaptarse al mensaje.", "Garantiza sentido lógico, unificado, y un propósito claro. Es la relación lógica y armónica entre distintas partes de un todo, lo que evita contradicciones.", "Es la propiedad textual que permite que las palabras, oraciones y párrafos de un texto se conecten entre sí de forma lógica y ordenada. Mecanismos para unir y crear sentido en los textos."], "correct": 1, "why": "Es la propiedad de un texto o mensaje que garantiza que se adapte perfectamente a la situación comunicativa. Propiedad del texto para adaptarse al mensaje.", "materia": "Español"}, {"q": "¿Qué es la cohesión?", "a": ["Cumplimiento de las normas gramaticales, ortográficas y lingüísticas de un idioma. Relaciones Semánticas cómo estrategias de comprensión de lecturas en lo cotidiano y profesional", "Es la propiedad textual que permite que las palabras, oraciones y párrafos de un texto se conecten entre sí de forma lógica y ordenada. Mecanismos para unir y crear sentido en los textos.", "Conexión de palabras según su significado.", "Garantiza sentido lógico, unificado, y un propósito claro. Es la relación lógica y armónica entre distintas partes de un todo, lo que evita contradicciones."], "correct": 1, "why": "Es la propiedad textual que permite que las palabras, oraciones y párrafos de un texto se conecten entre sí de forma lógica y ordenada. Mecanismos para unir y crear sentido en los textos.", "materia": "Español"}, {"q": "¿Qué es la coherencia?", "a": ["Garantiza sentido lógico, unificado, y un propósito claro. Es la relación lógica y armónica entre distintas partes de un todo, lo que evita contradicciones.", "Cumplimiento de las normas gramaticales, ortográficas y lingüísticas de un idioma. Relaciones Semánticas cómo estrategias de comprensión de lecturas en lo cotidiano y profesional", "Palabras que tienen el mismo significado Feliz Alegre Contento", "Conexión de palabras según su significado."], "correct": 0, "why": "Garantiza sentido lógico, unificado, y un propósito claro. Es la relación lógica y armónica entre distintas partes de un todo, lo que evita contradicciones.", "materia": "Español"}, {"q": "¿Que es la corrección?", "a": ["Palabras que tienen significados opuestos Feliz Triste Enojado Amargado", "Palabras que tienen el mismo significado Feliz Alegre Contento", "Conexión de palabras según su significado.", "Cumplimiento de las normas gramaticales, ortográficas y lingüísticas de un idioma. Relaciones Semánticas cómo estrategias de comprensión de lecturas en lo cotidiano y profesional"], "correct": 3, "why": "Cumplimiento de las normas gramaticales, ortográficas y lingüísticas de un idioma. Relaciones Semánticas cómo estrategias de comprensión de lecturas en lo cotidiano y profesional", "materia": "Español"}, {"q": "¿Qué son las relaciones semánticas?", "a": ["Relación entre palabras con significado general y otro especifico. Fruta (general), manzana (especifico)", "Palabras que tienen el mismo significado Feliz Alegre Contento", "Conexión de palabras según su significado.", "Palabras que tienen significados opuestos Feliz Triste Enojado Amargado"], "correct": 2, "why": "Conexión de palabras según su significado.", "materia": "Español"}, {"q": "¿Qué es la sinonimia?", "a": ["Palabras que tienen el mismo significado Feliz Alegre Contento", "Relación entre palabras con significado general y otro especifico. Fruta (general), manzana (especifico)", "Son palabras con varios significados. Banco: de sentarse Banco: institución financiera", "Palabras que tienen significados opuestos Feliz Triste Enojado Amargado"], "correct": 0, "why": "Palabras que tienen el mismo significado Feliz Alegre Contento", "materia": "Español"}, {"q": "¿Qué es la antonimia?", "a": ["Palabras que tienen significados opuestos Feliz Triste Enojado Amargado", "Relación entre palabras con significado general y otro especifico. Fruta (general), manzana (especifico)", "Son palabras con varios significados. Banco: de sentarse Banco: institución financiera", "Coincidencia en la escritura o pronunciación pero que tienen significados diferentes. Hola: saludo Ola: de mar"], "correct": 0, "why": "Palabras que tienen significados opuestos Feliz Triste Enojado Amargado", "materia": "Español"}, {"q": "Qué es la hiperonimia?", "a": ["Decir algo de manera clara y directa. Ser especicifico. Ejemplo: creo que vamos muy rápido.", "Coincidencia en la escritura o pronunciación pero que tienen significados diferentes. Hola: saludo Ola: de mar", "Son palabras con varios significados. Banco: de sentarse Banco: institución financiera", "Relación entre palabras con significado general y otro especifico. Fruta (general), manzana (especifico)"], "correct": 3, "why": "Relación entre palabras con significado general y otro especifico. Fruta (general), manzana (especifico)", "materia": "Español"}, {"q": "¿Qué es la polisemia?", "a": ["Son palabras con varios significados. Banco: de sentarse Banco: institución financiera", "Coincidencia en la escritura o pronunciación pero que tienen significados diferentes. Hola: saludo Ola: de mar", "Decir algo de manera clara y directa. Ser especicifico. Ejemplo: creo que vamos muy rápido.", "Información indirecta o no especificada. Ejemplo: el lic cree que somos rayos."], "correct": 0, "why": "Son palabras con varios significados. Banco: de sentarse Banco: institución financiera", "materia": "Español"}, {"q": "¿Qué es la homonimia?", "a": ["Coincidencia en la escritura o pronunciación pero que tienen significados diferentes. Hola: saludo Ola: de mar", "Información indirecta o no especificada. Ejemplo: el lic cree que somos rayos.", "Decir algo de manera clara y directa. Ser especicifico. Ejemplo: creo que vamos muy rápido.", "Rama de la lingüística que se encarga de estudiar el vocabulario de un idioma, significado, uso, origen y evolución."], "correct": 0, "why": "Coincidencia en la escritura o pronunciación pero que tienen significados diferentes. Hola: saludo Ola: de mar", "materia": "Español"}, {"q": "¿Qué significa ser explícito?", "a": ["Conjunto de palabras escuchadas y habladas de un idioma. Vocabulario oral: hablar y escuchar Vocabulario de lectura: leídas y escritas", "Decir algo de manera clara y directa. Ser especicifico. Ejemplo: creo que vamos muy rápido.", "Información indirecta o no especificada. Ejemplo: el lic cree que somos rayos.", "Rama de la lingüística que se encarga de estudiar el vocabulario de un idioma, significado, uso, origen y evolución."], "correct": 1, "why": "Decir algo de manera clara y directa. Ser especicifico. Ejemplo: creo que vamos muy rápido.", "materia": "Español"}, {"q": "¿Qué significa ser implícito?", "a": ["Rama de la lingüística que se encarga de estudiar el vocabulario de un idioma, significado, uso, origen y evolución.", "Capacidad de entender el significado de las palabras y usarlas correctamente.", "Conjunto de palabras escuchadas y habladas de un idioma. Vocabulario oral: hablar y escuchar Vocabulario de lectura: leídas y escritas", "Información indirecta o no especificada. Ejemplo: el lic cree que somos rayos."], "correct": 3, "why": "Información indirecta o no especificada. Ejemplo: el lic cree que somos rayos.", "materia": "Español"}, {"q": "¿Qué es la lexicología?", "a": ["Es la propiedad que asegura que un mensaje se adapte perfectamente al contexto en el que se emite. Ejemplo: de la prueba PHUMA /del mundial, Gokú,", "Capacidad de entender el significado de las palabras y usarlas correctamente.", "Rama de la lingüística que se encarga de estudiar el vocabulario de un idioma, significado, uso, origen y evolución.", "Conjunto de palabras escuchadas y habladas de un idioma. Vocabulario oral: hablar y escuchar Vocabulario de lectura: leídas y escritas"], "correct": 2, "why": "Rama de la lingüística que se encarga de estudiar el vocabulario de un idioma, significado, uso, origen y evolución.", "materia": "Español"}, {"q": "¿Qué es el vocabulario?", "a": ["Conjunto de palabras escuchadas y habladas de un idioma. Vocabulario oral: hablar y escuchar Vocabulario de lectura: leídas y escritas", "Que las ideas se relacionen dentro de un texto. Es la conexión lógica entre las ideas en un texto. Ejemplo: prueba PHUMA (hay que estudiar para ella, puede ser difícil, prepararnos mentalmente)", "Capacidad de entender el significado de las palabras y usarlas correctamente.", "Es la propiedad que asegura que un mensaje se adapte perfectamente al contexto en el que se emite. Ejemplo: de la prueba PHUMA /del mundial, Gokú,"], "correct": 0, "why": "Conjunto de palabras escuchadas y habladas de un idioma. Vocabulario oral: hablar y escuchar Vocabulario de lectura: leídas y escritas", "materia": "Español"}, {"q": "¿Qué es la comprensión de palabras?", "a": ["Capacidad de entender el significado de las palabras y usarlas correctamente.", "Que las ideas se relacionen dentro de un texto. Es la conexión lógica entre las ideas en un texto. Ejemplo: prueba PHUMA (hay que estudiar para ella, puede ser difícil, prepararnos mentalmente)", "Es la propiedad que asegura que un mensaje se adapte perfectamente al contexto en el que se emite. Ejemplo: de la prueba PHUMA /del mundial, Gokú,", "Continuidad en el uso de elementos claves a lo largo del texto. Preguntas de Razonamiento Verbal/Comprensión Lectora Fases y aspectos del proceso integral de la comprensión lectora"], "correct": 0, "why": "Capacidad de entender el significado de las palabras y usarlas correctamente.", "materia": "Español"}, {"q": "¿Qué es la coherencia pragmática?", "a": ["Continuidad en el uso de elementos claves a lo largo del texto. Preguntas de Razonamiento Verbal/Comprensión Lectora Fases y aspectos del proceso integral de la comprensión lectora", "Es la capacidad de entender la información que aparece de forma explícita en un texto, es decir, lo que el autor dice directamente, sin hacer interpretaciones.", "Es la propiedad que asegura que un mensaje se adapte perfectamente al contexto en el que se emite. Ejemplo: de la prueba PHUMA /del mundial, Gokú,", "Que las ideas se relacionen dentro de un texto. Es la conexión lógica entre las ideas en un texto. Ejemplo: prueba PHUMA (hay que estudiar para ella, puede ser difícil, prepararnos mentalmente)"], "correct": 2, "why": "Es la propiedad que asegura que un mensaje se adapte perfectamente al contexto en el que se emite. Ejemplo: de la prueba PHUMA /del mundial, Gokú,", "materia": "Español"}, {"q": "¿Qué es la coherencia de contenido?", "a": ["Continuidad en el uso de elementos claves a lo largo del texto. Preguntas de Razonamiento Verbal/Comprensión Lectora Fases y aspectos del proceso integral de la comprensión lectora", "Es la habilidad cognitiva y lectora que nos permite \"leer entre líneas\". Consiste en extraer información implícita (oculta) de un texto o mensaje, combinando las ideas explícitas del autor con nuestros conocimientos previos y experiencias.", "Es la capacidad de entender la información que aparece de forma explícita en un texto, es decir, lo que el autor dice directamente, sin hacer interpretaciones.", "Que las ideas se relacionen dentro de un texto. Es la conexión lógica entre las ideas en un texto. Ejemplo: prueba PHUMA (hay que estudiar para ella, puede ser difícil, prepararnos mentalmente)"], "correct": 3, "why": "Que las ideas se relacionen dentro de un texto. Es la conexión lógica entre las ideas en un texto. Ejemplo: prueba PHUMA (hay que estudiar para ella, puede ser difícil, prepararnos mentalmente)", "materia": "Español"}, {"q": "¿Qué es el mantenimiento del referente?", "a": ["Es la habilidad cognitiva y lectora que nos permite \"leer entre líneas\". Consiste en extraer información implícita (oculta) de un texto o mensaje, combinando las ideas explícitas del autor con nuestros conocimientos previos y experiencias.", "Continuidad en el uso de elementos claves a lo largo del texto. Preguntas de Razonamiento Verbal/Comprensión Lectora Fases y aspectos del proceso integral de la comprensión lectora", "Es la capacidad de analizar, valorar y dar una opinión sobre un texto, basándose en su contenido y en los propios conocimientos del lector. Guía de Estudio para la PHUMA: es amplia en sus temas, se ve difícil, es lógica. Textos literarios y no literarios y sus propiedades textuales (coherencia pragmática, de contenido y mantenimiento de contenido)", "Es la capacidad de entender la información que aparece de forma explícita en un texto, es decir, lo que el autor dice directamente, sin hacer interpretaciones."], "correct": 1, "why": "Continuidad en el uso de elementos claves a lo largo del texto. Preguntas de Razonamiento Verbal/Comprensión Lectora Fases y aspectos del proceso integral de la comprensión lectora", "materia": "Español"}, {"q": "¿Qué es la comprensión literal?", "a": ["Es la capacidad de entender la información que aparece de forma explícita en un texto, es decir, lo que el autor dice directamente, sin hacer interpretaciones.", "Es la capacidad de analizar, valorar y dar una opinión sobre un texto, basándose en su contenido y en los propios conocimientos del lector. Guía de Estudio para la PHUMA: es amplia en sus temas, se ve difícil, es lógica. Textos literarios y no literarios y sus propiedades textuales (coherencia pragmática, de contenido y mantenimiento de contenido)", "Buscan expresión artística y transmitir emociones. Ejemplos: novelas, cuentos, poemas.", "Es la habilidad cognitiva y lectora que nos permite \"leer entre líneas\". Consiste en extraer información implícita (oculta) de un texto o mensaje, combinando las ideas explícitas del autor con nuestros conocimientos previos y experiencias."], "correct": 0, "why": "Es la capacidad de entender la información que aparece de forma explícita en un texto, es decir, lo que el autor dice directamente, sin hacer interpretaciones.", "materia": "Español"}, {"q": "¿Qué es la comprensión inferencial?", "a": ["Al contrario de los textos literarios no buscan lo artístico sino tiene una finalidad práctica, informativa, expositiva o instructiva. Ejemplo: noticias, documentales, informes, manuales.", "Buscan expresión artística y transmitir emociones. Ejemplos: novelas, cuentos, poemas.", "Es la habilidad cognitiva y lectora que nos permite \"leer entre líneas\". Consiste en extraer información implícita (oculta) de un texto o mensaje, combinando las ideas explícitas del autor con nuestros conocimientos previos y experiencias.", "Es la capacidad de analizar, valorar y dar una opinión sobre un texto, basándose en su contenido y en los propios conocimientos del lector. Guía de Estudio para la PHUMA: es amplia en sus temas, se ve difícil, es lógica. Textos literarios y no literarios y sus propiedades textuales (coherencia pragmática, de contenido y mantenimiento de contenido)"], "correct": 2, "why": "Es la habilidad cognitiva y lectora que nos permite \"leer entre líneas\". Consiste en extraer información implícita (oculta) de un texto o mensaje, combinando las ideas explícitas del autor con nuestros conocimientos previos y experiencias.", "materia": "Español"}, {"q": "¿Qué es compression criterial?", "a": ["Buscan expresión artística y transmitir emociones. Ejemplos: novelas, cuentos, poemas.", "Es cuando las palabras se usan con su significado exacto y directo. Ejemplo: El cielo está nublado.", "Es la capacidad de analizar, valorar y dar una opinión sobre un texto, basándose en su contenido y en los propios conocimientos del lector. Guía de Estudio para la PHUMA: es amplia en sus temas, se ve difícil, es lógica. Textos literarios y no literarios y sus propiedades textuales (coherencia pragmática, de contenido y mantenimiento de contenido)", "Al contrario de los textos literarios no buscan lo artístico sino tiene una finalidad práctica, informativa, expositiva o instructiva. Ejemplo: noticias, documentales, informes, manuales."], "correct": 2, "why": "Es la capacidad de analizar, valorar y dar una opinión sobre un texto, basándose en su contenido y en los propios conocimientos del lector. Guía de Estudio para la PHUMA: es amplia en sus temas, se ve difícil, es lógica. Textos literarios y no literarios y sus propiedades textuales (coherencia pragmática, de contenido y mantenimiento de contenido)", "materia": "Español"}, {"q": "¿Qué son los textos literarios?", "a": ["Al contrario de los textos literarios no buscan lo artístico sino tiene una finalidad práctica, informativa, expositiva o instructiva. Ejemplo: noticias, documentales, informes, manuales.", "Buscan expresión artística y transmitir emociones. Ejemplos: novelas, cuentos, poemas.", "Es cuando las palabras se usan con su significado exacto y directo. Ejemplo: El cielo está nublado.", "Es aquel en el cual las palabras tienen un significado distinto al original. Ejemplo: Tengo mil cosas que hacer. Mi corazón está en llamas por ella."], "correct": 1, "why": "Buscan expresión artística y transmitir emociones. Ejemplos: novelas, cuentos, poemas.", "materia": "Español"}, {"q": "¿Qué son los textos no literarios?", "a": ["Es cuando las palabras se usan con su significado exacto y directo. Ejemplo: El cielo está nublado.", "Es aquel en el cual las palabras tienen un significado distinto al original. Ejemplo: Tengo mil cosas que hacer. Mi corazón está en llamas por ella.", "Al contrario de los textos literarios no buscan lo artístico sino tiene una finalidad práctica, informativa, expositiva o instructiva. Ejemplo: noticias, documentales, informes, manuales.", "Es el propósito o la intención que tiene el autor al escribir un texto. Es decir, lo que quiere lograr o transmitir al lector."], "correct": 2, "why": "Al contrario de los textos literarios no buscan lo artístico sino tiene una finalidad práctica, informativa, expositiva o instructiva. Ejemplo: noticias, documentales, informes, manuales.", "materia": "Español"}, {"q": "¿Qué es el lenguaje literal?", "a": ["Léxico: conjunto de palabras y expresiones de un idioma. La gramática: estudia las reglas que rigen la construcción de frases, oraciones y párrafos de un idioma. El contexto: circunstancias que rodean aun mensaje y permiten entenderlo correctamente. La estructura de las palabras: organización de palabras y frases. Figuras retóricas en lo cotidiano, ámbito profesional, en literatura nacional y universal", "Es cuando las palabras se usan con su significado exacto y directo. Ejemplo: El cielo está nublado.", "Es el propósito o la intención que tiene el autor al escribir un texto. Es decir, lo que quiere lograr o transmitir al lector.", "Es aquel en el cual las palabras tienen un significado distinto al original. Ejemplo: Tengo mil cosas que hacer. Mi corazón está en llamas por ella."], "correct": 1, "why": "Es cuando las palabras se usan con su significado exacto y directo. Ejemplo: El cielo está nublado.", "materia": "Español"}, {"q": "¿Qué es el lenguaje figurado?", "a": ["Es aquel en el cual las palabras tienen un significado distinto al original. Ejemplo: Tengo mil cosas que hacer. Mi corazón está en llamas por ella.", "Es el propósito o la intención que tiene el autor al escribir un texto. Es decir, lo que quiere lograr o transmitir al lector.", "Léxico: conjunto de palabras y expresiones de un idioma. La gramática: estudia las reglas que rigen la construcción de frases, oraciones y párrafos de un idioma. El contexto: circunstancias que rodean aun mensaje y permiten entenderlo correctamente. La estructura de las palabras: organización de palabras y frases. Figuras retóricas en lo cotidiano, ámbito profesional, en literatura nacional y universal", "Son recursos del lenguaje usados para darle belleza a las palabras en un texto. Algunas figuras retóricas Símil: comparación de un elemento con otro. Ejemplo: Los ojos brillan como estrellas. Hipérbole: exageración de una idea o concepto. Ejemplo: Te lo dije un millón de veces. Metáfora: compara algo literal con algo no literal. Ejemplo: Rizos de oro. Prosopopeya o personificación: Atribuirles rasgos u acciones humanas a objetos inanimados. Ejemplo: El sol me saluda esta mañana. Onomatopeya: representar con palabras los sonidos. Ejemplo: Miau, boom. Hipérbaton: alterar el orden de palabras o frases. Ejemplo desordenado: Miedo me da lo que pueda pasar. Ejemplo ordenado: Me da miedo lo que pueda pasar. Ironía: Cuando se dice lo contrario a lo que realmente se piensa o se describe una situación contradictoria o absurda. Ejemplo: Qué bueno haber reprobado el examen PHUMA Antítesis: dos ideas que se oponen entre sí. Ejemplo: Es tan corto el amor, y tan largo el olvido."], "correct": 0, "why": "Es aquel en el cual las palabras tienen un significado distinto al original. Ejemplo: Tengo mil cosas que hacer. Mi corazón está en llamas por ella.", "materia": "Español"}, {"q": "¿Qué es la intencionalidad del autor?", "a": ["Léxico: conjunto de palabras y expresiones de un idioma. La gramática: estudia las reglas que rigen la construcción de frases, oraciones y párrafos de un idioma. El contexto: circunstancias que rodean aun mensaje y permiten entenderlo correctamente. La estructura de las palabras: organización de palabras y frases. Figuras retóricas en lo cotidiano, ámbito profesional, en literatura nacional y universal", "Rama de la gramática que estudia la estructura interna de las palabras. Estructura interna de las palabras Lexema: raíz de las palabras Morfema: completación de los lexemas Ejemplo: Libro Libr-o Libr-ería Libr-ero Libr-eto", "Son recursos del lenguaje usados para darle belleza a las palabras en un texto. Algunas figuras retóricas Símil: comparación de un elemento con otro. Ejemplo: Los ojos brillan como estrellas. Hipérbole: exageración de una idea o concepto. Ejemplo: Te lo dije un millón de veces. Metáfora: compara algo literal con algo no literal. Ejemplo: Rizos de oro. Prosopopeya o personificación: Atribuirles rasgos u acciones humanas a objetos inanimados. Ejemplo: El sol me saluda esta mañana. Onomatopeya: representar con palabras los sonidos. Ejemplo: Miau, boom. Hipérbaton: alterar el orden de palabras o frases. Ejemplo desordenado: Miedo me da lo que pueda pasar. Ejemplo ordenado: Me da miedo lo que pueda pasar. Ironía: Cuando se dice lo contrario a lo que realmente se piensa o se describe una situación contradictoria o absurda. Ejemplo: Qué bueno haber reprobado el examen PHUMA Antítesis: dos ideas que se oponen entre sí. Ejemplo: Es tan corto el amor, y tan largo el olvido.", "Es el propósito o la intención que tiene el autor al escribir un texto. Es decir, lo que quiere lograr o transmitir al lector."], "correct": 3, "why": "Es el propósito o la intención que tiene el autor al escribir un texto. Es decir, lo que quiere lograr o transmitir al lector.", "materia": "Español"}, {"q": "¿Son otros aspectos semánticos de las palabras?", "a": ["Son esas categorías que agrupan todas las palabras de un idioma. Sustantivo: palabras que se usan para nombrar objetos, animales, personas, etc. Verbo: sirven para expresar acciones Pronombres: sustitutos de los sustantivos Artículos: acompañan al sustantivo dentro de una oración. Adjetivos: describe o califica al sustantivo.", "Rama de la gramática que estudia la estructura interna de las palabras. Estructura interna de las palabras Lexema: raíz de las palabras Morfema: completación de los lexemas Ejemplo: Libro Libr-o Libr-ería Libr-ero Libr-eto", "Son recursos del lenguaje usados para darle belleza a las palabras en un texto. Algunas figuras retóricas Símil: comparación de un elemento con otro. Ejemplo: Los ojos brillan como estrellas. Hipérbole: exageración de una idea o concepto. Ejemplo: Te lo dije un millón de veces. Metáfora: compara algo literal con algo no literal. Ejemplo: Rizos de oro. Prosopopeya o personificación: Atribuirles rasgos u acciones humanas a objetos inanimados. Ejemplo: El sol me saluda esta mañana. Onomatopeya: representar con palabras los sonidos. Ejemplo: Miau, boom. Hipérbaton: alterar el orden de palabras o frases. Ejemplo desordenado: Miedo me da lo que pueda pasar. Ejemplo ordenado: Me da miedo lo que pueda pasar. Ironía: Cuando se dice lo contrario a lo que realmente se piensa o se describe una situación contradictoria o absurda. Ejemplo: Qué bueno haber reprobado el examen PHUMA Antítesis: dos ideas que se oponen entre sí. Ejemplo: Es tan corto el amor, y tan largo el olvido.", "Léxico: conjunto de palabras y expresiones de un idioma. La gramática: estudia las reglas que rigen la construcción de frases, oraciones y párrafos de un idioma. El contexto: circunstancias que rodean aun mensaje y permiten entenderlo correctamente. La estructura de las palabras: organización de palabras y frases. Figuras retóricas en lo cotidiano, ámbito profesional, en literatura nacional y universal"], "correct": 3, "why": "Léxico: conjunto de palabras y expresiones de un idioma. La gramática: estudia las reglas que rigen la construcción de frases, oraciones y párrafos de un idioma. El contexto: circunstancias que rodean aun mensaje y permiten entenderlo correctamente. La estructura de las palabras: organización de palabras y frases. Figuras retóricas en lo cotidiano, ámbito profesional, en literatura nacional y universal", "materia": "Español"}, {"q": "¿Qué son las figuras retóricas y concepto de algunas de ellas?", "a": ["Rama de la gramática que estudia la estructura interna de las palabras. Estructura interna de las palabras Lexema: raíz de las palabras Morfema: completación de los lexemas Ejemplo: Libro Libr-o Libr-ería Libr-ero Libr-eto", "Son recursos del lenguaje usados para darle belleza a las palabras en un texto. Algunas figuras retóricas Símil: comparación de un elemento con otro. Ejemplo: Los ojos brillan como estrellas. Hipérbole: exageración de una idea o concepto. Ejemplo: Te lo dije un millón de veces. Metáfora: compara algo literal con algo no literal. Ejemplo: Rizos de oro. Prosopopeya o personificación: Atribuirles rasgos u acciones humanas a objetos inanimados. Ejemplo: El sol me saluda esta mañana. Onomatopeya: representar con palabras los sonidos. Ejemplo: Miau, boom. Hipérbaton: alterar el orden de palabras o frases. Ejemplo desordenado: Miedo me da lo que pueda pasar. Ejemplo ordenado: Me da miedo lo que pueda pasar. Ironía: Cuando se dice lo contrario a lo que realmente se piensa o se describe una situación contradictoria o absurda. Ejemplo: Qué bueno haber reprobado el examen PHUMA Antítesis: dos ideas que se oponen entre sí. Ejemplo: Es tan corto el amor, y tan largo el olvido.", "Estudio de cómo se forman las palabras y se combinan para crear oraciones con sentido. Parte de la lingüística que estudia las reglas y elementos que componen una oración. Sujeto y predicado El perro está triste.", "Son esas categorías que agrupan todas las palabras de un idioma. Sustantivo: palabras que se usan para nombrar objetos, animales, personas, etc. Verbo: sirven para expresar acciones Pronombres: sustitutos de los sustantivos Artículos: acompañan al sustantivo dentro de una oración. Adjetivos: describe o califica al sustantivo."], "correct": 1, "why": "Son recursos del lenguaje usados para darle belleza a las palabras en un texto. Algunas figuras retóricas Símil: comparación de un elemento con otro. Ejemplo: Los ojos brillan como estrellas. Hipérbole: exageración de una idea o concepto. Ejemplo: Te lo dije un millón de veces. Metáfora: compara algo literal con algo no literal. Ejemplo: Rizos de oro. Prosopopeya o personificación: Atribuirles rasgos u acciones humanas a objetos inanimados. Ejemplo: El sol me saluda esta mañana. Onomatopeya: representar con palabras los sonidos. Ejemplo: Miau, boom. Hipérbaton: alterar el orden de palabras o frases. Ejemplo desordenado: Miedo me da lo que pueda pasar. Ejemplo ordenado: Me da miedo lo que pueda pasar. Ironía: Cuando se dice lo contrario a lo que realmente se piensa o se describe una situación contradictoria o absurda. Ejemplo: Qué bueno haber reprobado el examen PHUMA Antítesis: dos ideas que se oponen entre sí. Ejemplo: Es tan corto el amor, y tan largo el olvido.", "materia": "Español"}, {"q": "¿Qué es la biología y cuál es su aplicación?", "a": ["• Zoología: estudia los animales. • Botánica: estudia las plantas. • Microbiología: estudia los microorganismos. • Genética: estudia la herencia. • Ecología: estudia las relaciones entre seres vivos y ambiente. • Anatomía y Fisiología: estudian la estructura y funciones del cuerpo.", "La biología es la ciencia que estudia los seres vivos, su origen, estructura, funcionamiento y evolución. Aplicación: medicina, agricultura, veterinaria, conservación del ambiente y biotecnología.", "Se originó con las observaciones de los antiguos griegos. Avanzó con el uso del microscopio, la teoría celular, la evolución de Darwin y la genética moderna.", "Permite comprender la vida, prevenir enfermedades, proteger el ambiente y mejorar la producción de alimentos."], "correct": 1, "why": "La biología es la ciencia que estudia los seres vivos, su origen, estructura, funcionamiento y evolución. Aplicación: medicina, agricultura, veterinaria, conservación del ambiente y biotecnología.", "materia": "Biología"}, {"q": "¿Cuál es la historia de la biología?", "a": ["Están formados por células, agua, biomoléculas (proteínas, lípidos, carbohidratos y ácidos nucleicos) y elementos químicos.", "Se originó con las observaciones de los antiguos griegos. Avanzó con el uso del microscopio, la teoría celular, la evolución de Darwin y la genética moderna.", "Permite comprender la vida, prevenir enfermedades, proteger el ambiente y mejorar la producción de alimentos.", "• Zoología: estudia los animales. • Botánica: estudia las plantas. • Microbiología: estudia los microorganismos. • Genética: estudia la herencia. • Ecología: estudia las relaciones entre seres vivos y ambiente. • Anatomía y Fisiología: estudian la estructura y funciones del cuerpo."], "correct": 1, "why": "Se originó con las observaciones de los antiguos griegos. Avanzó con el uso del microscopio, la teoría celular, la evolución de Darwin y la genética moderna.", "materia": "Biología"}, {"q": "¿Cuáles son las ramas de la biología?", "a": ["Permite comprender la vida, prevenir enfermedades, proteger el ambiente y mejorar la producción de alimentos.", "Están formados por células, agua, biomoléculas (proteínas, lípidos, carbohidratos y ácidos nucleicos) y elementos químicos.", "Depende del sistema de clasificación que se use: Clasificación de 5 reinos (tradicional): • Monera: organismos procariotas (sin núcleo definido), como bacterias. • Protista: organismos principalmente unicelulares con núcleo definido, como protozoos y algas. • Fungi: seres vivos como los hongos, que absorben nutrientes del ambiente. • Plantae: organismos vegetales que realizan fotosíntesis. • Animalia: organismos animales, generalmente multicelulares y con capacidad de movimiento. Clasificación de 6 reinos (actualizada): • Archaea: microorganismos procariotas que viven en ambientes extremos. • Bacteria: microorganismos procariotas comunes, como muchas bacterias. • Protista: seres eucariotas simples, como algas y protozoos. • Fungi: hongos que obtienen alimento por absorción. • Plantae: plantas que producen su alimento mediante fotosíntesis. • Animalia: animales multicelulares que se alimentan de otros organismos.", "• Zoología: estudia los animales. • Botánica: estudia las plantas. • Microbiología: estudia los microorganismos. • Genética: estudia la herencia. • Ecología: estudia las relaciones entre seres vivos y ambiente. • Anatomía y Fisiología: estudian la estructura y funciones del cuerpo."], "correct": 3, "why": "• Zoología: estudia los animales. • Botánica: estudia las plantas. • Microbiología: estudia los microorganismos. • Genética: estudia la herencia. • Ecología: estudia las relaciones entre seres vivos y ambiente. • Anatomía y Fisiología: estudian la estructura y funciones del cuerpo.", "materia": "Biología"}, {"q": "¿Qué importancia tiene la biología?", "a": ["• Nacen. • Crecen. • Se alimentan. • Respiran. • Se reproducen. • Responden a estímulos. • Mueren.", "Permite comprender la vida, prevenir enfermedades, proteger el ambiente y mejorar la producción de alimentos.", "Depende del sistema de clasificación que se use: Clasificación de 5 reinos (tradicional): • Monera: organismos procariotas (sin núcleo definido), como bacterias. • Protista: organismos principalmente unicelulares con núcleo definido, como protozoos y algas. • Fungi: seres vivos como los hongos, que absorben nutrientes del ambiente. • Plantae: organismos vegetales que realizan fotosíntesis. • Animalia: organismos animales, generalmente multicelulares y con capacidad de movimiento. Clasificación de 6 reinos (actualizada): • Archaea: microorganismos procariotas que viven en ambientes extremos. • Bacteria: microorganismos procariotas comunes, como muchas bacterias. • Protista: seres eucariotas simples, como algas y protozoos. • Fungi: hongos que obtienen alimento por absorción. • Plantae: plantas que producen su alimento mediante fotosíntesis. • Animalia: animales multicelulares que se alimentan de otros organismos.", "Están formados por células, agua, biomoléculas (proteínas, lípidos, carbohidratos y ácidos nucleicos) y elementos químicos."], "correct": 1, "why": "Permite comprender la vida, prevenir enfermedades, proteger el ambiente y mejorar la producción de alimentos.", "materia": "Biología"}, {"q": "¿Cuáles son los constituyentes de los seres vivos?", "a": ["• Nacen. • Crecen. • Se alimentan. • Respiran. • Se reproducen. • Responden a estímulos. • Mueren.", "Están formados por células, agua, biomoléculas (proteínas, lípidos, carbohidratos y ácidos nucleicos) y elementos químicos.", "Son los elementos químicos que forman los seres vivos: carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre.", "Depende del sistema de clasificación que se use: Clasificación de 5 reinos (tradicional): • Monera: organismos procariotas (sin núcleo definido), como bacterias. • Protista: organismos principalmente unicelulares con núcleo definido, como protozoos y algas. • Fungi: seres vivos como los hongos, que absorben nutrientes del ambiente. • Plantae: organismos vegetales que realizan fotosíntesis. • Animalia: organismos animales, generalmente multicelulares y con capacidad de movimiento. Clasificación de 6 reinos (actualizada): • Archaea: microorganismos procariotas que viven en ambientes extremos. • Bacteria: microorganismos procariotas comunes, como muchas bacterias. • Protista: seres eucariotas simples, como algas y protozoos. • Fungi: hongos que obtienen alimento por absorción. • Plantae: plantas que producen su alimento mediante fotosíntesis. • Animalia: animales multicelulares que se alimentan de otros organismos."], "correct": 1, "why": "Están formados por células, agua, biomoléculas (proteínas, lípidos, carbohidratos y ácidos nucleicos) y elementos químicos.", "materia": "Biología"}, {"q": "¿Cómo se clasifican los seres vivos?", "a": ["Depende del sistema de clasificación que se use: Clasificación de 5 reinos (tradicional): • Monera: organismos procariotas (sin núcleo definido), como bacterias. • Protista: organismos principalmente unicelulares con núcleo definido, como protozoos y algas. • Fungi: seres vivos como los hongos, que absorben nutrientes del ambiente. • Plantae: organismos vegetales que realizan fotosíntesis. • Animalia: organismos animales, generalmente multicelulares y con capacidad de movimiento. Clasificación de 6 reinos (actualizada): • Archaea: microorganismos procariotas que viven en ambientes extremos. • Bacteria: microorganismos procariotas comunes, como muchas bacterias. • Protista: seres eucariotas simples, como algas y protozoos. • Fungi: hongos que obtienen alimento por absorción. • Plantae: plantas que producen su alimento mediante fotosíntesis. • Animalia: animales multicelulares que se alimentan de otros organismos.", "• Nacen. • Crecen. • Se alimentan. • Respiran. • Se reproducen. • Responden a estímulos. • Mueren.", "Son moléculas presentes en los seres vivos: • Carbohidratos: biomoléculas que proporcionan energía rápida al organismo (ejemplo: azúcares y almidones). • Lípidos: biomoléculas que sirven como reserva de energía, forman membranas celulares y ayudan a proteger órganos. • Proteínas: moléculas formadas por aminoácidos que cumplen funciones como formar tejidos, transportar sustancias y actuar como enzimas. • Ácidos nucleicos: moléculas que guardan y transmiten la información genética (ADN y ARN).", "Son los elementos químicos que forman los seres vivos: carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre."], "correct": 0, "why": "Depende del sistema de clasificación que se use: Clasificación de 5 reinos (tradicional): • Monera: organismos procariotas (sin núcleo definido), como bacterias. • Protista: organismos principalmente unicelulares con núcleo definido, como protozoos y algas. • Fungi: seres vivos como los hongos, que absorben nutrientes del ambiente. • Plantae: organismos vegetales que realizan fotosíntesis. • Animalia: organismos animales, generalmente multicelulares y con capacidad de movimiento. Clasificación de 6 reinos (actualizada): • Archaea: microorganismos procariotas que viven en ambientes extremos. • Bacteria: microorganismos procariotas comunes, como muchas bacterias. • Protista: seres eucariotas simples, como algas y protozoos. • Fungi: hongos que obtienen alimento por absorción. • Plantae: plantas que producen su alimento mediante fotosíntesis. • Animalia: animales multicelulares que se alimentan de otros organismos.", "materia": "Biología"}, {"q": "¿Cuáles son algunas características de los seres vivos?", "a": ["Es la unidad básica de estructura y función de todos los seres vivos. Tipos de células • Procariota: sin núcleo definido (bacterias). • Eucariota: con núcleo definido. • Vegetal: tiene pared celular, cloroplastos y gran vacuola. • Animal: no posee pared celular ni cloroplastos. División celular • Mitosis: forma dos células iguales para crecimiento y reparación. • Meiosis: forma cuatro células sexuales con la mitad de cromosomas. Fotosíntesis Proceso por el cual las plantas producen su alimento usando luz solar, agua y dióxido de carbono, liberando oxígeno.", "Son moléculas presentes en los seres vivos: • Carbohidratos: biomoléculas que proporcionan energía rápida al organismo (ejemplo: azúcares y almidones). • Lípidos: biomoléculas que sirven como reserva de energía, forman membranas celulares y ayudan a proteger órganos. • Proteínas: moléculas formadas por aminoácidos que cumplen funciones como formar tejidos, transportar sustancias y actuar como enzimas. • Ácidos nucleicos: moléculas que guardan y transmiten la información genética (ADN y ARN).", "Son los elementos químicos que forman los seres vivos: carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre.", "• Nacen. • Crecen. • Se alimentan. • Respiran. • Se reproducen. • Responden a estímulos. • Mueren."], "correct": 3, "why": "• Nacen. • Crecen. • Se alimentan. • Respiran. • Se reproducen. • Responden a estímulos. • Mueren.", "materia": "Biología"}, {"q": "¿Qué son los elementos biogenéticos?", "a": ["Es el proceso mediante el cual se origina un nuevo ser humano. Fertilidad: capacidad de tener hijos. Fecundación: unión del óvulo y el espermatozoide.", "Son moléculas presentes en los seres vivos: • Carbohidratos: biomoléculas que proporcionan energía rápida al organismo (ejemplo: azúcares y almidones). • Lípidos: biomoléculas que sirven como reserva de energía, forman membranas celulares y ayudan a proteger órganos. • Proteínas: moléculas formadas por aminoácidos que cumplen funciones como formar tejidos, transportar sustancias y actuar como enzimas. • Ácidos nucleicos: moléculas que guardan y transmiten la información genética (ADN y ARN).", "Son los elementos químicos que forman los seres vivos: carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre.", "Es la unidad básica de estructura y función de todos los seres vivos. Tipos de células • Procariota: sin núcleo definido (bacterias). • Eucariota: con núcleo definido. • Vegetal: tiene pared celular, cloroplastos y gran vacuola. • Animal: no posee pared celular ni cloroplastos. División celular • Mitosis: forma dos células iguales para crecimiento y reparación. • Meiosis: forma cuatro células sexuales con la mitad de cromosomas. Fotosíntesis Proceso por el cual las plantas producen su alimento usando luz solar, agua y dióxido de carbono, liberando oxígeno."], "correct": 2, "why": "Son los elementos químicos que forman los seres vivos: carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre.", "materia": "Biología"}, {"q": "¿Qué son las biomoléculas?", "a": ["Son moléculas presentes en los seres vivos: • Carbohidratos: biomoléculas que proporcionan energía rápida al organismo (ejemplo: azúcares y almidones). • Lípidos: biomoléculas que sirven como reserva de energía, forman membranas celulares y ayudan a proteger órganos. • Proteínas: moléculas formadas por aminoácidos que cumplen funciones como formar tejidos, transportar sustancias y actuar como enzimas. • Ácidos nucleicos: moléculas que guardan y transmiten la información genética (ADN y ARN).", "Es el proceso mediante el cual se origina un nuevo ser humano. Fertilidad: capacidad de tener hijos. Fecundación: unión del óvulo y el espermatozoide.", "Explica cómo los caracteres se transmiten de padres a hijos mediante los genes.", "Es la unidad básica de estructura y función de todos los seres vivos. Tipos de células • Procariota: sin núcleo definido (bacterias). • Eucariota: con núcleo definido. • Vegetal: tiene pared celular, cloroplastos y gran vacuola. • Animal: no posee pared celular ni cloroplastos. División celular • Mitosis: forma dos células iguales para crecimiento y reparación. • Meiosis: forma cuatro células sexuales con la mitad de cromosomas. Fotosíntesis Proceso por el cual las plantas producen su alimento usando luz solar, agua y dióxido de carbono, liberando oxígeno."], "correct": 0, "why": "Son moléculas presentes en los seres vivos: • Carbohidratos: biomoléculas que proporcionan energía rápida al organismo (ejemplo: azúcares y almidones). • Lípidos: biomoléculas que sirven como reserva de energía, forman membranas celulares y ayudan a proteger órganos. • Proteínas: moléculas formadas por aminoácidos que cumplen funciones como formar tejidos, transportar sustancias y actuar como enzimas. • Ácidos nucleicos: moléculas que guardan y transmiten la información genética (ADN y ARN).", "materia": "Biología"}, {"q": "¿Qué es la célula?", "a": ["Es la unidad básica de estructura y función de todos los seres vivos. Tipos de células • Procariota: sin núcleo definido (bacterias). • Eucariota: con núcleo definido. • Vegetal: tiene pared celular, cloroplastos y gran vacuola. • Animal: no posee pared celular ni cloroplastos. División celular • Mitosis: forma dos células iguales para crecimiento y reparación. • Meiosis: forma cuatro células sexuales con la mitad de cromosomas. Fotosíntesis Proceso por el cual las plantas producen su alimento usando luz solar, agua y dióxido de carbono, liberando oxígeno.", "Es el proceso mediante el cual se origina un nuevo ser humano. Fertilidad: capacidad de tener hijos. Fecundación: unión del óvulo y el espermatozoide.", "Explica cómo los caracteres se transmiten de padres a hijos mediante los genes.", "Afirma que los genes se encuentran en los cromosomas y se heredan durante la reproducción."], "correct": 0, "why": "Es la unidad básica de estructura y función de todos los seres vivos. Tipos de células • Procariota: sin núcleo definido (bacterias). • Eucariota: con núcleo definido. • Vegetal: tiene pared celular, cloroplastos y gran vacuola. • Animal: no posee pared celular ni cloroplastos. División celular • Mitosis: forma dos células iguales para crecimiento y reparación. • Meiosis: forma cuatro células sexuales con la mitad de cromosomas. Fotosíntesis Proceso por el cual las plantas producen su alimento usando luz solar, agua y dióxido de carbono, liberando oxígeno.", "materia": "Biología"}, {"q": "¿Qué es la reproducción humana?", "a": ["Es la ciencia que estudia la herencia y la variación de los seres vivos. • ADN (Ácido desoxirribonucleico): molécula que contiene y guarda la información genética que determina las características de los seres vivos. • ARN (Ácido ribonucleico): molécula que ayuda a copiar y utilizar la información del ADN para fabricar proteínas.", "Afirma que los genes se encuentran en los cromosomas y se heredan durante la reproducción.", "Explica cómo los caracteres se transmiten de padres a hijos mediante los genes.", "Es el proceso mediante el cual se origina un nuevo ser humano. Fertilidad: capacidad de tener hijos. Fecundación: unión del óvulo y el espermatozoide."], "correct": 3, "why": "Es el proceso mediante el cual se origina un nuevo ser humano. Fertilidad: capacidad de tener hijos. Fecundación: unión del óvulo y el espermatozoide.", "materia": "Biología"}, {"q": "¿Qué es la teoría de la herencia?", "a": ["Explica cómo los caracteres se transmiten de padres a hijos mediante los genes.", "Afirma que los genes se encuentran en los cromosomas y se heredan durante la reproducción.", "Es la ciencia que estudia la herencia y la variación de los seres vivos. • ADN (Ácido desoxirribonucleico): molécula que contiene y guarda la información genética que determina las características de los seres vivos. • ARN (Ácido ribonucleico): molécula que ayuda a copiar y utilizar la información del ADN para fabricar proteínas.", "Estudia la herencia y las enfermedades genéticas en los seres humanos. Genoma humano: conjunto completo del ADN humano. Anomalías hereditarias: enfermedades transmitidas por los genes, como el daltonismo o la hemofilia."], "correct": 0, "why": "Explica cómo los caracteres se transmiten de padres a hijos mediante los genes.", "materia": "Biología"}, {"q": "¿Qué es la teoría cromosómica?", "a": ["Afirma que los genes se encuentran en los cromosomas y se heredan durante la reproducción.", "Estudia la herencia y las enfermedades genéticas en los seres humanos. Genoma humano: conjunto completo del ADN humano. Anomalías hereditarias: enfermedades transmitidas por los genes, como el daltonismo o la hemofilia.", "Es la ciencia que estudia la herencia y la variación de los seres vivos. • ADN (Ácido desoxirribonucleico): molécula que contiene y guarda la información genética que determina las características de los seres vivos. • ARN (Ácido ribonucleico): molécula que ayuda a copiar y utilizar la información del ADN para fabricar proteínas.", "• Anatomía: estudia la estructura del cuerpo. • Fisiología: estudia cómo funcionan sus órganos. Sistema esquelético: sostiene y protege el cuerpo. Sistema digestivo: transforma los alimentos en nutrientes. Sistema respiratorio: realiza el intercambio de oxígeno y dióxido de carbono. Sistema circulatorio: transporta sangre, oxígeno y nutrientes."], "correct": 0, "why": "Afirma que los genes se encuentran en los cromosomas y se heredan durante la reproducción.", "materia": "Biología"}, {"q": "¿Qué es la genética?", "a": ["Es un procedimiento para obtener conocimientos mediante la investigación. o Investigación científica: búsqueda organizada de información. o Etapas del método científico: • Observación: identificar y estudiar un fenómeno o situación. • Planteamiento del problema: formular la pregunta o problema que se quiere investigar. • Hipótesis: propuesta o explicación posible que se puede comprobar. • Experimentación: realizar pruebas o procedimientos para comprobar la hipótesis. • Análisis de resultados: estudiar e interpretar los datos obtenidos. • Conclusión: determinar si la hipótesis fue aceptada o rechazada según los resultados. o Hipótesis: posible respuesta al problema. o Variables: factores que cambian durante un experimento. o Planteamiento del problema: pregunta que se desea resolver. o Bases teóricas: información previa sobre el tema. o Métodos y diseños de proyectos científicos: planificación de la investigación y forma de obtener datos.", "Es la ciencia que estudia la herencia y la variación de los seres vivos. • ADN (Ácido desoxirribonucleico): molécula que contiene y guarda la información genética que determina las características de los seres vivos. • ARN (Ácido ribonucleico): molécula que ayuda a copiar y utilizar la información del ADN para fabricar proteínas.", "Estudia la herencia y las enfermedades genéticas en los seres humanos. Genoma humano: conjunto completo del ADN humano. Anomalías hereditarias: enfermedades transmitidas por los genes, como el daltonismo o la hemofilia.", "• Anatomía: estudia la estructura del cuerpo. • Fisiología: estudia cómo funcionan sus órganos. Sistema esquelético: sostiene y protege el cuerpo. Sistema digestivo: transforma los alimentos en nutrientes. Sistema respiratorio: realiza el intercambio de oxígeno y dióxido de carbono. Sistema circulatorio: transporta sangre, oxígeno y nutrientes."], "correct": 1, "why": "Es la ciencia que estudia la herencia y la variación de los seres vivos. • ADN (Ácido desoxirribonucleico): molécula que contiene y guarda la información genética que determina las características de los seres vivos. • ARN (Ácido ribonucleico): molécula que ayuda a copiar y utilizar la información del ADN para fabricar proteínas.", "materia": "Biología"}, {"q": "¿Qué es la genética humana?", "a": ["• Anatomía: estudia la estructura del cuerpo. • Fisiología: estudia cómo funcionan sus órganos. Sistema esquelético: sostiene y protege el cuerpo. Sistema digestivo: transforma los alimentos en nutrientes. Sistema respiratorio: realiza el intercambio de oxígeno y dióxido de carbono. Sistema circulatorio: transporta sangre, oxígeno y nutrientes.", "La química estudia la composición, propiedades y transformaciones de la materia. Ramas: • Química orgánica: estudia los compuestos que contienen carbono, especialmente los de los seres vivos. • Química inorgánica: estudia los compuestos que no pertenecen principalmente a los orgánicos, como minerales y metales. • Química analítica: estudia la composición de las sustancias y cómo identificarlas o medirlas. • Química física: estudia los principios físicos que explican los cambios y propiedades de la materia. • Bioquímica: estudia las reacciones químicas de los seres vivos. Aplicaciones: medicina, alimentos, industria, agricultura y medio ambiente.", "Es un procedimiento para obtener conocimientos mediante la investigación. o Investigación científica: búsqueda organizada de información. o Etapas del método científico: • Observación: identificar y estudiar un fenómeno o situación. • Planteamiento del problema: formular la pregunta o problema que se quiere investigar. • Hipótesis: propuesta o explicación posible que se puede comprobar. • Experimentación: realizar pruebas o procedimientos para comprobar la hipótesis. • Análisis de resultados: estudiar e interpretar los datos obtenidos. • Conclusión: determinar si la hipótesis fue aceptada o rechazada según los resultados. o Hipótesis: posible respuesta al problema. o Variables: factores que cambian durante un experimento. o Planteamiento del problema: pregunta que se desea resolver. o Bases teóricas: información previa sobre el tema. o Métodos y diseños de proyectos científicos: planificación de la investigación y forma de obtener datos.", "Estudia la herencia y las enfermedades genéticas en los seres humanos. Genoma humano: conjunto completo del ADN humano. Anomalías hereditarias: enfermedades transmitidas por los genes, como el daltonismo o la hemofilia."], "correct": 3, "why": "Estudia la herencia y las enfermedades genéticas en los seres humanos. Genoma humano: conjunto completo del ADN humano. Anomalías hereditarias: enfermedades transmitidas por los genes, como el daltonismo o la hemofilia.", "materia": "Biología"}, {"q": "¿Qué es la anatomía y fisiología humana?", "a": ["• Óxidos: oxígeno + otro elemento. • Hidruros: hidrógeno + metal. • Ácidos: producen hidrógeno en solución. • Peróxidos: contienen oxígeno en forma especial (O₂²⁻). • Hidróxidos: bases con el grupo OH. • Sales: resultado de la reacción entre un ácido y una base.", "La química estudia la composición, propiedades y transformaciones de la materia. Ramas: • Química orgánica: estudia los compuestos que contienen carbono, especialmente los de los seres vivos. • Química inorgánica: estudia los compuestos que no pertenecen principalmente a los orgánicos, como minerales y metales. • Química analítica: estudia la composición de las sustancias y cómo identificarlas o medirlas. • Química física: estudia los principios físicos que explican los cambios y propiedades de la materia. • Bioquímica: estudia las reacciones químicas de los seres vivos. Aplicaciones: medicina, alimentos, industria, agricultura y medio ambiente.", "• Anatomía: estudia la estructura del cuerpo. • Fisiología: estudia cómo funcionan sus órganos. Sistema esquelético: sostiene y protege el cuerpo. Sistema digestivo: transforma los alimentos en nutrientes. Sistema respiratorio: realiza el intercambio de oxígeno y dióxido de carbono. Sistema circulatorio: transporta sangre, oxígeno y nutrientes.", "Es un procedimiento para obtener conocimientos mediante la investigación. o Investigación científica: búsqueda organizada de información. o Etapas del método científico: • Observación: identificar y estudiar un fenómeno o situación. • Planteamiento del problema: formular la pregunta o problema que se quiere investigar. • Hipótesis: propuesta o explicación posible que se puede comprobar. • Experimentación: realizar pruebas o procedimientos para comprobar la hipótesis. • Análisis de resultados: estudiar e interpretar los datos obtenidos. • Conclusión: determinar si la hipótesis fue aceptada o rechazada según los resultados. o Hipótesis: posible respuesta al problema. o Variables: factores que cambian durante un experimento. o Planteamiento del problema: pregunta que se desea resolver. o Bases teóricas: información previa sobre el tema. o Métodos y diseños de proyectos científicos: planificación de la investigación y forma de obtener datos."], "correct": 2, "why": "• Anatomía: estudia la estructura del cuerpo. • Fisiología: estudia cómo funcionan sus órganos. Sistema esquelético: sostiene y protege el cuerpo. Sistema digestivo: transforma los alimentos en nutrientes. Sistema respiratorio: realiza el intercambio de oxígeno y dióxido de carbono. Sistema circulatorio: transporta sangre, oxígeno y nutrientes.", "materia": "Biología"}, {"q": "¿Qué es el método científico?", "a": ["Es un procedimiento para obtener conocimientos mediante la investigación. o Investigación científica: búsqueda organizada de información. o Etapas del método científico: • Observación: identificar y estudiar un fenómeno o situación. • Planteamiento del problema: formular la pregunta o problema que se quiere investigar. • Hipótesis: propuesta o explicación posible que se puede comprobar. • Experimentación: realizar pruebas o procedimientos para comprobar la hipótesis. • Análisis de resultados: estudiar e interpretar los datos obtenidos. • Conclusión: determinar si la hipótesis fue aceptada o rechazada según los resultados. o Hipótesis: posible respuesta al problema. o Variables: factores que cambian durante un experimento. o Planteamiento del problema: pregunta que se desea resolver. o Bases teóricas: información previa sobre el tema. o Métodos y diseños de proyectos científicos: planificación de la investigación y forma de obtener datos.", "Por el uso y desecho inadecuado de detergentes, pinturas, pilas, medicamentos, aerosoles y productos de limpieza.", "La química estudia la composición, propiedades y transformaciones de la materia. Ramas: • Química orgánica: estudia los compuestos que contienen carbono, especialmente los de los seres vivos. • Química inorgánica: estudia los compuestos que no pertenecen principalmente a los orgánicos, como minerales y metales. • Química analítica: estudia la composición de las sustancias y cómo identificarlas o medirlas. • Química física: estudia los principios físicos que explican los cambios y propiedades de la materia. • Bioquímica: estudia las reacciones químicas de los seres vivos. Aplicaciones: medicina, alimentos, industria, agricultura y medio ambiente.", "• Óxidos: oxígeno + otro elemento. • Hidruros: hidrógeno + metal. • Ácidos: producen hidrógeno en solución. • Peróxidos: contienen oxígeno en forma especial (O₂²⁻). • Hidróxidos: bases con el grupo OH. • Sales: resultado de la reacción entre un ácido y una base."], "correct": 0, "why": "Es un procedimiento para obtener conocimientos mediante la investigación. o Investigación científica: búsqueda organizada de información. o Etapas del método científico: • Observación: identificar y estudiar un fenómeno o situación. • Planteamiento del problema: formular la pregunta o problema que se quiere investigar. • Hipótesis: propuesta o explicación posible que se puede comprobar. • Experimentación: realizar pruebas o procedimientos para comprobar la hipótesis. • Análisis de resultados: estudiar e interpretar los datos obtenidos. • Conclusión: determinar si la hipótesis fue aceptada o rechazada según los resultados. o Hipótesis: posible respuesta al problema. o Variables: factores que cambian durante un experimento. o Planteamiento del problema: pregunta que se desea resolver. o Bases teóricas: información previa sobre el tema. o Métodos y diseños de proyectos científicos: planificación de la investigación y forma de obtener datos.", "materia": "Biología"}, {"q": "¿Qué es la química como ciencia, ramas y su aplicación?", "a": ["La química estudia la composición, propiedades y transformaciones de la materia. Ramas: • Química orgánica: estudia los compuestos que contienen carbono, especialmente los de los seres vivos. • Química inorgánica: estudia los compuestos que no pertenecen principalmente a los orgánicos, como minerales y metales. • Química analítica: estudia la composición de las sustancias y cómo identificarlas o medirlas. • Química física: estudia los principios físicos que explican los cambios y propiedades de la materia. • Bioquímica: estudia las reacciones químicas de los seres vivos. Aplicaciones: medicina, alimentos, industria, agricultura y medio ambiente.", "Por el uso y desecho inadecuado de detergentes, pinturas, pilas, medicamentos, aerosoles y productos de limpieza.", "• Óxidos: oxígeno + otro elemento. • Hidruros: hidrógeno + metal. • Ácidos: producen hidrógeno en solución. • Peróxidos: contienen oxígeno en forma especial (O₂²⁻). • Hidróxidos: bases con el grupo OH. • Sales: resultado de la reacción entre un ácido y una base.", "Por basura, aguas residuales, derrames de petróleo, fertilizantes, pesticidas y desechos industriales."], "correct": 0, "why": "La química estudia la composición, propiedades y transformaciones de la materia. Ramas: • Química orgánica: estudia los compuestos que contienen carbono, especialmente los de los seres vivos. • Química inorgánica: estudia los compuestos que no pertenecen principalmente a los orgánicos, como minerales y metales. • Química analítica: estudia la composición de las sustancias y cómo identificarlas o medirlas. • Química física: estudia los principios físicos que explican los cambios y propiedades de la materia. • Bioquímica: estudia las reacciones químicas de los seres vivos. Aplicaciones: medicina, alimentos, industria, agricultura y medio ambiente.", "materia": "Química"}, {"q": "¿Qué y cuáles son los tipos de compuestos químicos inorgánicos?", "a": ["Por basura, aguas residuales, derrames de petróleo, fertilizantes, pesticidas y desechos industriales.", "• Detergentes. • Cloro. • Jabones. • Desinfectantes. • Insecticidas. • Pinturas. • Limpiadores.", "• Óxidos: oxígeno + otro elemento. • Hidruros: hidrógeno + metal. • Ácidos: producen hidrógeno en solución. • Peróxidos: contienen oxígeno en forma especial (O₂²⁻). • Hidróxidos: bases con el grupo OH. • Sales: resultado de la reacción entre un ácido y una base.", "Por el uso y desecho inadecuado de detergentes, pinturas, pilas, medicamentos, aerosoles y productos de limpieza."], "correct": 2, "why": "• Óxidos: oxígeno + otro elemento. • Hidruros: hidrógeno + metal. • Ácidos: producen hidrógeno en solución. • Peróxidos: contienen oxígeno en forma especial (O₂²⁻). • Hidróxidos: bases con el grupo OH. • Sales: resultado de la reacción entre un ácido y una base.", "materia": "Química"}, {"q": "¿Cómo se da la contaminación por sustancias químicas de uso diario?", "a": ["Por basura, aguas residuales, derrames de petróleo, fertilizantes, pesticidas y desechos industriales.", "Son productos químicos utilizados para proteger cultivos y mejorar la producción. • Herbicidas: eliminan malezas. • Insecticidas: eliminan insectos. • Fungicidas: combaten hongos. • Nematicidas: eliminan nematodos. • Acaricidas: eliminan ácaros. • Fertilizantes: aportan nutrientes al suelo. • Otros: reguladores de crecimiento y bioestimulantes.", "• Detergentes. • Cloro. • Jabones. • Desinfectantes. • Insecticidas. • Pinturas. • Limpiadores.", "Por el uso y desecho inadecuado de detergentes, pinturas, pilas, medicamentos, aerosoles y productos de limpieza."], "correct": 3, "why": "Por el uso y desecho inadecuado de detergentes, pinturas, pilas, medicamentos, aerosoles y productos de limpieza.", "materia": "Química"}, {"q": "¿Cómo se da la contaminación del suelo y del agua?", "a": ["Son productos químicos utilizados para proteger cultivos y mejorar la producción. • Herbicidas: eliminan malezas. • Insecticidas: eliminan insectos. • Fungicidas: combaten hongos. • Nematicidas: eliminan nematodos. • Acaricidas: eliminan ácaros. • Fertilizantes: aportan nutrientes al suelo. • Otros: reguladores de crecimiento y bioestimulantes.", "Por basura, aguas residuales, derrames de petróleo, fertilizantes, pesticidas y desechos industriales.", "Si se usan en exceso pueden dejar residuos en hortalizas, frutas y vegetales, afectar la salud y contaminar el ambiente.", "• Detergentes. • Cloro. • Jabones. • Desinfectantes. • Insecticidas. • Pinturas. • Limpiadores."], "correct": 1, "why": "Por basura, aguas residuales, derrames de petróleo, fertilizantes, pesticidas y desechos industriales.", "materia": "Química"}, {"q": "¿Cuáles son las sustancias químicas de uso en el hogar?", "a": ["• Detergentes. • Cloro. • Jabones. • Desinfectantes. • Insecticidas. • Pinturas. • Limpiadores.", "Si se usan en exceso pueden dejar residuos en hortalizas, frutas y vegetales, afectar la salud y contaminar el ambiente.", "Es la ciencia que estudia la materia, la energía, el movimiento y las fuerzas.", "Son productos químicos utilizados para proteger cultivos y mejorar la producción. • Herbicidas: eliminan malezas. • Insecticidas: eliminan insectos. • Fungicidas: combaten hongos. • Nematicidas: eliminan nematodos. • Acaricidas: eliminan ácaros. • Fertilizantes: aportan nutrientes al suelo. • Otros: reguladores de crecimiento y bioestimulantes."], "correct": 0, "why": "• Detergentes. • Cloro. • Jabones. • Desinfectantes. • Insecticidas. • Pinturas. • Limpiadores.", "materia": "Química"}, {"q": "¿Qué son los agroquímicos?", "a": ["• Mecánica. • Termodinámica. • Óptica. • Acústica. • Electricidad y magnetismo. • Física moderna.", "Es la ciencia que estudia la materia, la energía, el movimiento y las fuerzas.", "Son productos químicos utilizados para proteger cultivos y mejorar la producción. • Herbicidas: eliminan malezas. • Insecticidas: eliminan insectos. • Fungicidas: combaten hongos. • Nematicidas: eliminan nematodos. • Acaricidas: eliminan ácaros. • Fertilizantes: aportan nutrientes al suelo. • Otros: reguladores de crecimiento y bioestimulantes.", "Si se usan en exceso pueden dejar residuos en hortalizas, frutas y vegetales, afectar la salud y contaminar el ambiente."], "correct": 2, "why": "Son productos químicos utilizados para proteger cultivos y mejorar la producción. • Herbicidas: eliminan malezas. • Insecticidas: eliminan insectos. • Fungicidas: combaten hongos. • Nematicidas: eliminan nematodos. • Acaricidas: eliminan ácaros. • Fertilizantes: aportan nutrientes al suelo. • Otros: reguladores de crecimiento y bioestimulantes.", "materia": "Química"}, {"q": "¿Cómo impactan los agroquímicos en los productos alimenticios?", "a": ["Es la ciencia que estudia la materia, la energía, el movimiento y las fuerzas.", "Movimiento Rectilíneo Uniforme (MRU): movimiento en línea recta con velocidad constante. Otros movimientos: • Movimiento Rectilíneo Uniformemente Variado (MRUV): movimiento en línea recta donde la velocidad cambia de manera constante (tiene aceleración constante). • Movimiento Circular: movimiento en una trayectoria circular alrededor de un punto o eje. • Movimiento Parabólico: movimiento que sigue una trayectoria en forma de parábola, como un objeto lanzado al aire. • Movimiento Armónico Simple (MAS): movimiento de ida y vuelta alrededor de una posición de equilibrio (ejemplo: un péndulo o resorte). • Movimiento Uniforme: movimiento donde un cuerpo recorre distancias iguales en tiempos iguales con velocidad constante. • Movimiento Acelerado: movimiento donde la velocidad aumenta con el tiempo. • Movimiento Desacelerado: movimiento donde la velocidad disminuye con el tiempo. • Movimiento Oscilatorio: movimiento repetitivo de un lado a otro alrededor de un punto de equilibrio.", "Si se usan en exceso pueden dejar residuos en hortalizas, frutas y vegetales, afectar la salud y contaminar el ambiente.", "• Mecánica. • Termodinámica. • Óptica. • Acústica. • Electricidad y magnetismo. • Física moderna."], "correct": 2, "why": "Si se usan en exceso pueden dejar residuos en hortalizas, frutas y vegetales, afectar la salud y contaminar el ambiente.", "materia": "Química"}, {"q": "¿Qué es la física?", "a": ["• Mecánica. • Termodinámica. • Óptica. • Acústica. • Electricidad y magnetismo. • Física moderna.", "Es la ciencia que estudia la materia, la energía, el movimiento y las fuerzas.", "Movimiento Rectilíneo Uniforme (MRU): movimiento en línea recta con velocidad constante. Otros movimientos: • Movimiento Rectilíneo Uniformemente Variado (MRUV): movimiento en línea recta donde la velocidad cambia de manera constante (tiene aceleración constante). • Movimiento Circular: movimiento en una trayectoria circular alrededor de un punto o eje. • Movimiento Parabólico: movimiento que sigue una trayectoria en forma de parábola, como un objeto lanzado al aire. • Movimiento Armónico Simple (MAS): movimiento de ida y vuelta alrededor de una posición de equilibrio (ejemplo: un péndulo o resorte). • Movimiento Uniforme: movimiento donde un cuerpo recorre distancias iguales en tiempos iguales con velocidad constante. • Movimiento Acelerado: movimiento donde la velocidad aumenta con el tiempo. • Movimiento Desacelerado: movimiento donde la velocidad disminuye con el tiempo. • Movimiento Oscilatorio: movimiento repetitivo de un lado a otro alrededor de un punto de equilibrio.", "Es la energía transferida cuando una fuerza mueve un objeto. Fuerza: acción que cambia el movimiento o forma de un cuerpo. Trabajo mecánico: fuerza aplicada × distancia recorrida. Energía mecánica: suma de la energía cinética y potencial. Energía cinética: energía del movimiento. Energía potencial: energía almacenada por la posición o altura."], "correct": 1, "why": "Es la ciencia que estudia la materia, la energía, el movimiento y las fuerzas.", "materia": "Física"}, {"q": "¿Cuáles son las ramas de la física?", "a": ["Movimiento Rectilíneo Uniforme (MRU): movimiento en línea recta con velocidad constante. Otros movimientos: • Movimiento Rectilíneo Uniformemente Variado (MRUV): movimiento en línea recta donde la velocidad cambia de manera constante (tiene aceleración constante). • Movimiento Circular: movimiento en una trayectoria circular alrededor de un punto o eje. • Movimiento Parabólico: movimiento que sigue una trayectoria en forma de parábola, como un objeto lanzado al aire. • Movimiento Armónico Simple (MAS): movimiento de ida y vuelta alrededor de una posición de equilibrio (ejemplo: un péndulo o resorte). • Movimiento Uniforme: movimiento donde un cuerpo recorre distancias iguales en tiempos iguales con velocidad constante. • Movimiento Acelerado: movimiento donde la velocidad aumenta con el tiempo. • Movimiento Desacelerado: movimiento donde la velocidad disminuye con el tiempo. • Movimiento Oscilatorio: movimiento repetitivo de un lado a otro alrededor de un punto de equilibrio.", "Es la energía transferida cuando una fuerza mueve un objeto. Fuerza: acción que cambia el movimiento o forma de un cuerpo. Trabajo mecánico: fuerza aplicada × distancia recorrida. Energía mecánica: suma de la energía cinética y potencial. Energía cinética: energía del movimiento. Energía potencial: energía almacenada por la posición o altura.", "• Mecánica. • Termodinámica. • Óptica. • Acústica. • Electricidad y magnetismo. • Física moderna.", "La energía es la capacidad para realizar trabajo o producir cambios. • Eólica: proviene del viento. • Eléctrica: producida por el movimiento de cargas eléctricas. • Química: almacenada en sustancias y alimentos. • Nuclear: proviene del núcleo de los átomos. • Mareomotriz: obtenida del movimiento de las mareas. • Biomasa: producida a partir de materia orgánica. • Hídrica: obtenida del movimiento del agua."], "correct": 2, "why": "• Mecánica. • Termodinámica. • Óptica. • Acústica. • Electricidad y magnetismo. • Física moderna.", "materia": "Física"}, {"q": "Tipos de movimiento", "a": ["La biología es la ciencia que estudia los seres vivos, su origen, estructura, funcionamiento y evolución. Aplicación: medicina, agricultura, veterinaria, conservación del ambiente y biotecnología.", "Movimiento Rectilíneo Uniforme (MRU): movimiento en línea recta con velocidad constante. Otros movimientos: • Movimiento Rectilíneo Uniformemente Variado (MRUV): movimiento en línea recta donde la velocidad cambia de manera constante (tiene aceleración constante). • Movimiento Circular: movimiento en una trayectoria circular alrededor de un punto o eje. • Movimiento Parabólico: movimiento que sigue una trayectoria en forma de parábola, como un objeto lanzado al aire. • Movimiento Armónico Simple (MAS): movimiento de ida y vuelta alrededor de una posición de equilibrio (ejemplo: un péndulo o resorte). • Movimiento Uniforme: movimiento donde un cuerpo recorre distancias iguales en tiempos iguales con velocidad constante. • Movimiento Acelerado: movimiento donde la velocidad aumenta con el tiempo. • Movimiento Desacelerado: movimiento donde la velocidad disminuye con el tiempo. • Movimiento Oscilatorio: movimiento repetitivo de un lado a otro alrededor de un punto de equilibrio.", "La energía es la capacidad para realizar trabajo o producir cambios. • Eólica: proviene del viento. • Eléctrica: producida por el movimiento de cargas eléctricas. • Química: almacenada en sustancias y alimentos. • Nuclear: proviene del núcleo de los átomos. • Mareomotriz: obtenida del movimiento de las mareas. • Biomasa: producida a partir de materia orgánica. • Hídrica: obtenida del movimiento del agua.", "Es la energía transferida cuando una fuerza mueve un objeto. Fuerza: acción que cambia el movimiento o forma de un cuerpo. Trabajo mecánico: fuerza aplicada × distancia recorrida. Energía mecánica: suma de la energía cinética y potencial. Energía cinética: energía del movimiento. Energía potencial: energía almacenada por la posición o altura."], "correct": 1, "why": "Movimiento Rectilíneo Uniforme (MRU): movimiento en línea recta con velocidad constante. Otros movimientos: • Movimiento Rectilíneo Uniformemente Variado (MRUV): movimiento en línea recta donde la velocidad cambia de manera constante (tiene aceleración constante). • Movimiento Circular: movimiento en una trayectoria circular alrededor de un punto o eje. • Movimiento Parabólico: movimiento que sigue una trayectoria en forma de parábola, como un objeto lanzado al aire. • Movimiento Armónico Simple (MAS): movimiento de ida y vuelta alrededor de una posición de equilibrio (ejemplo: un péndulo o resorte). • Movimiento Uniforme: movimiento donde un cuerpo recorre distancias iguales en tiempos iguales con velocidad constante. • Movimiento Acelerado: movimiento donde la velocidad aumenta con el tiempo. • Movimiento Desacelerado: movimiento donde la velocidad disminuye con el tiempo. • Movimiento Oscilatorio: movimiento repetitivo de un lado a otro alrededor de un punto de equilibrio.", "materia": "Física"}, {"q": "¿Qué es el trabajo mecánico?", "a": ["Es la energía transferida cuando una fuerza mueve un objeto. Fuerza: acción que cambia el movimiento o forma de un cuerpo. Trabajo mecánico: fuerza aplicada × distancia recorrida. Energía mecánica: suma de la energía cinética y potencial. Energía cinética: energía del movimiento. Energía potencial: energía almacenada por la posición o altura.", "La energía es la capacidad para realizar trabajo o producir cambios. • Eólica: proviene del viento. • Eléctrica: producida por el movimiento de cargas eléctricas. • Química: almacenada en sustancias y alimentos. • Nuclear: proviene del núcleo de los átomos. • Mareomotriz: obtenida del movimiento de las mareas. • Biomasa: producida a partir de materia orgánica. • Hídrica: obtenida del movimiento del agua.", "La biología es la ciencia que estudia los seres vivos, su origen, estructura, funcionamiento y evolución. Aplicación: medicina, agricultura, veterinaria, conservación del ambiente y biotecnología.", "Se originó con las observaciones de los antiguos griegos. Avanzó con el uso del microscopio, la teoría celular, la evolución de Darwin y la genética moderna."], "correct": 0, "why": "Es la energía transferida cuando una fuerza mueve un objeto. Fuerza: acción que cambia el movimiento o forma de un cuerpo. Trabajo mecánico: fuerza aplicada × distancia recorrida. Energía mecánica: suma de la energía cinética y potencial. Energía cinética: energía del movimiento. Energía potencial: energía almacenada por la posición o altura.", "materia": "Física"}, {"q": "¿Qué y cuáles son los tipos de energía en la naturaleza?", "a": ["La biología es la ciencia que estudia los seres vivos, su origen, estructura, funcionamiento y evolución. Aplicación: medicina, agricultura, veterinaria, conservación del ambiente y biotecnología.", "• Zoología: estudia los animales. • Botánica: estudia las plantas. • Microbiología: estudia los microorganismos. • Genética: estudia la herencia. • Ecología: estudia las relaciones entre seres vivos y ambiente. • Anatomía y Fisiología: estudian la estructura y funciones del cuerpo.", "Se originó con las observaciones de los antiguos griegos. Avanzó con el uso del microscopio, la teoría celular, la evolución de Darwin y la genética moderna.", "La energía es la capacidad para realizar trabajo o producir cambios. • Eólica: proviene del viento. • Eléctrica: producida por el movimiento de cargas eléctricas. • Química: almacenada en sustancias y alimentos. • Nuclear: proviene del núcleo de los átomos. • Mareomotriz: obtenida del movimiento de las mareas. • Biomasa: producida a partir de materia orgánica. • Hídrica: obtenida del movimiento del agua."], "correct": 3, "why": "La energía es la capacidad para realizar trabajo o producir cambios. • Eólica: proviene del viento. • Eléctrica: producida por el movimiento de cargas eléctricas. • Química: almacenada en sustancias y alimentos. • Nuclear: proviene del núcleo de los átomos. • Mareomotriz: obtenida del movimiento de las mareas. • Biomasa: producida a partir de materia orgánica. • Hídrica: obtenida del movimiento del agua.", "materia": "Física"}, {"q": "Un cuaderno y un lápiz cuestan 25 lempiras. Dos cuadernos y un lápiz cuestan 40 lempiras. ¿Cuánto cuesta cada uno?", "a": ["Cuaderno L 15, Lápiz L 10", "Cuaderno L 10, Lápiz L 15", "Cuaderno L 20, Lápiz L 5", "Cuaderno L 12, Lápiz L 13"], "correct": 0, "why": "Respuesta: Cuaderno L 15, Lápiz L 10", "materia": "Matemáticas"}, {"q": "Una botella de agua y una bolsa de papas cuestan 30 lempiras. Tres bolsas de papas y una botella de agua cuestan 50 lempiras. ¿Cuánto cuesta cada producto?", "a": ["Papas L 10, Agua L 20", "Papas L 15, Agua L 15", "Papas L 20, Agua L 10", "Papas L 8, Agua L 22"], "correct": 0, "why": "Respuesta: Papas L 10, Agua L 20", "materia": "Matemáticas"}, {"q": "Una camisa y una gorra cuestan 180 lempiras. Dos camisas y una gorra cuestan 280 lempiras. ¿Cuánto cuesta cada artículo?", "a": ["Camisa L 100, Gorra L 80", "Camisa L 80, Gorra L 100", "Camisa L 90, Gorra L 90", "Camisa L 120, Gorra L 60"], "correct": 0, "why": "Respuesta: Camisa L 100, Gorra L 80", "materia": "Matemáticas"}, {"q": "Un refresco y una hamburguesa cuestan 90 lempiras. Dos hamburguesas y un refresco cuestan 150 lempiras. ¿Cuánto cuesta cada producto?", "a": ["Hamburguesa L 60, Refresco L 30", "Hamburguesa L 45, Refresco L 45", "Hamburguesa L 50, Refresco L 40", "Hamburguesa L 30, Refresco L 60"], "correct": 0, "why": "Respuesta: Hamburguesa L 60, Refresco L 30", "materia": "Matemáticas"}, {"q": "Un pastel y un café cuestan 70 lempiras. Dos pasteles y un café cuestan 110 lempiras. ¿Cuánto cuesta cada uno?", "a": ["Pastel L 40, Café L 30", "Pastel L 35, Café L 35", "Pastel L 50, Café L 20", "Pastel L 30, Café L 40"], "correct": 0, "why": "Respuesta: Pastel L 40, Café L 30", "materia": "Matemáticas"}, {"q": "Un maestro desea repartir 18 lápices, 36 borradores y 54 reglas en partes iguales. ¿Cuál es la mayor cantidad de estudiantes?", "a": ["6", "9", "12", "18"], "correct": 3, "why": "Respuesta: 18", "materia": "Matemáticas"}, {"q": "Se quieren repartir 20 manzanas, 40 peras y 60 naranjas en partes iguales. ¿Cuál es la mayor cantidad de personas?", "a": ["10", "15", "20", "5"], "correct": 2, "why": "Respuesta: 20", "materia": "Matemáticas"}, {"q": "Una profesora tiene 16 cuadernos, 32 libros y 48 lápices para repartir. ¿Cuál es la mayor cantidad de estudiantes?", "a": ["8", "12", "16", "24"], "correct": 2, "why": "Respuesta: 16", "materia": "Matemáticas"}, {"q": "Se deben distribuir 15 chocolates, 45 caramelos y 75 galletas en partes iguales. ¿Cuál es la mayor cantidad de niños?", "a": ["5", "10", "15", "25"], "correct": 2, "why": "Respuesta: 15", "materia": "Matemáticas"}, {"q": "Una tienda reparte 24 jugos, 36 panes y 60 dulces en partes iguales. ¿Cuál es la mayor cantidad de personas?", "a": ["6", "12", "18", "24"], "correct": 1, "why": "Respuesta: 12", "materia": "Matemáticas"}, {"q": "Se desea cercar un terreno triangular cuyos lados miden 5, 7 y 9 metros. El metro de malla cuesta L 60 y la mano de obra cuesta L 900. ¿Cuánto se gastará?", "a": ["L 2,160", "L 1,860", "L 1,500", "L 2,000"], "correct": 0, "why": "Respuesta: L 2,160", "materia": "Matemáticas"}, {"q": "Un terreno triangular tiene lados de 8, 9 y 10 metros. El metro de malla cuesta L 40 y la mano de obra L 800. ¿Cuál es el costo total?", "a": ["L 1,880", "L 2,000", "L 1,600", "L 2,200"], "correct": 0, "why": "Respuesta: L 1,880", "materia": "Matemáticas"}, {"q": "Se cercará un terreno con lados de 12, 13 y 15 metros. La malla cuesta L 30 por metro y la mano de obra L 1,200. ¿Cuánto costará?", "a": ["L 2,400", "L 2,100", "L 2,000", "L 2,700"], "correct": 0, "why": "Respuesta: L 2,400", "materia": "Matemáticas"}, {"q": "Los lados de un terreno triangular miden 9, 11 y 14 metros. El metro de malla vale L 45 y la mano de obra L 900. ¿Cuánto dinero se gastará?", "a": ["L 2,430", "L 2,480", "L 2,530", "L 2,600"], "correct": 0, "why": "Respuesta: L 2,430", "materia": "Matemáticas"}, {"q": "Un terreno triangular tiene lados de 10, 10 y 12 metros. El metro de malla cuesta L 55 y la mano de obra L 1,000. ¿Cuál será el costo total?", "a": ["L 2,760", "L 2,600", "L 2,900", "L 2,500"], "correct": 0, "why": "Respuesta: L 2,760", "materia": "Matemáticas"}, {"q": "Observa la siguiente secuencia: 2, 3, 5, 8, 13, 21, 34, __, 89 ¿Cuál es el número faltante?", "a": ["45", "50", "55", "60"], "correct": 2, "why": "Respuesta: 55", "materia": "Matemáticas"}, {"q": "Completa la sucesión: 3, 6, 9, 12, 15, __, 21", "a": ["16", "17", "18", "20"], "correct": 2, "why": "Respuesta: 18", "materia": "Matemáticas"}, {"q": "Encuentra el número que falta. 5, 10, 20, 40, __, 160", "a": ["60", "70", "80", "90"], "correct": 2, "why": "Respuesta: 80", "materia": "Matemáticas"}, {"q": "Completa la secuencia. 100, 90, 80, 70, __, 50", "a": ["65", "60", "55", "45"], "correct": 1, "why": "Respuesta: 60", "materia": "Matemáticas"}, {"q": "Observa la sucesión. 1, 4, 9, 16, 25, __, 49", "a": ["30", "32", "36", "40"], "correct": 2, "why": "Respuesta: 36", "materia": "Matemáticas"}, {"q": "En un equipo deportivo, por cada 4 niñas hay 5 niños. Si hay 20 niños, ¿cuántas niñas hay?", "a": ["16", "20", "25", "30"], "correct": 0, "why": "Respuesta: 16", "materia": "Matemáticas"}, {"q": "En una biblioteca, por cada 2 libros de ciencia hay 5 de historia. Si hay 10 libros de ciencia, ¿cuántos libros de historia hay?", "a": ["20", "25", "30", "35"], "correct": 1, "why": "Respuesta: 25", "materia": "Matemáticas"}, {"q": "En una granja, por cada 3 vacas hay 7 ovejas. Si hay 21 ovejas, ¿cuántas vacas hay?", "a": ["7", "8", "9", "10"], "correct": 2, "why": "Respuesta: 9", "materia": "Matemáticas"}, {"q": "En una caja, por cada 5 lápices hay 2 borradores. Si hay 25 lápices, ¿cuántos borradores hay?", "a": ["8", "10", "12", "15"], "correct": 1, "why": "Respuesta: 10", "materia": "Matemáticas"}, {"q": "Por cada 6 bicicletas hay 4 motocicletas. Si hay 18 bicicletas, ¿cuántas motocicletas hay?", "a": ["10", "12", "14", "16"], "correct": 1, "why": "Respuesta: 12", "materia": "Matemáticas"}, {"q": "La suma de dos números es 18. El doble del primero más el triple del segundo es 44. ¿Cuáles son los números?", "a": ["x = 10, y = 8", "x = 8, y = 10", "x = 12, y = 6", "x = 9, y = 9"], "correct": 0, "why": "Respuesta: x = 10, y = 8", "materia": "Matemáticas"}, {"q": "La suma de dos números es 15. El triple del primero más el doble del segundo es 40. ¿Cuáles son los números?", "a": ["x = 10, y = 5", "x = 5, y = 10", "x = 9, y = 6", "x = 8, y = 7"], "correct": 0, "why": "Respuesta: x = 10, y = 5", "materia": "Matemáticas"}, {"q": "La suma de dos números es 20. El doble del primero más el segundo es 32. ¿Cuáles son los números?", "a": ["x = 12, y = 8", "x = 8, y = 12", "x = 14, y = 6", "x = 10, y = 10"], "correct": 0, "why": "Respuesta: x = 12, y = 8", "materia": "Matemáticas"}, {"q": "La suma de dos números es 16. El primer número más el doble del segundo es 22. ¿Cuáles son los números?", "a": ["x = 10, y = 6", "x = 6, y = 10", "x = 8, y = 8", "x = 12, y = 4"], "correct": 0, "why": "Respuesta: x = 10, y = 6", "materia": "Matemáticas"}, {"q": "La suma de dos números es 14. El triple del primero más el segundo es 30. ¿Cuáles son los números?", "a": ["x = 8, y = 6", "x = 6, y = 8", "x = 10, y = 4", "x = 7, y = 7"], "correct": 0, "why": "Respuesta: x = 8, y = 6", "materia": "Matemáticas"}, {"q": "Un montacargas puede levantar como máximo 3,000 libras. Cada caja pesa 25 libras y el operador pesa 150 libras. ¿Cuál es el número máximo de cajas que puede transportar en un solo viaje?", "a": ["114", "120", "110", "100"], "correct": 0, "why": "Respuesta: 114", "materia": "Matemáticas"}, {"q": "Un ascensor soporta un peso máximo de 2,500 libras. Cada saco pesa 30 libras y el trabajador pesa 100 libras. ¿Cuál es la mayor cantidad de sacos que puede subir?", "a": ["80", "78", "75", "82"], "correct": 0, "why": "Respuesta: 80", "materia": "Matemáticas"}, {"q": "Una plataforma puede cargar hasta 1,800 libras. Cada barril pesa 40 libras y el empleado pesa 160 libras. ¿Cuántos barriles puede transportar como máximo?", "a": ["39", "40", "41", "42"], "correct": 2, "why": "Respuesta: 41", "materia": "Matemáticas"}, {"q": "Un elevador industrial soporta un peso máximo de 2,200 libras. Cada caja pesa 18 libras y el trabajador pesa 130 libras. ¿Cuál es el mayor número de cajas que puede transportar?", "a": ["114", "115", "116", "118"], "correct": 1, "why": "Respuesta: 115", "materia": "Matemáticas"}, {"q": "Un ascensor tiene una capacidad máxima de 1,500 libras. Cada paquete pesa 35 libras y el empleado pesa 100 libras. ¿Cuál es el número máximo de paquetes que puede subir?", "a": ["38", "39", "40", "42"], "correct": 2, "why": "Respuesta: 40", "materia": "Matemáticas"}, {"q": "El ISV en Honduras es del 15%. Si una refrigeradora cuesta L 8,000.00, ¿cuánto se paga de impuesto?", "a": ["L 800", "L 1,000", "L 1,200", "L 1,500"], "correct": 2, "why": "Respuesta: L 1,200", "materia": "Matemáticas"}, {"q": "Una computadora tiene un precio de L 12,000.00. Si el ISV es del 15%, ¿cuál es el impuesto?", "a": ["L 1,500", "L 1,600", "L 1,800", "L 2,000"], "correct": 2, "why": "Respuesta: L 1,800", "materia": "Matemáticas"}, {"q": "Un celular cuesta L 5,000.00. ¿Cuánto se paga de ISV si el impuesto es del 15%?", "a": ["L 600", "L 700", "L 750", "L 800"], "correct": 2, "why": "Respuesta: L 750", "materia": "Matemáticas"}, {"q": "Una estufa cuesta L 9,000.00. ¿Cuál es el impuesto sobre venta (15%)?", "a": ["L 1,250", "L 1,350", "L 1,500", "L 1,800"], "correct": 1, "why": "Respuesta: L 1,350", "materia": "Matemáticas"}, {"q": "Un juego de sala cuesta L 20,000.00. ¿Cuánto corresponde pagar de ISV (15%)?", "a": ["L 2,500", "L 2,800", "L 3,000", "L 3,500"], "correct": 2, "why": "Respuesta: L 3,000", "materia": "Matemáticas"}, {"q": "Una cisterna mide 6 m de largo, 4 m de ancho y 3 m de profundidad. ¿Cuál es su capacidad máxima?", "a": ["72 m³", "60 m³", "64 m³", "48 m³"], "correct": 0, "why": "Respuesta: 72 m³", "materia": "Matemáticas"}, {"q": "Una caja de agua mide 5 m de largo, 2 m de ancho y 4 m de alto. ¿Cuál es su volumen?", "a": ["30 m³", "40 m³", "45 m³", "50 m³"], "correct": 1, "why": "Respuesta: 40 m³", "materia": "Matemáticas"}, {"q": "Un depósito tiene 8 m de largo, 3 m de ancho y 2 m de alto. ¿Cuántos metros cúbicos puede contener?", "a": ["42 m³", "46 m³", "48 m³", "52 m³"], "correct": 2, "why": "Respuesta: 48 m³", "materia": "Matemáticas"}, {"q": "Una piscina mide 10 m de largo, 5 m de ancho y 2 m de profundidad. ¿Cuál es su capacidad máxima?", "a": ["80 m³", "90 m³", "100 m³", "120 m³"], "correct": 2, "why": "Respuesta: 100 m³", "materia": "Matemáticas"}, {"q": "Una caja tiene 7 m de largo, 2 m de ancho y 3 m de alto. ¿Cuál es su volumen?", "a": ["36 m³", "40 m³", "42 m³", "48 m³"], "correct": 2, "why": "Respuesta: 42 m³", "materia": "Matemáticas"}, {"q": "Dos números suman 14. El doble del primero más el segundo es 20. ¿Cuál es el mayor número?", "a": ["6", "8", "10", "12"], "correct": 1, "why": "Respuesta: 8", "materia": "Matemáticas"}, {"q": "Dos números suman 18. El triple del primero más el segundo es 30. ¿Cuál es el mayor número?", "a": ["6", "10", "12", "14"], "correct": 2, "why": "Respuesta: 12", "materia": "Matemáticas"}, {"q": "Dos números suman 16. El doble del primero más el segundo es 22. ¿Cuál es el mayor número?", "a": ["6", "8", "10", "12"], "correct": 2, "why": "Respuesta: 10", "materia": "Matemáticas"}, {"q": "Dos números suman 22. El doble del primero más el segundo es 34. ¿Cuál es el mayor número?", "a": ["10", "12", "14", "16"], "correct": 1, "why": "Respuesta: 12", "materia": "Matemáticas"}, {"q": "Dos números suman 30. El doble del primero más el segundo es 40. ¿Cuál es el mayor número?", "a": ["10", "20", "18", "15"], "correct": 1, "why": "Respuesta: 20", "materia": "Matemáticas"}, {"q": "Un jardín rectangular tiene un área de 32 m². Su largo es 4 m mayor que el ancho. ¿Cuáles son sus dimensiones?", "a": ["4 m de largo y 8 m de ancho", "8 m de largo y 4 m de ancho", "6 m de largo y 6 m de ancho", "10 m de largo y 4 m de ancho"], "correct": 1, "why": "Respuesta: 8 m de largo y 4 m de ancho", "materia": "Matemáticas"}, {"q": "Una cancha infantil tiene un área de 45 m². Su largo mide 4 m más que su ancho. ¿Cuáles son sus dimensiones?", "a": ["9 m de largo y 5 m de ancho", "5 m de largo y 9 m de ancho", "10 m de largo y 4.5 m de ancho", "15 m de largo y 3 m de ancho"], "correct": 0, "why": "Respuesta: 9 m de largo y 5 m de ancho", "materia": "Matemáticas"}, {"q": "Un huerto rectangular tiene un área de 84 m². Su largo es 5 m mayor que su ancho. ¿Cuáles son sus dimensiones?", "a": ["12 m de largo y 7 m de ancho", "7 m de largo y 12 m de ancho", "14 m de largo y 6 m de ancho", "21 m de largo y 4 m de ancho"], "correct": 0, "why": "Respuesta: 12 m de largo y 7 m de ancho", "materia": "Matemáticas"}, {"q": "En una fábrica, el promedio de la estatura de los trabajadores es de 170 cm, con una desviación estándar de 5 cm. ¿En qué intervalo de estaturas es más probable que se encuentre un trabajador?", "a": ["Entre 160 cm y 170 cm", "Entre 165 cm y 175 cm", "Entre 170 cm y 180 cm", "Entre 165 cm y 170 cm"], "correct": 1, "why": "Respuesta: Entre 165 cm y 175 cm", "materia": "Matemáticas"}, {"q": "En una universidad, el promedio de las calificaciones de los estudiantes es de 80 puntos, con una desviación estándar de 4 puntos. ¿En qué intervalo de calificaciones es más probable que se encuentre un estudiante?", "a": ["Entre 72 y 80 puntos", "Entre 80 y 84 puntos", "Entre 76 y 84 puntos", "Entre 76 y 80 puntos"], "correct": 2, "why": "Respuesta: Entre 76 y 84 puntos", "materia": "Matemáticas"}, {"q": "En una empresa, el promedio del peso de los empleados es de 70 kg, con una desviación estándar de 3 kg. ¿En qué intervalo de peso es más probable que se encuentre un empleado?", "a": ["Entre 70 kg y 73 kg", "Entre 64 kg y 70 kg", "Entre 67 kg y 70 kg", "Entre 67 kg y 73 kg"], "correct": 3, "why": "Respuesta: Entre 67 kg y 73 kg", "materia": "Matemáticas"}, {"q": "En una escuela, el promedio del tiempo que tardan los estudiantes en completar un examen es de 60 minutos, con una desviación estándar de 8 minutos. ¿En qué intervalo de tiempo es más probable que se encuentre un estudiante?", "a": ["Entre 44 y 60 minutos", "Entre 52 y 68 minutos", "Entre 60 y 68 minutos", "Entre 52 y 60 minutos"], "correct": 1, "why": "Respuesta: Entre 52 y 68 minutos", "materia": "Matemáticas"}, {"q": "En un hospital, el promedio de la presión arterial sistólica de un grupo de pacientes es de 120 mmHg, con una desviación estándar de 10 mmHg. ¿En qué intervalo de presión arterial es más probable que se encuentre un paciente?", "a": ["Entre 120 y 130 mmHg", "Entre 100 y 120 mmHg", "Entre 110 y 130 mmHg", "Entre 110 y 120 mmHg"], "correct": 2, "why": "Respuesta: Entre 110 y 130 mmHg", "materia": "Matemáticas"}, {"q": "Dados los números 12 y 18, ¿Cuál es el máximo común divisor?", "a": ["3", "36", "6", "2"], "correct": 2, "why": "Respuesta: 6", "materia": "Matemáticas"}, {"q": "Dados los números 15 y 25, ¿Cuál es el máximo común divisor?", "a": ["5", "10", "15", "1"], "correct": 0, "why": "Respuesta: 5", "materia": "Matemáticas"}, {"q": "Dados los números 24 y 36, ¿Cuál es el máximo común divisor?", "a": ["24", "6", "12", "72"], "correct": 2, "why": "Respuesta: 12", "materia": "Matemáticas"}, {"q": "Dados los números 14 y 35, ¿Cuál es el máximo común divisor?", "a": ["14", "49", "1", "7"], "correct": 3, "why": "Respuesta: 7", "materia": "Matemáticas"}, {"q": "Dados los números 16 y 20, ¿Cuál es el máximo común divisor?", "a": ["8", "4", "2", "16"], "correct": 1, "why": "Respuesta: 4", "materia": "Matemáticas"}, {"q": "Un agricultor coloca una escalera apoyada contra una pared. La base de la escalera está a 5 metros de la pared y la altura que alcanza es de 12 metros. ¿Cuánto mide la escalera?", "a": ["15 metros", "13 metros", "17 metros", "10 metros"], "correct": 1, "why": "Respuesta: 13 metros", "materia": "Matemáticas"}, {"q": "Un cable sostiene un poste desde la parte superior hasta un punto en el suelo. La distancia desde la base del poste hasta el punto donde está sujeto el cable es de 7 metros, y el poste mide 24 metros de altura. ¿Cuánto mide el cable?", "a": ["18 metros", "20 metros", "25 metros", "22 metros"], "correct": 2, "why": "Respuesta: 25 metros", "materia": "Matemáticas"}, {"q": "Un niño eleva una cometa con una cuerda. La cometa se encuentra a 15 metros de altura y la distancia horizontal desde el niño hasta el punto debajo de la cometa es de 8 metros. ¿Cuánto mide la cuerda de la cometa?", "a": ["9 metros", "10 metros", "17 metros", "12 metros"], "correct": 2, "why": "Respuesta: 17 metros", "materia": "Matemáticas"}, {"q": "Una rampa para personas con discapacidad tiene una altura de 9 metros y ocupa una distancia horizontal de 12 metros. ¿Cuánto mide la rampa?", "a": ["14 metros", "18 metros", "16 metros", "15 metros"], "correct": 3, "why": "Respuesta: 15 metros", "materia": "Matemáticas"}, {"q": "Un bombero coloca una escalera desde el suelo hasta una ventana ubicada a 40 metros de altura. La base de la escalera se encuentra a 9 metros de distancia de la pared. ¿Cuánto mide la escalera?", "a": ["41 metros", "32 metros", "38 metros", "36 metros"], "correct": 0, "why": "Respuesta: 41 metros", "materia": "Matemáticas"}, {"q": "Un agricultor quiere colocar una tubería desde una esquina de un terreno rectangular hasta la esquina opuesta. El terreno mide 7 metros de ancho y 10 metros de largo. ¿Cuánto mide la tubería?", "a": ["√149 m", "√170 m", "√120 m", "√49 m"], "correct": 0, "why": "Respuesta: √149 m", "materia": "Matemáticas"}, {"q": "Una escalera está apoyada contra una pared. La base de la escalera está a 4 metros de la pared y alcanza una altura de 9 metros. ¿Cuánto mide la escalera?", "a": ["√81 m", "√97 m", "√100 m", "√45 m"], "correct": 1, "why": "Respuesta: √97 m", "materia": "Matemáticas"}, {"q": "Un parque rectangular tiene 14 metros de largo y 8 metros de ancho. Se desea conocer la distancia diagonal entre dos esquinas opuestas. ¿Cuánto mide aproximadamente la diagonal en forma exacta?", "a": ["√260 m", "√196 m", "√224 m", "√308 m"], "correct": 0, "why": "Respuesta: √260 m", "materia": "Matemáticas"}, {"q": "Un dron se desplaza desde un punto del suelo hasta una altura de 13 metros, recorriendo horizontalmente 6 metros. ¿Cuál es la distancia recorrida por el dron?", "a": ["√205 m", "√169 m", "√125 m", "√361 m"], "correct": 0, "why": "Respuesta: √205 m", "materia": "Matemáticas"}, {"q": "Una cancha rectangular mide 18 metros de largo y 11 metros de ancho. Un jugador corre desde una esquina hasta la esquina contraria. ¿Cuál es la distancia diagonal que recorre?", "a": ["√445 m", "√324 m", "√484 m", "√121 m"], "correct": 0, "why": "Respuesta: √445 m", "materia": "Matemáticas"}, {"q": "Una fábrica produce latas cilíndricas de pintura. Una lata tiene un radio de 5 cm y una altura de 12 cm. ¿Cuál es el volumen de pintura que puede contener?", "a": ["628 cm³", "942 cm³", "1,256 cm³", "314 cm³"], "correct": 1, "why": "Respuesta: 942 cm³", "materia": "Matemáticas"}, {"q": "Una pecera tiene forma de prisma rectangular con 80 cm de largo, 40 cm de ancho y 50 cm de alto. ¿Cuál es la capacidad máxima de agua que puede contener?", "a": ["160,000 cm³", "120,000 cm³", "170,000 cm³", "100,000 cm³"], "correct": 0, "why": "Respuesta: 160,000 cm³", "materia": "Matemáticas"}, {"q": "Una empresa fabrica pelotas decorativas con forma esférica. Cada pelota tiene un radio de 6 cm. ¿Cuál es el volumen de una pelota?", "a": ["452.16 cm³", "904.32 cm³", "678.24 cm³", "1,130.40 cm³"], "correct": 1, "why": "Respuesta: 904.32 cm³", "materia": "Matemáticas"}, {"q": "Una caja de almacenamiento tiene forma de cubo y cada lado mide 15 cm. ¿Cuál es su volumen?", "a": ["3,375 cm³", "2,250 cm³", "1,125 cm³", "3,000 cm³"], "correct": 0, "why": "Respuesta: 3,375 cm³", "materia": "Matemáticas"}, {"q": "Un recipiente para helado tiene forma de cono con un radio de 3 cm y una altura de 10 cm. ¿Cuál es su volumen?", "a": ["94.2 cm³", "282.6 cm³", "314 cm³", "141.3 cm³"], "correct": 0, "why": "Respuesta: 94.2 cm³", "materia": "Matemáticas"}, {"q": "Un tanque de agua tiene forma cilíndrica. Su radio es de 4 metros y su altura es de 10 metros. ¿Cuántos metros cúbicos de agua puede almacenar?", "a": ["502.4 m³", "125.6 m³", "160 m³", "314 m³"], "correct": 0, "why": "Respuesta: 502.4 m³", "materia": "Matemáticas"}, {"q": "Un almacén tiene una habitación rectangular de 6 m de largo, 5 m de ancho y 3 m de alto. ¿Cuál es el volumen del espacio?", "a": ["90 m³", "75 m³", "120 m³", "60 m³"], "correct": 0, "why": "Respuesta: 90 m³", "materia": "Matemáticas"}, {"q": "Un tanque de gas decorativo tiene forma esférica y un radio de 4 metros. ¿Cuál es su volumen?", "a": ["267.94 m³", "268.08 m³", "200.96 m³", "512 m³"], "correct": 0, "why": "Respuesta: 267.94 m³", "materia": "Matemáticas"}, {"q": "Un dado gigante utilizado en una actividad escolar tiene lados de 20 cm. ¿Cuál es su volumen?", "a": ["4,000 cm³", "8,000 cm³", "6,000 cm³", "10,000 cm³"], "correct": 1, "why": "Respuesta: 8,000 cm³", "materia": "Matemáticas"}, {"q": "Un depósito con forma de cono tiene un radio de 7 m y una altura de 9 m. ¿Cuál es su volumen?", "a": ["461.58 m³", "693 m³", "1,386 m³", "1,200 m³"], "correct": 0, "why": "Respuesta: 461.58 m³", "materia": "Matemáticas"}]);
-let quiz=[],index=0,score=0,selected=null,answered=false;
-const quizCard=document.getElementById("quizCard");
-document.getElementById("startQuiz").addEventListener("click",startQuiz);
-const quizIntro=quizCard.innerHTML;
-let quizCount="5";
-function showQuizIntro(){quizCard.innerHTML=quizIntro;document.getElementById("quizCount").value=quizCount;document.getElementById("startQuiz").addEventListener("click",startQuiz);}
-function startQuiz(){
- quizCount=document.getElementById("quizCount").value;
- const pool=[...quizPool];
- for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
- quiz=pool.slice(0,quizCount==="all"?pool.length:Number(quizCount));index=0;score=0;renderQuiz();
+
+/* =========================================
+   NORMALIZAR TEXTO PARA LAS BÚSQUEDAS
+========================================= */
+
+function normalizarTexto(texto) {
+    return String(texto)
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim();
 }
-function renderQuiz(){
- selected=null;answered=false;const q=quiz[index];
- quizCard.innerHTML=`<div class="quiz-top"><span>PREGUNTA ${index+1} DE ${quiz.length}</span><span>${score} aciertos</span></div><div class="progress"><span style="width:${index/quiz.length*100}%"></span></div><h2 class="quiz-question">${q.q}</h2><div class="options">${q.a.map((a,i)=>`<button class="option" data-option="${i}"><b>${String.fromCharCode(65+i)}.</b> &nbsp;${a}</button>`).join("")}</div><p class="feedback" id="feedback">Selecciona la respuesta que consideres correcta.</p><div class="quiz-actions"><span class="soft-pill">Selección única</span><button class="btn btn-primary" id="checkAnswer" disabled>Comprobar</button></div>`;
- quizCard.querySelectorAll("[data-option]").forEach(b=>b.addEventListener("click",()=>{if(answered)return;selected=Number(b.dataset.option);quizCard.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("checkAnswer").disabled=false;}));
- document.getElementById("checkAnswer").addEventListener("click",()=>{if(!answered){answered=true;const correct=selected===q.correct;if(correct)score++;quizCard.querySelectorAll(".option").forEach((b,i)=>{if(i===q.correct)b.classList.add("correct");else if(i===selected)b.classList.add("wrong");});document.getElementById("feedback").textContent=(correct?"¡Muy bien! ":"Repasemos. ")+q.why;document.getElementById("checkAnswer").textContent=index===quiz.length-1?"Ver resultado":"Siguiente";}else{index++;if(index<quiz.length)renderQuiz();else renderResult();}});
+
+
+/* =========================================
+   MOSTRAR ELEMENTOS QUÍMICOS
+========================================= */
+
+function renderElements(term = "") {
+
+    const grid = document.getElementById("elementGrid");
+    const count = document.getElementById("elementCount");
+
+    const busqueda = normalizarTexto(term);
+
+    const resultados = elementos.filter(elemento =>
+        normalizarTexto(elemento.nombre).includes(busqueda) ||
+        normalizarTexto(elemento.simbolo).includes(busqueda) ||
+        String(elemento.numero) === busqueda
+    );
+
+    count.textContent = `${resultados.length} elementos`;
+
+    grid.innerHTML = "";
+
+    if (resultados.length === 0) {
+        grid.innerHTML = `
+            <p>No se encontraron elementos químicos.</p>
+        `;
+        return;
+    }
+
+    resultados.forEach(elemento => {
+
+        const card = document.createElement("div");
+
+        card.className = "element-card";
+
+        card.innerHTML = `
+            <span class="element-number">
+                ${elemento.numero}
+            </span>
+
+            <strong class="element-symbol">
+                ${elemento.simbolo}
+            </strong>
+
+            <span class="element-name">
+                ${elemento.nombre}
+            </span>
+        `;
+
+        grid.appendChild(card);
+
+    });
+
 }
-function renderResult(){const pct=Math.round(score/quiz.length*100);quizCard.innerHTML=`<div class="result"><div class="quiz-symbol">🌷</div><span class="eyebrow">SIMULACRO FINALIZADO</span><h2>¡Buen trabajo!</h2><div class="result-score">${score}/${quiz.length}</div><p>Obtuviste ${pct}% de respuestas correctas.</p><p class="feedback">Revisa las preguntas que te resultaron difíciles y vuelve a intentarlo cuando quieras.</p><button class="btn btn-primary" id="retryQuiz">Intentar de nuevo ↻</button></div>`;document.getElementById("retryQuiz").addEventListener("click",showQuizIntro);}
+
+
+/* =========================================
+   BUSCADOR DE ELEMENTOS
+========================================= */
+
+document.getElementById("elementSearch")
+    .addEventListener("input", event => {
+        renderElements(event.target.value);
+    });
+
+renderElements();
+
+
+/* =========================================
+   NAVEGACIÓN ENTRE SECCIONES
+========================================= */
+
+const views = [
+    ...document.querySelectorAll(".view")
+];
+
+function showView(id) {
+
+    if (!document.getElementById(id)) return;
+
+    views.forEach(view => {
+        view.classList.toggle("active", view.id === id);
+    });
+
+    document.querySelectorAll(".nav-link").forEach(button => {
+        button.classList.toggle(
+            "active",
+            button.dataset.view === id
+        );
+    });
+
+    document.getElementById("mainNav")
+        ?.classList.remove("open");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+
+/* =========================================
+   BOTONES DE NAVEGACIÓN
+========================================= */
+
+document.querySelectorAll("[data-view]").forEach(button => {
+
+    button.addEventListener("click", event => {
+
+        event.preventDefault();
+
+        showView(button.dataset.view);
+
+    });
+
+});
+
+document.querySelectorAll("[data-go]").forEach(button => {
+
+    button.addEventListener("click", event => {
+
+        event.preventDefault();
+
+        showView(button.dataset.go);
+
+    });
+
+});
+
+
+/* =========================================
+   MENÚ PARA CELULARES
+========================================= */
+
+document.getElementById("menuToggle")
+    ?.addEventListener("click", () => {
+
+        document.getElementById("mainNav")
+            ?.classList.toggle("open");
+
+    });
+    /* =========================================
+   SISTEMA DE ESTUDIO
+========================================= */
+
+const materias = [
+    ...new Set(preguntas.map(p => p.materia))
+];
+
+let materiaActual = materias[0];
+
+const subjectList = document.querySelector(".subject-list");
+const questionArea = document.getElementById("questionArea");
+
+
+/* =========================================
+   MOSTRAR MATERIAS DISPONIBLES
+========================================= */
+
+function renderSubjects() {
+
+    if (!subjectList) return;
+
+    subjectList.innerHTML = "";
+
+    materias.forEach(materia => {
+
+        const cantidad = preguntas.filter(
+            p => p.materia === materia
+        ).length;
+
+        const button = document.createElement("button");
+
+        button.className = "subject-btn";
+
+        if (materia === materiaActual) {
+            button.classList.add("active");
+        }
+
+        button.innerHTML = `
+            <span>${materia}</span>
+            <small>${cantidad} preguntas</small>
+        `;
+
+        button.addEventListener("click", () => {
+
+            materiaActual = materia;
+
+            renderSubjects();
+            renderQuestions(materia);
+
+        });
+
+        subjectList.appendChild(button);
+
+    });
+
+}
+
+
+/* =========================================
+   MOSTRAR PREGUNTAS POR MATERIA
+========================================= */
+
+function renderQuestions(materia) {
+
+    if (!questionArea) return;
+
+    const resultados = preguntas.filter(
+        pregunta => pregunta.materia === materia
+    );
+
+    questionArea.innerHTML = `
+        <div class="section-heading">
+            <h2>${materia}</h2>
+            <p>${resultados.length} preguntas disponibles</p>
+        </div>
+
+        <input
+            type="search"
+            id="studySearch"
+            class="search-input"
+            placeholder="Buscar una pregunta..."
+        >
+
+        <div id="studyQuestions"></div>
+    `;
+
+    renderStudyCards(resultados);
+
+    document.getElementById("studySearch")
+        .addEventListener("input", event => {
+
+            const term = normalizarTexto(event.target.value);
+
+            const filtradas = resultados.filter(pregunta =>
+                normalizarTexto(pregunta.p).includes(term) ||
+                normalizarTexto(pregunta.r).includes(term)
+            );
+
+            renderStudyCards(filtradas);
+
+        });
+
+}
+
+
+/* =========================================
+   TARJETAS DE ESTUDIO
+========================================= */
+
+function renderStudyCards(lista) {
+
+    const container = document.getElementById("studyQuestions");
+
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    if (lista.length === 0) {
+
+        container.innerHTML = `
+            <p>No se encontraron preguntas.</p>
+        `;
+
+        return;
+
+    }
+
+    lista.forEach((pregunta, index) => {
+
+        const card = document.createElement("article");
+
+        card.className = "question-card";
+
+        card.innerHTML = `
+            <div class="question-header">
+                <span class="question-number">
+                    Pregunta ${pregunta.n || index + 1}
+                </span>
+
+                <span class="question-subject">
+                    ${pregunta.materia}
+                </span>
+            </div>
+
+            <h3>${pregunta.p}</h3>
+
+            <button class="answer-toggle">
+                Mostrar respuesta
+            </button>
+
+            <div class="answer-content" hidden>
+                ${pregunta.r}
+            </div>
+        `;
+
+        const button = card.querySelector(".answer-toggle");
+        const answer = card.querySelector(".answer-content");
+
+        button.addEventListener("click", () => {
+
+            answer.hidden = !answer.hidden;
+
+            button.textContent = answer.hidden
+                ? "Mostrar respuesta"
+                : "Ocultar respuesta";
+
+        });
+
+        container.appendChild(card);
+
+    });
+
+}
+
+
+/* =========================================
+   INICIAR SISTEMA DE ESTUDIO
+========================================= */
+
+renderSubjects();
+
+if (materiaActual) {
+    renderQuestions(materiaActual);
+}
+
+
+/* =========================================
+   CORRECCIONES DE MATEMÁTICAS
+========================================= */
+
+const correccionesMatematicas = {
+
+    58: "Respuesta: Ancho ≈ 5.64 m y largo ≈ 10.64 m.",
+
+    59: "Respuesta: Ancho ≈ 7.54 m y largo ≈ 9.54 m."
+
+};
+
+preguntas.forEach(pregunta => {
+
+    if (
+        pregunta.materia === "Matemáticas" &&
+        correccionesMatematicas[pregunta.n]
+    ) {
+
+        pregunta.r = correccionesMatematicas[pregunta.n];
+
+    }
+
+});
+
+renderQuestions(materiaActual);
+
+
+/* =========================================
+   MEZCLAR ELEMENTOS ALEATORIAMENTE
+   ALGORITMO FISHER-YATES
+========================================= */
+
+function shuffle(array) {
+
+    const copia = [...array];
+
+    for (let i = copia.length - 1; i > 0; i--) {
+
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [copia[i], copia[j]] = [copia[j], copia[i]];
+
+    }
+
+    return copia;
+
+}
+
+
+/* =========================================
+   BANCO GENERAL PARA SIMULACROS
+========================================= */
+
+const quizPool = [];
+
+
+/* =========================================
+   AGREGAR PREGUNTAS AL SIMULACRO
+========================================= */
+
+function addQuiz(materia, pregunta, opciones, correcta, explicacion) {
+
+    quizPool.push({
+
+        materia: materia,
+        q: pregunta,
+        a: opciones,
+        correct: correcta,
+        why: explicacion
+
+    });
+
+}
+
+
+/* =========================================
+   SIMULACRO - ELEMENTOS QUÍMICOS
+========================================= */
+
+elementos.forEach(elemento => {
+
+    const incorrectas = shuffle(
+        elementos.filter(e => e.numero !== elemento.numero)
+    ).slice(0, 3);
+
+    const opciones = shuffle([
+        elemento.simbolo,
+        ...incorrectas.map(e => e.simbolo)
+    ]);
+
+    addQuiz(
+        "Elementos químicos",
+        `¿Cuál es el símbolo químico del ${elemento.nombre}?`,
+        opciones,
+        opciones.indexOf(elemento.simbolo),
+        `El símbolo del ${elemento.nombre} es ${elemento.simbolo} y su número atómico es ${elemento.numero}.`
+    );
+
+});
+
+
+/* =========================================
+   SIMULACRO - IDENTIFICAR ELEMENTOS
+========================================= */
+
+elementos.forEach(elemento => {
+
+    const incorrectas = shuffle(
+        elementos.filter(e => e.numero !== elemento.numero)
+    ).slice(0, 3);
+
+    const opciones = shuffle([
+        elemento.nombre,
+        ...incorrectas.map(e => e.nombre)
+    ]);
+
+    addQuiz(
+        "Elementos químicos",
+        `¿A qué elemento pertenece el símbolo ${elemento.simbolo}?`,
+        opciones,
+        opciones.indexOf(elemento.nombre),
+        `${elemento.simbolo} es el símbolo del elemento ${elemento.nombre}.`
+    );
+
+});
+
+
+/* =========================================
+   SIMULACRO - FÓRMULAS QUÍMICAS
+========================================= */
+
+const formulasQuiz = [
+
+    ["Agua", "H₂O"],
+    ["Dióxido de carbono", "CO₂"],
+    ["Cloruro de sodio", "NaCl"],
+    ["Amoníaco", "NH₃"],
+    ["Metano", "CH₄"],
+    ["Ácido clorhídrico", "HCl"],
+    ["Ácido sulfúrico", "H₂SO₄"],
+    ["Ácido nítrico", "HNO₃"],
+    ["Hidróxido de sodio", "NaOH"],
+    ["Carbonato de calcio", "CaCO₃"],
+    ["Oxígeno molecular", "O₂"],
+    ["Ozono", "O₃"],
+    ["Peróxido de hidrógeno", "H₂O₂"],
+    ["Bicarbonato de sodio", "NaHCO₃"],
+    ["Óxido de calcio", "CaO"],
+    ["Nitrato de potasio", "KNO₃"],
+    ["Dióxido de silicio", "SiO₂"]
+
+];
+
+formulasQuiz.forEach(([nombre, formula]) => {
+
+    const incorrectas = shuffle(
+        formulasQuiz.filter(item => item[1] !== formula)
+    ).slice(0, 3);
+
+    const opciones = shuffle([
+        formula,
+        ...incorrectas.map(item => item[1])
+    ]);
+
+    addQuiz(
+        "Química",
+        `¿Cuál es la fórmula química de: ${nombre}?`,
+        opciones,
+        opciones.indexOf(formula),
+        `La fórmula química correspondiente es ${formula}.`
+    );
+
+});
+
+
+/* =========================================
+   VARIABLES DEL SIMULACRO
+========================================= */
+
+let quizQuestions = [];
+
+let quizIndex = 0;
+
+let quizScore = 0;
+
+let quizAnswered = false;
+
+let quizMistakes = [];
+
+const quizCard = document.getElementById("quizCard");
+
+const quizCount = document.getElementById("quizCount");
+
+
+/* =========================================
+   INICIAR SIMULACRO
+========================================= */
+
+function startQuiz() {
+
+    const cantidad = quizCount.value === "all"
+        ? quizPool.length
+        : Number(quizCount.value);
+
+    quizQuestions = shuffle(quizPool).slice(
+        0,
+        Math.min(cantidad, quizPool.length)
+    );
+
+    quizIndex = 0;
+
+    quizScore = 0;
+
+    quizAnswered = false;
+
+    quizMistakes = [];
+
+    renderQuizQuestion();
+
+}
+
+
+/* =========================================
+   MOSTRAR PREGUNTA DEL SIMULACRO
+========================================= */
+
+function renderQuizQuestion() {
+
+    if (quizIndex >= quizQuestions.length) {
+
+        renderQuizResults();
+
+        return;
+
+    }
+
+    quizAnswered = false;
+
+    const pregunta = quizQuestions[quizIndex];
+
+    const progreso =
+        (quizIndex / quizQuestions.length) * 100;
+
+    quizCard.innerHTML = `
+
+        <div class="quiz-header">
+
+            <span>${pregunta.materia}</span>
+
+            <span>
+                ${quizIndex + 1} / ${quizQuestions.length}
+            </span>
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div
+                class="progress-fill"
+                style="width: ${progreso}%"
+            ></div>
+
+        </div>
+
+        <h2>${pregunta.q}</h2>
+
+        <div class="quiz-options">
+
+            ${pregunta.a.map((opcion, i) => `
+
+                <button
+                    class="quiz-option"
+                    data-option="${i}"
+                >
+
+                    <strong>
+                        ${String.fromCharCode(65 + i)}.
+                    </strong>
+
+                    ${opcion}
+
+                </button>
+
+            `).join("")}
+
+        </div>
+
+        <div id="quizFeedback"></div>
+
+        <button
+            id="nextQuizQuestion"
+            class="btn primary"
+            hidden
+        >
+            Siguiente pregunta
+        </button>
+
+    `;
+
+    quizCard.querySelectorAll(".quiz-option")
+        .forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                checkQuizAnswer(
+                    Number(button.dataset.option)
+                );
+
+            });
+
+        });
+
+    document.getElementById("nextQuizQuestion")
+        .addEventListener("click", () => {
+
+            quizIndex++;
+
+            renderQuizQuestion();
+
+        });
+
+}
+
+
+/* =========================================
+   COMPROBAR RESPUESTA
+========================================= */
+
+function checkQuizAnswer(selected) {
+
+    if (quizAnswered) return;
+
+    quizAnswered = true;
+
+    const pregunta = quizQuestions[quizIndex];
+
+    const correcta = selected === pregunta.correct;
+
+    const feedback = document.getElementById("quizFeedback");
+
+    if (correcta) {
+
+        quizScore++;
+
+        feedback.innerHTML = `
+
+            <div class="feedback correct">
+
+                <strong>¡Muy bien, amor! </strong>
+
+                <p>${pregunta.why}</p>
+
+            </div>
+
+        `;
+
+    } else {
+
+        quizMistakes.push({
+
+            pregunta: pregunta.q,
+
+            seleccionada: pregunta.a[selected],
+
+            correcta: pregunta.a[pregunta.correct],
+
+            explicacion: pregunta.why
+
+        });
+
+        feedback.innerHTML = `
+
+            <div class="feedback incorrect">
+
+                <strong>No pasa nada, sigue intentando.</strong>
+
+                <p>
+                    Respuesta correcta:
+                    ${pregunta.a[pregunta.correct]}
+                </p>
+
+                <p>${pregunta.why}</p>
+
+            </div>
+
+        `;
+
+    }
+
+    quizCard.querySelectorAll(".quiz-option")
+        .forEach((button, i) => {
+
+            button.disabled = true;
+
+            if (i === pregunta.correct) {
+
+                button.classList.add("correct");
+
+            } else if (i === selected) {
+
+                button.classList.add("incorrect");
+
+            }
+
+        });
+
+    document.getElementById("nextQuizQuestion")
+        .hidden = false;
+
+}
+
+
+/* =========================================
+   RESULTADOS DEL SIMULACRO
+========================================= */
+
+function renderQuizResults() {
+
+    const total = quizQuestions.length;
+
+    const porcentaje = total
+        ? Math.round((quizScore / total) * 100)
+        : 0;
+
+    let mensaje = "";
+
+    if (porcentaje >= 90) {
+
+        mensaje = "¡Estoy muy orgulloso de ti, mi futura doctora!";
+
+    } else if (porcentaje >= 70) {
+
+        mensaje = "¡Vas excelente, amor! Sigue así.";
+
+    } else if (porcentaje >= 50) {
+
+        mensaje = "Cada día estás más cerca de tu meta.";
+
+    } else {
+
+        mensaje = "Con calma, amor. Un pasito a la vez.";
+
+    }
+
+    quizCard.innerHTML = `
+
+        <div class="quiz-results">
+
+            <h2>¡Simulacro completado! </h2>
+
+            <div class="result-score">
+                ${porcentaje}%
+            </div>
+
+            <h3>${mensaje}</h3>
+
+            <div class="result-details">
+
+                <p>Preguntas: ${total}</p>
+
+                <p>Correctas: ${quizScore}</p>
+
+                <p>Incorrectas: ${total - quizScore}</p>
+
+            </div>
+
+            <button
+                id="repeatQuiz"
+                class="btn primary"
+            >
+                Realizar otro simulacro
+            </button>
+
+            <button
+                id="reviewMistakes"
+                class="btn secondary"
+                ${quizMistakes.length === 0 ? "disabled" : ""}
+            >
+                Revisar errores
+            </button>
+
+            <div id="mistakesArea"></div>
+
+        </div>
+
+    `;
+
+    document.getElementById("repeatQuiz")
+        .addEventListener("click", startQuiz);
+
+    document.getElementById("reviewMistakes")
+        .addEventListener("click", renderMistakes);
+
+}
+
+
+/* =========================================
+   REVISAR RESPUESTAS INCORRECTAS
+========================================= */
+
+function renderMistakes() {
+
+    const area = document.getElementById("mistakesArea");
+
+    area.innerHTML = quizMistakes.map((error, i) => `
+
+        <article class="question-card">
+
+            <h3>${i + 1}. ${error.pregunta}</h3>
+
+            <p>Tu respuesta: ${error.seleccionada}</p>
+
+            <p>Respuesta correcta: ${error.correcta}</p>
+
+            <p>${error.explicacion}</p>
+
+        </article>
+
+    `).join("");
+
+}
+
+
+/* =========================================
+   BOTÓN INICIAR SIMULACRO
+========================================= */
+
+document.getElementById("startQuiz")
+    ?.addEventListener("click", startQuiz);
+/* =========================================
+   CORRECCIONES ADICIONALES DE MATEMÁTICAS
+========================================= */
+
+const ajustesMatematicas = {
+
+    58: "Respuesta: Ancho ≈ 5.64 m y largo ≈ 10.64 m.",
+
+    59: "Respuesta: Ancho ≈ 7.54 m y largo ≈ 9.54 m.",
+
+    61: "Respuesta: Entre 165 y 175 cm, suponiendo una distribución normal.",
+
+    62: "Respuesta: Entre 76 y 84 puntos, suponiendo una distribución normal.",
+
+    63: "Respuesta: Entre 67 y 73 kg, suponiendo una distribución normal.",
+
+    64: "Respuesta: Entre 52 y 68 minutos, suponiendo una distribución normal.",
+
+    65: "Respuesta: Entre 110 y 130 mmHg, suponiendo una distribución normal."
+
+};
+
+preguntas.forEach(item => {
+
+    if (
+        item.materia === "Matemáticas" &&
+        ajustesMatematicas[item.n]
+    ) {
+        item.r = ajustesMatematicas[item.n];
+    }
+
+});
+
+
+/* =========================================
+   LIMPIAR RESPUESTAS
+========================================= */
+
+function limpiarRespuesta(respuesta) {
+
+    return String(respuesta)
+        .replace(/^Respuesta\s*:\s*/i, "")
+        .trim();
+
+}
+
+
+/* =========================================
+   VALIDAR PREGUNTAS
+========================================= */
+
+function preguntaValida(pregunta) {
+
+    if (!pregunta.p || !pregunta.r) {
+        return false;
+    }
+
+    const respuesta = normalizarTexto(pregunta.r);
+
+    const frasesInvalidas = [
+
+        "no permite determinar",
+
+        "datos insuficientes",
+
+        "informacion insuficiente",
+
+        "sin respuesta",
+
+        "no se puede determinar"
+
+    ];
+
+    return !frasesInvalidas.some(
+        frase => respuesta.includes(frase)
+    );
+
+}
+
+
+/* =========================================
+   GENERAR OPCIONES DE MATEMÁTICAS
+========================================= */
+
+function generarOpcionesMatematicas(respuesta) {
+
+    const texto = limpiarRespuesta(respuesta);
+
+    const coincidencia = texto.match(
+        /^([+-]?\d+(?:,\d{3})*(?:\.\d+)?)$/
+    );
+
+    if (!coincidencia) {
+        return [];
+    }
+
+    const numero = Number(
+        coincidencia[1].replace(/,/g, "")
+    );
+
+    if (!Number.isFinite(numero)) {
+        return [];
+    }
+
+    const diferencia = Math.max(
+        1,
+        Math.round(Math.abs(numero) * 0.15)
+    );
+
+    const candidatos = [
+
+        numero + diferencia,
+
+        numero - diferencia,
+
+        numero + diferencia * 2,
+
+        numero - diferencia * 2,
+
+        numero + 1,
+
+        numero - 1,
+
+        numero * 2
+
+    ];
+
+    return shuffle(
+        [...new Set(candidatos)]
+            .filter(valor =>
+                valor !== numero &&
+                valor >= 0
+            )
+            .map(String)
+    ).slice(0, 3);
+
+}
+
+
+/* =========================================
+   GENERAR OPCIONES POR MATERIA
+========================================= */
+
+function generarOpcionesMateria(pregunta) {
+
+    const correcta = limpiarRespuesta(pregunta.r);
+
+    const candidatas = preguntas.filter(item =>
+
+        item.materia === pregunta.materia &&
+
+        item.p !== pregunta.p &&
+
+        preguntaValida(item)
+
+    );
+
+    const respuestas = candidatas.map(
+        item => limpiarRespuesta(item.r)
+    );
+
+    const unicas = [...new Set(respuestas)];
+
+    return shuffle(
+
+        unicas.filter(respuesta =>
+
+            normalizarTexto(respuesta) !==
+            normalizarTexto(correcta)
+
+        )
+
+    ).slice(0, 3);
+
+}
+
+
+/* =========================================
+   EVITAR PREGUNTAS DUPLICADAS
+========================================= */
+
+const preguntasRegistradas = new Set(
+
+    quizPool.map(item =>
+
+        normalizarTexto(item.q)
+
+    )
+
+);
+
+
+/* =========================================
+   INCORPORAR TODAS LAS MATERIAS
+========================================= */
+
+preguntas.forEach(pregunta => {
+
+    if (!preguntaValida(pregunta)) {
+        return;
+    }
+
+    const identificador = normalizarTexto(
+        pregunta.p
+    );
+
+    if (preguntasRegistradas.has(identificador)) {
+        return;
+    }
+
+    const correcta = limpiarRespuesta(
+        pregunta.r
+    );
+
+    let incorrectas = [];
+
+    if (pregunta.materia === "Matemáticas") {
+
+        incorrectas = generarOpcionesMatematicas(
+            correcta
+        );
+
+    }
+
+    if (incorrectas.length < 3) {
+
+        incorrectas = generarOpcionesMateria(
+            pregunta
+        );
+
+    }
+
+    if (incorrectas.length < 3) {
+        return;
+    }
+
+    const opciones = shuffle([
+
+        correcta,
+
+        ...incorrectas
+
+    ]);
+
+    addQuiz(
+
+        pregunta.materia,
+
+        pregunta.p,
+
+        opciones,
+
+        opciones.indexOf(correcta),
+
+        pregunta.r
+
+    );
+
+    preguntasRegistradas.add(identificador);
+
+});
+
+
+/* =========================================
+   AGRUPAR PREGUNTAS DEL SIMULACRO
+========================================= */
+
+function agruparMateria(materia) {
+
+    const nombre = normalizarTexto(materia);
+
+    if (
+
+        nombre.includes("quimic") ||
+
+        nombre.includes("formula") ||
+
+        nombre.includes("elemento")
+
+    ) {
+
+        return "Química";
+
+    }
+
+    if (
+
+        nombre.includes("biologia") ||
+
+        nombre.includes("fisica") ||
+
+        nombre.includes("naturales")
+
+    ) {
+
+        return "Ciencias Naturales";
+
+    }
+
+    if (
+
+        nombre.includes("social") ||
+
+        nombre.includes("historia") ||
+
+        nombre.includes("honduras") ||
+
+        nombre.includes("civic") ||
+
+        nombre.includes("fecha")
+
+    ) {
+
+        return "Ciencias Sociales";
+
+    }
+
+    if (
+
+        nombre.includes("espanol") ||
+
+        nombre.includes("verbal") ||
+
+        nombre.includes("lectura")
+
+    ) {
+
+        return "Español";
+
+    }
+
+    if (nombre.includes("matemat")) {
+
+        return "Matemáticas";
+
+    }
+
+    return materia;
+
+}
+
+
+/* =========================================
+   SIMULACRO EQUILIBRADO
+========================================= */
+
+function seleccionarPreguntasEquilibradas(cantidad) {
+
+    const grupos = {};
+
+    quizPool.forEach(pregunta => {
+
+        const materia = agruparMateria(
+            pregunta.materia
+        );
+
+        if (!grupos[materia]) {
+
+            grupos[materia] = [];
+
+        }
+
+        grupos[materia].push(pregunta);
+
+    });
+
+    Object.keys(grupos).forEach(materia => {
+
+        grupos[materia] = shuffle(
+            grupos[materia]
+        );
+
+    });
+
+    const seleccionadas = [];
+
+    const limite = Math.min(
+        cantidad,
+        quizPool.length
+    );
+
+    while (seleccionadas.length < limite) {
+
+        const disponibles = shuffle(
+
+            Object.keys(grupos).filter(
+                materia => grupos[materia].length > 0
+            )
+
+        );
+
+        if (disponibles.length === 0) {
+            break;
+        }
+
+        for (const materia of disponibles) {
+
+            if (seleccionadas.length >= limite) {
+                break;
+            }
+
+            seleccionadas.push(
+
+                grupos[materia].shift()
+
+            );
+
+        }
+
+    }
+
+    return shuffle(seleccionadas);
+
+}
+
+
+/* =========================================
+   MEZCLAR OPCIONES EN CADA SIMULACRO
+========================================= */
+
+function prepararPreguntaQuiz(pregunta) {
+
+    const respuestaCorrecta =
+        pregunta.a[pregunta.correct];
+
+    const opciones = shuffle(pregunta.a);
+
+    return {
+
+        ...pregunta,
+
+        a: opciones,
+
+        correct: opciones.indexOf(
+            respuestaCorrecta
+        )
+
+    };
+
+}
+
+
+/* =========================================
+   ACTUALIZAR INICIO DEL SIMULACRO
+========================================= */
+
+startQuiz = function () {
+
+    const valor = quizCount?.value || "10";
+
+    const cantidad = valor === "all"
+
+        ? quizPool.length
+
+        : Number(valor);
+
+    if (
+
+        !Number.isFinite(cantidad) ||
+
+        cantidad <= 0
+
+    ) {
+
+        return;
+
+    }
+
+    quizQuestions = seleccionarPreguntasEquilibradas(
+        cantidad
+    ).map(prepararPreguntaQuiz);
+
+    quizIndex = 0;
+
+    quizScore = 0;
+
+    quizAnswered = false;
+
+    quizMistakes = [];
+
+    renderQuizQuestion();
+
+};
+
+
+/* =========================================
+   ACTUALIZAR BOTÓN DEL SIMULACRO
+========================================= */
+
+const botonAnteriorQuiz =
+    document.getElementById("startQuiz");
+
+if (botonAnteriorQuiz) {
+
+    const botonNuevoQuiz =
+        botonAnteriorQuiz.cloneNode(true);
+
+    botonAnteriorQuiz.replaceWith(
+        botonNuevoQuiz
+    );
+
+    botonNuevoQuiz.addEventListener(
+        "click",
+        startQuiz
+    );
+
+}
+
+
+/* =========================================
+   ACTUALIZAR CANTIDAD DE PREGUNTAS
+========================================= */
+
+if (quizCount) {
+
+    const opcionTodas = Array.from(
+        quizCount.options
+    ).find(opcion => opcion.value === "all");
+
+    if (opcionTodas) {
+
+        opcionTodas.textContent =
+            `Todas (${quizPool.length} preguntas)`;
+
+    }
+
+}
+
+
+/* =========================================
+   ACTUALIZAR ESTADÍSTICAS GENERALES
+========================================= */
+
+function actualizarEstadisticas() {
+
+    const estadisticas = {
+
+        totalQuestions: preguntas.length,
+
+        totalSubjects: materias.length,
+
+        totalElements: elementos.length,
+
+        totalQuizQuestions: quizPool.length
+
+    };
+
+    Object.entries(estadisticas).forEach(
+
+        ([id, valor]) => {
+
+            const elemento =
+                document.getElementById(id);
+
+            if (elemento) {
+
+                elemento.textContent = valor;
+
+            }
+
+        }
+
+    );
+
+}
+
+
+/* =========================================
+   BANCO COMPARTIDO CON ERICA'S KITCHEN
+========================================= */
+
+window.quizPool = quizPool;
+
+window.shuffle = shuffle;
+
+
+/* =========================================
+   INICIALIZACIÓN FINAL
+========================================= */
+
+actualizarEstadisticas();
+
+renderSubjects();
+
+if (materiaActual) {
+
+    renderQuestions(materiaActual);
+
+}
+
+renderElements();
+
+
+/* =========================================
+   INFORMACIÓN DE DEPURACIÓN
+========================================= */
+
+console.log("PHUMA UNAH - Sistema cargado");
+
+console.log(
+    "Preguntas de estudio:",
+    preguntas.length
+);
+
+console.log(
+    "Preguntas de simulacro:",
+    quizPool.length
+);
+
+console.log(
+    "Materias disponibles:",
+    materias
+);
+
+console.log(
+    "Elementos químicos:",
+    elementos.length
+);

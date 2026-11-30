@@ -1,0 +1,1009 @@
+/* =========================================
+   ERICA'S KITCHEN - DISEÑO COMPLETO
+========================================= */
+
+#kitchen {
+    background: #fff;
+    border: 1px solid #efdce4;
+    border-radius: 24px;
+    padding: clamp(15px, 3vw, 30px);
+    box-shadow: var(--sombra);
+    color: #493b40;
+}
+
+#kitchen * {
+    box-sizing: border-box;
+}
+
+/* ENCABEZADO */
+
+.k-head,
+.k-stats,
+.k-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.k-head h2 {
+    font-family: Georgia, serif;
+    color: #a94c71;
+    margin: 0;
+}
+
+.k-wallet {
+    background: #fff4dc;
+    color: #98702d;
+    border: 1px solid #ead6a5;
+    border-radius: 15px;
+    padding: 10px 18px;
+    font-weight: bold;
+}
+
+.k-stats {
+    background: #f8e8ef;
+    border-radius: 15px;
+    padding: 14px;
+    margin: 16px 0;
+    font-size: 13px;
+}
+
+/* ESTADÍSTICAS */
+
+.k-levels {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.k-level-card {
+    background: #fff5f8;
+    border: 1px solid #efdce4;
+    border-radius: 15px;
+    padding: 14px;
+    text-align: center;
+}
+
+.k-level-card small {
+    display: block;
+    color: #997080;
+    font-size: 11px;
+    margin-bottom: 6px;
+}
+
+.k-level-card strong {
+    display: block;
+    color: #a94c71;
+    font-size: 18px;
+}
+
+.k-hot-combo {
+    animation: k-combo .8s infinite alternate;
+}
+
+@keyframes k-combo {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.12);
+        color: #d87935;
+    }
+}
+
+/* MENÚ PRINCIPAL */
+
+.k-chef-intro {
+    display: grid;
+    grid-template-columns: minmax(150px, 240px) 1fr;
+    gap: 25px;
+    align-items: center;
+    background: #fff5f8;
+    border: 1px solid #efdce4;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.k-chef-intro h3 {
+    color: #a94c71;
+    font-family: Georgia, serif;
+}
+
+.k-chef-intro p {
+    color: #80576a;
+    line-height: 1.7;
+}
+
+.k-mode {
+    padding: 10px 15px;
+    border: 1px solid #e8ccd7;
+    border-radius: 12px;
+    background: white;
+    color: #493b40;
+    margin: 10px;
+}
+
+.k-progress {
+    background: #fff8fa;
+    border: 1px solid #efdce4;
+    border-radius: 15px;
+    padding: 16px;
+    margin: 18px 0;
+}
+
+.k-progress strong {
+    color: #a94c71;
+}
+
+/* RESTAURANTES */
+
+.k-world {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.k-world button,
+.k-food,
+.k-choice {
+    background: #fff;
+    border: 1px solid #e8ccd7;
+    border-radius: 15px;
+    padding: 15px;
+    color: #493b40;
+    cursor: pointer;
+    transition: background .2s, border-color .2s;
+}
+
+.k-world button:hover:not(:disabled),
+.k-food:hover:not(:disabled),
+.k-choice:hover:not(:disabled) {
+    border-color: #b9577e;
+    background: #fff5f8;
+}
+
+.k-world button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.k-world b,
+.k-world small {
+    display: block;
+    margin-top: 7px;
+}
+
+.k-world small {
+    color: #997080;
+}
+
+/* MEJORAS */
+
+.k-upgrade-panel {
+    background: #f9f0e7;
+    border: 1px solid #e8d9c8;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.k-upgrade-panel h3 {
+    color: #987352;
+    margin-top: 0;
+}
+
+.k-upgrade-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.k-upgrade-step {
+    background: #fff;
+    border: 1px solid #e8d9c8;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    color: #a79788;
+}
+
+.k-upgrade-step strong,
+.k-upgrade-step small {
+    display: block;
+}
+
+.k-upgrade-step small {
+    margin-top: 6px;
+}
+
+.k-upgrade-step.unlocked {
+    background: #e8f3e5;
+    border-color: #b5d4ac;
+    color: #608451;
+}
+
+/* ESCENARIO */
+
+.k-scene {
+    background: linear-gradient(
+        #f8dce7 0 62%,
+        #e8d5bd 62%
+    );
+
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.k-duo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+
+.k-person-panel {
+    min-width: 0;
+    text-align: center;
+}
+
+.k-role-label {
+    display: inline-block;
+    background: #fff7fa;
+    color: #a94c71;
+    border: 1px solid #e8ccd7;
+    padding: 5px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* DIÁLOGOS */
+
+#kitchen .k-dialogue {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 65px;
+    background: #fff;
+    border: 1px solid #e8ccd7;
+    border-radius: 18px;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    box-shadow: 0 4px 10px #a94c7110;
+}
+
+#kitchen .k-dialogue::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: calc(50% - 7px);
+    width: 12px;
+    height: 12px;
+    background: inherit;
+    border-right: 1px solid #e8ccd7;
+    border-bottom: 1px solid #e8ccd7;
+    transform: rotate(45deg);
+}
+
+#kitchen .k-chef-panel .k-dialogue {
+    background: #fff0f6;
+    border-color: #edbfd2;
+    color: #a94c71;
+    font-weight: 600;
+}
+
+/* PERSONAJES */
+
+#kitchen .k-customer {
+    width: 180px;
+    height: 205px;
+    margin: 10px auto;
+    position: relative;
+}
+
+#kitchen .k-character {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.k-customer-name {
+    color: #80576a;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.k-personality {
+    display: block;
+    font-size: 11px;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+.k-character-body {
+    transform-origin: center bottom;
+    animation: k-breathe 3s ease-in-out infinite;
+}
+
+@keyframes k-breathe {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+/* =========================================
+   CORRECCIÓN DEFINITIVA DE EXPRESIONES
+========================================= */
+
+/* Todas las expresiones ocultas inicialmente */
+
+#kitchen .k-character .k-face {
+    display: none;
+}
+
+/* Solo se muestra la emoción activa */
+
+#kitchen [data-mood="happy"] .k-face-happy,
+#kitchen [data-mood="calm"] .k-face-calm,
+#kitchen [data-mood="impatient"] .k-face-impatient,
+#kitchen [data-mood="angry"] .k-face-angry,
+#kitchen [data-mood="celebrate"] .k-face-celebrate,
+#kitchen [data-mood="surprised"] .k-face-surprised,
+#kitchen [data-mood="sad"] .k-face-sad,
+#kitchen [data-mood="focused"] .k-face-focused,
+#kitchen [data-mood="leave"] .k-face-angry {
+    display: block;
+}
+
+/* Ocultar todas las posiciones de brazos */
+
+#kitchen .k-arms-normal,
+#kitchen .k-arms-crossed,
+#kitchen .k-arms-celebrate {
+    display: none;
+}
+
+/* Brazos normales */
+
+#kitchen [data-mood="happy"] .k-arms-normal,
+#kitchen [data-mood="calm"] .k-arms-normal,
+#kitchen [data-mood="focused"] .k-arms-normal,
+#kitchen [data-mood="sad"] .k-arms-normal {
+    display: block;
+}
+
+/* Brazos cruzados */
+
+#kitchen [data-mood="impatient"] .k-arms-crossed,
+#kitchen [data-mood="angry"] .k-arms-crossed,
+#kitchen [data-mood="leave"] .k-arms-crossed {
+    display: block;
+}
+
+/* Brazos levantados */
+
+#kitchen [data-mood="celebrate"] .k-arms-celebrate,
+#kitchen [data-mood="surprised"] .k-arms-celebrate {
+    display: block;
+}
+
+/* PARPADEO */
+
+#kitchen .k-eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: k-blink 5s infinite;
+}
+
+@keyframes k-blink {
+    0%, 44%, 48%, 100% {
+        transform: scaleY(1);
+    }
+
+    46% {
+        transform: scaleY(.08);
+    }
+}
+
+/* ANIMACIONES EMOCIONALES */
+
+.k-customer[data-mood="surprised"] {
+    animation: k-surprise .6s ease-out;
+}
+
+.k-customer[data-mood="angry"] {
+    animation: k-angry .5s infinite;
+}
+
+.k-customer[data-mood="celebrate"] {
+    animation: k-celebrate .7s infinite alternate;
+}
+
+.k-customer[data-mood="sad"] {
+    animation: k-sad 2s ease-in-out infinite;
+}
+
+.k-customer[data-mood="leave"] {
+    opacity: .65;
+}
+
+@keyframes k-surprise {
+    0% {
+        transform: scale(.95);
+    }
+
+    45% {
+        transform: translateY(-15px) scale(1.06);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes k-angry {
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-2px);
+    }
+
+    75% {
+        transform: translateX(2px);
+    }
+}
+
+@keyframes k-celebrate {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes k-sad {
+    0%, 100% {
+        transform: rotate(-2deg);
+    }
+
+    50% {
+        transform: rotate(2deg);
+    }
+}
+
+/* INDICADORES DE EMOCIONES */
+
+.k-mood {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    background: #fff;
+    color: #80576a;
+}
+
+.k-mood[data-mood="happy"],
+.k-mood[data-mood="celebrate"] {
+    background: #e3f2df;
+    color: #56814d;
+}
+
+.k-mood[data-mood="calm"] {
+    background: #edf0d9;
+    color: #7a8146;
+}
+
+.k-mood[data-mood="impatient"] {
+    background: #fff0ce;
+    color: #a67a30;
+}
+
+.k-mood[data-mood="angry"],
+.k-mood[data-mood="leave"] {
+    background: #f9dddd;
+    color: #b94e4e;
+}
+
+/* ENCUENTRO ESPECIAL */
+
+.k-special-banner {
+    background: linear-gradient(
+        90deg,
+        #fff0c5,
+        #fff9df,
+        #fff0c5
+    );
+
+    color: #a47731;
+    border: 1px solid #e8c778;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 18px;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1px;
+    animation: k-special-glow 1.5s infinite;
+}
+
+@keyframes k-special-glow {
+    0%, 100% {
+        box-shadow: 0 0 5px #e8c77830;
+    }
+
+    50% {
+        box-shadow: 0 0 18px #e8c77890;
+    }
+}
+
+/* MOSTRADOR */
+
+.k-restaurant-counter {
+    height: 22px;
+    background: linear-gradient(
+        #e8c7a9 0 35%,
+        #bc8d73 35%
+    );
+
+    border-radius: 7px;
+    box-shadow: 0 4px 0 #a77d65;
+    margin: 8px 0 20px;
+}
+
+/* PEDIDOS */
+
+.k-order {
+    background: white;
+    border-radius: 18px;
+    padding: 15px;
+    max-width: 100%;
+    margin: 10px auto;
+    box-shadow: 0 5px 0 #d9b4c2;
+}
+
+.k-order-count {
+    font-size: 12px;
+    color: #997080;
+    margin: 7px 0 12px;
+}
+
+.k-order-foods {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.k-order-item {
+    background: #fff7fa;
+    border: 1px solid #f1dfe6;
+    border-radius: 12px;
+    width: 90px;
+    padding: 6px;
+}
+
+.k-order-item .k-food-art {
+    width: 75px;
+    height: 70px;
+}
+
+.k-order-item small {
+    display: block;
+    font-size: 10px;
+    color: #80576a;
+    line-height: 1.4;
+}
+
+/* TEMPORIZADOR */
+
+.k-patience-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+    margin-top: 18px;
+    color: #80576a;
+}
+
+.k-meter {
+    height: 10px;
+    background: #f0dce4;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.k-meter i {
+    display: block;
+    height: 100%;
+    background: #b9577e;
+    transition: width .25s linear, background .3s;
+}
+
+/* ALIMENTOS ILUSTRADOS */
+
+.k-food-art {
+    display: block;
+    width: 100%;
+    max-width: 110px;
+    height: auto;
+    margin: auto;
+    overflow: visible;
+    filter: drop-shadow(0 3px 2px #765b4220);
+}
+
+.k-world .k-food-art {
+    width: 85px;
+    height: 85px;
+}
+
+.k-counter {
+    background: #f5eee4;
+    border-radius: 18px;
+    padding: 16px;
+    margin: 15px 0;
+}
+
+.k-counter h3 {
+    color: #80576a;
+    font-size: 15px;
+    margin-top: 0;
+}
+
+.k-foods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+    gap: 10px;
+}
+
+.k-food {
+    min-height: 150px;
+    padding: 10px;
+}
+
+.k-food .k-food-art {
+    width: 100%;
+    max-width: 100px;
+    transition: transform .2s;
+}
+
+.k-food:hover:not(:disabled) .k-food-art {
+    transform: scale(1.08);
+}
+
+.k-food small {
+    display: block;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.k-food-status {
+    color: #997080;
+    font-weight: bold;
+}
+
+.k-food:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.k-food[data-state="cook"] {
+    background: #fff6df;
+    border-color: #e5c47e;
+}
+
+.k-food[data-state="ready"] {
+    background: #e9f5e5;
+    border-color: #a8ce9e;
+}
+
+.k-food[data-state="burn"] {
+    background: #f9dddd;
+    border-color: #df9292;
+}
+
+.k-food[data-state="burn"] .k-food-art {
+    filter: grayscale(.8) brightness(.45);
+}
+
+.k-food[data-state="cook"] .k-food-art {
+    animation: k-cooking 1s infinite;
+}
+
+@keyframes k-cooking {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+.k-food-progress {
+    height: 6px;
+    background: #e8ded3;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.k-food-progress i {
+    display: block;
+    height: 100%;
+    background: #d6a451;
+    transition: width .25s linear;
+}
+
+.k-food[data-state="ready"] .k-food-progress i {
+    background: #76ad6b;
+}
+
+/* BANDEJA */
+
+.k-tray-label {
+    font-size: 13px;
+    color: #80576a;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.k-tray {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    min-height: 95px;
+    background: #fff;
+    border: 2px dashed #d8b8c5;
+    border-radius: 15px;
+    padding: 14px;
+    margin: 12px 0;
+}
+
+.k-tray-item {
+    background: #fff7fa;
+    border: 1px solid #efdce4;
+    border-radius: 10px;
+    padding: 3px;
+    cursor: pointer;
+}
+
+.k-tray-item .k-food-art {
+    width: 65px;
+    height: 60px;
+}
+
+.k-tray-item:hover:not(:disabled) {
+    background: #f9d9d9;
+    border-color: #df9292;
+}
+
+.k-empty-tray {
+    color: #b39ca6;
+    font-size: 13px;
+    margin: auto;
+}
+
+/* VIDAS Y MENSAJES */
+
+.k-lives {
+    font-size: 13px;
+}
+
+.k-msg {
+    min-height: 24px;
+    color: #85415d;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.k-actions button:disabled,
+.k-upgrade-panel button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+/* PREGUNTAS EDUCATIVAS */
+
+.k-challenge {
+    background: #fff4f7;
+    border: 1px solid #efdce4;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.k-challenge h2 {
+    color: #a94c71;
+    font-size: 21px;
+}
+
+.k-choice {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 8px 0;
+}
+
+.k-choice.k-answer-correct {
+    background: #e5f3e1;
+    border-color: #9bc692;
+    color: #4c7943;
+}
+
+.k-choice.k-answer-wrong {
+    background: #fbe1e1;
+    border-color: #df9292;
+    color: #b34c4c;
+}
+
+.k-feedback-correct {
+    color: #56814d;
+    line-height: 1.6;
+}
+
+.k-feedback-wrong {
+    color: #b34c4c;
+    line-height: 1.6;
+}
+
+.k-challenge .k-chef-panel,
+.k-results .k-chef-panel {
+    max-width: 280px;
+    margin: 0 auto 20px;
+}
+
+/* RESULTADOS */
+
+.k-results {
+    background: #fff5f8;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+}
+
+.k-results h2 {
+    color: #a94c71;
+    font-family: Georgia, serif;
+}
+
+.k-result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.k-result-grid > div {
+    background: white;
+    border: 1px solid #efdce4;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.k-result-grid strong {
+    display: block;
+    font-size: 25px;
+    color: #a94c71;
+}
+
+.k-result-grid small {
+    display: block;
+    margin-top: 5px;
+    color: #997080;
+}
+
+.k-result-grid .k-result-coins {
+    grid-column: 1 / -1;
+    background: #fff5dd;
+    border-color: #e8d3a5;
+}
+
+.k-love-message {
+    background: #f9e4ed;
+    border-radius: 15px;
+    padding: 20px;
+    color: #a94c71;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .k-levels {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .k-duo {
+        gap: 6px;
+    }
+
+    #kitchen .k-person-panel .k-customer {
+        width: 125px;
+        max-width: 100%;
+        height: 150px;
+    }
+
+    #kitchen .k-person-panel .k-dialogue {
+        min-height: 85px;
+        font-size: 11px;
+        padding: 9px;
+    }
+
+    .k-role-label {
+        font-size: 10px;
+    }
+
+    .k-chef-intro {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .k-order-item {
+        width: 70px;
+    }
+
+    .k-order-item .k-food-art {
+        width: 55px;
+        height: 55px;
+    }
+
+    .k-food {
+        min-height: 125px;
+    }
+
+    .k-tray-item .k-food-art {
+        width: 50px;
+        height: 45px;
+    }
+
+    .k-upgrade-steps {
+        gap: 6px;
+    }
+
+    .k-upgrade-step {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .k-scene {
+        padding: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #kitchen *,
+    #kitchen *::before,
+    #kitchen *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
