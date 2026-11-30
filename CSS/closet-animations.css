@@ -1,0 +1,607 @@
+
+/* =====================================================
+   ERICA'S CLOSET ♡
+   MOTOR DE ANIMACIONES
+===================================================== */
+
+
+/* =====================================================
+   MOVIMIENTO NATURAL
+===================================================== */
+
+#closet .closet-doll > svg.closet-character {
+
+    transform-origin: 50% 96%;
+
+    animation:
+        closetNaturalIdle 5s ease-in-out infinite;
+
+    will-change: transform;
+
+}
+
+#closet .closet-doll[data-character="erick"]
+> svg.closet-character {
+
+    animation-duration: 6s;
+    animation-delay: -2s;
+
+}
+
+@keyframes closetNaturalIdle {
+
+    0%, 100% {
+
+        transform:
+            translateY(0)
+            rotate(-.35deg)
+            scale(1, 1);
+
+    }
+
+    25% {
+
+        transform:
+            translateY(-1px)
+            rotate(0deg)
+            scale(1.003, 1.006);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-2px)
+            rotate(.35deg)
+            scale(1.005, 1.009);
+
+    }
+
+    75% {
+
+        transform:
+            translateY(-1px)
+            rotate(0deg)
+            scale(1.003, 1.004);
+
+    }
+
+}
+
+
+/* =====================================================
+   PARPADEO
+===================================================== */
+
+#closet .closet-animated-eye {
+
+    transform-box: fill-box;
+    transform-origin: center;
+
+}
+
+#closet .closet-animated-eye.is-blinking {
+
+    animation:
+        closetBlink .19s ease-in-out;
+
+}
+
+@keyframes closetBlink {
+
+    0%, 100% {
+
+        scale: 1 1;
+
+    }
+
+    45%, 55% {
+
+        scale: 1 .06;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOVIMIENTO DEL CABELLO
+===================================================== */
+
+#closet
+.closet-doll[data-character="erica"]
+.closet-layer-front-hair,
+
+#closet
+.closet-doll[data-character="erica"]
+.closet-layer-back-hair,
+
+#closet
+.closet-doll[data-character="erica"]
+.closet-rear-hair {
+
+    transform-box: fill-box;
+    transform-origin: 50% 5%;
+
+    animation:
+        closetHairMovement 4.8s ease-in-out infinite;
+
+}
+
+@keyframes closetHairMovement {
+
+    0%, 100% {
+
+        rotate: -.35deg;
+
+    }
+
+    50% {
+
+        rotate: .35deg;
+
+    }
+
+}
+
+
+/* =====================================================
+   SALTO DE FELICIDAD
+===================================================== */
+
+#closet .closet-doll.anim-happy
+> svg.closet-character {
+
+    animation:
+        closetHappyJump .85s ease-in-out both;
+
+}
+
+@keyframes closetHappyJump {
+
+    0%, 100% {
+
+        transform: translateY(0) scale(1);
+
+    }
+
+    15% {
+
+        transform:
+            translateY(2px)
+            scale(1.015, .98);
+
+    }
+
+    40% {
+
+        transform:
+            translateY(-13px)
+            rotate(-1deg)
+            scale(.995, 1.015);
+
+    }
+
+    65% {
+
+        transform:
+            translateY(0)
+            scale(1.01, .99);
+
+    }
+
+    80% {
+
+        transform: translateY(-4px);
+
+    }
+
+}
+
+
+/* =====================================================
+   POSE DE MODELO
+===================================================== */
+
+#closet .closet-doll.anim-model
+> svg.closet-character {
+
+    animation:
+        closetModelPose 1.8s ease-in-out both;
+
+}
+
+@keyframes closetModelPose {
+
+    0%, 100% {
+
+        transform: rotate(0deg);
+
+    }
+
+    25% {
+
+        transform:
+            translateX(-3px)
+            rotate(-2deg);
+
+    }
+
+    65% {
+
+        transform:
+            translateX(3px)
+            rotate(2deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   SALUDO
+===================================================== */
+
+#closet .closet-doll.anim-greeting
+> svg.closet-character {
+
+    animation:
+        closetGreeting 1.2s ease-in-out both;
+
+}
+
+@keyframes closetGreeting {
+
+    0%, 100% {
+
+        transform: rotate(0deg);
+
+    }
+
+    25% {
+
+        transform:
+            translateY(-4px)
+            rotate(-1.5deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-2px)
+            rotate(1.5deg);
+
+    }
+
+    75% {
+
+        transform:
+            translateY(-3px)
+            rotate(-1deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   REACCIÓN ROMÁNTICA
+===================================================== */
+
+#closet .closet-doll.anim-love
+> svg.closet-character {
+
+    animation:
+        closetLoveReaction 1.3s ease-in-out both;
+
+}
+
+@keyframes closetLoveReaction {
+
+    0%, 100% {
+
+        transform: scale(1);
+
+    }
+
+    30% {
+
+        transform:
+            translateY(-5px)
+            rotate(-1.5deg)
+            scale(1.015);
+
+    }
+
+    65% {
+
+        transform:
+            translateY(-3px)
+            rotate(1.5deg)
+            scale(1.01);
+
+    }
+
+}
+
+
+/* =====================================================
+   CORAZONES FLOTANTES
+===================================================== */
+
+#closet .closet-animation-heart {
+
+    position: absolute;
+
+    left: var(--heart-x, 50%);
+    top: 18%;
+
+    color: var(--heart-color, #D9789B);
+
+    font-size: var(--heart-size, 20px);
+
+    pointer-events: none;
+
+    z-index: 30;
+
+    opacity: 0;
+
+    animation:
+        closetFloatingHeart 1.8s ease-out forwards;
+
+    animation-delay: var(--heart-delay, 0s);
+
+}
+
+@keyframes closetFloatingHeart {
+
+    0% {
+
+        opacity: 0;
+
+        transform:
+            translate(-50%, 0)
+            scale(.3);
+
+    }
+
+    20% {
+
+        opacity: 1;
+
+    }
+
+    60% {
+
+        opacity: .9;
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translate(
+                calc(-50% + var(--heart-drift, 0px)),
+                -85px
+            )
+            rotate(15deg)
+            scale(1.3);
+
+    }
+
+}
+
+
+/* =====================================================
+   DESTELLOS
+===================================================== */
+
+#closet .closet-animation-star {
+
+    position: absolute;
+
+    left: var(--star-x, 50%);
+    top: var(--star-y, 40%);
+
+    color: #E9BD77;
+
+    font-size: 19px;
+
+    pointer-events: none;
+
+    z-index: 30;
+
+    animation:
+        closetAnimationSparkle 1s ease-out forwards;
+
+}
+
+@keyframes closetAnimationSparkle {
+
+    0% {
+
+        opacity: 0;
+        transform: scale(0) rotate(0deg);
+
+    }
+
+    35% {
+
+        opacity: 1;
+        transform: scale(1.3) rotate(45deg);
+
+    }
+
+    100% {
+
+        opacity: 0;
+        transform: scale(.3) rotate(100deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   BOTÓN DE ANIMACIONES
+===================================================== */
+
+#closet .closet-animation-btn {
+
+    color: #B9577E;
+
+    background: #FFF7FA;
+
+    border: 1px solid #EBC5D5;
+
+    transition:
+        background .2s,
+        color .2s,
+        transform .2s;
+
+}
+
+#closet .closet-animation-btn:hover {
+
+    background: #F9E4ED;
+
+    transform: translateY(-2px);
+
+}
+
+#closet .closet-animation-btn.active {
+
+    color: white;
+
+    background: #D9789B;
+
+}
+
+
+/* =====================================================
+   PAUSAR ANIMACIONES
+===================================================== */
+
+#closet.animations-paused
+.closet-doll > svg.closet-character,
+
+#closet.animations-paused
+.closet-layer-front-hair,
+
+#closet.animations-paused
+.closet-layer-back-hair,
+
+#closet.animations-paused
+.closet-rear-hair {
+
+    animation-play-state: paused !important;
+
+}
+
+#closet.animations-paused
+.closet-animation-heart,
+
+#closet.animations-paused
+.closet-animation-star {
+
+    display: none;
+
+}
+
+
+/* =====================================================
+   ACCESIBILIDAD
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #closet .closet-doll > svg.closet-character,
+
+    #closet .closet-layer-front-hair,
+
+    #closet .closet-layer-back-hair,
+
+    #closet .closet-rear-hair,
+
+    #closet .closet-animated-eye,
+
+    #closet .closet-animation-heart,
+
+    #closet .closet-animation-star {
+
+        animation: none !important;
+
+    }
+
+    #closet .closet-animation-heart,
+
+    #closet .closet-animation-star {
+
+        display: none;
+
+    }
+
+}
+
+/* =====================================================
+   FIN DE LOS ESTILOS
+===================================================== */
+/* =====================================================
+   CORRECCIÓN DE MOVIMIENTOS FACIALES
+===================================================== */
+
+/* Mantener el cabello unido a la cabeza */
+
+#closet .closet-layer-front-hair,
+#closet .closet-layer-back-hair,
+#closet .closet-rear-hair {
+
+    animation: none !important;
+
+    rotate: none !important;
+
+}
+
+
+/* Respiración sin balanceo lateral */
+
+@keyframes closetNaturalIdle {
+
+    0%, 100% {
+
+        transform: scaleY(1);
+
+    }
+
+    50% {
+
+        transform: scaleY(1.004);
+
+    }
+
+}
+
+
+/* Mantener los ojos en su posición original */
+
+#closet .closet-animated-eye {
+
+    transform-box: view-box !important;
+
+    transform-origin: 0 0 !important;
+
+    scale: none !important;
+
+}
+
+
+/* Desactivar el parpadeo defectuoso */
+
+#closet .closet-animated-eye.is-blinking {
+
+    animation: none !important;
+
+}

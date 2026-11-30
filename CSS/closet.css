@@ -1,0 +1,4205 @@
+
+/* =====================================================
+   ERICA'S CLOSET
+   DISEÑO PRINCIPAL
+===================================================== */
+
+#closet {
+
+    --cl-pink: #E99BB9;
+    --cl-pink-dark: #B9577E;
+    --cl-pink-light: #F9E4ED;
+    --cl-pink-soft: #FFF4F8;
+
+    --cl-white: #FFFFFF;
+    --cl-cream: #FFFAF5;
+    --cl-beige: #EAD9C2;
+    --cl-gold: #C8A46D;
+
+    --cl-lavender: #BCA4DC;
+    --cl-text: #493B40;
+    --cl-muted: #99838D;
+    --cl-border: #EEDCE5;
+
+    --cl-green: #78A58A;
+    --cl-red: #D76B83;
+
+    --cl-shadow:
+        0 10px 35px rgba(156, 81, 115, .10);
+
+    --cl-shadow-hover:
+        0 12px 30px rgba(156, 81, 115, .20);
+
+    --cl-radius: 22px;
+
+    width: 100%;
+    min-width: 0;
+    color: var(--cl-text);
+
+    font-family:
+        "Poppins",
+        "Segoe UI",
+        sans-serif;
+
+    position: relative;
+    isolation: isolate;
+
+}
+
+#closet *,
+#closet *::before,
+#closet *::after {
+
+    box-sizing: border-box;
+
+}
+
+#closet button,
+#closet input,
+#closet select {
+
+    font: inherit;
+
+}
+
+#closet button {
+
+    cursor: pointer;
+
+}
+
+#closet button:disabled {
+
+    cursor: not-allowed;
+    opacity: .5;
+
+}
+
+#closet button:focus-visible,
+#closet input:focus-visible,
+#closet select:focus-visible {
+
+    outline: 3px solid var(--cl-pink);
+    outline-offset: 3px;
+
+}
+
+#closet [hidden] {
+
+    display: none !important;
+
+}
+
+
+/* =====================================================
+   CONTENEDOR GENERAL
+===================================================== */
+
+#closet .closet-app {
+
+    width: 100%;
+
+    padding: 22px;
+
+    background:
+        radial-gradient(
+            circle at 0% 0%,
+            #FCE4EF 0,
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            #F2E4D3 0,
+            transparent 35%
+        ),
+        #FFF9FC;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 30px;
+
+    box-shadow: var(--cl-shadow);
+
+    position: relative;
+
+}
+
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+#closet .closet-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+
+    background: linear-gradient(
+        120deg,
+        #FFFFFF,
+        #FFF0F6,
+        #FFF8EF
+    );
+
+    border: 1px solid var(--cl-border);
+    border-radius: 24px;
+
+}
+
+#closet .closet-brand {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+#closet .closet-logo {
+
+    width: 65px;
+    height: 65px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 22px;
+
+    background: linear-gradient(
+        145deg,
+        #F4B8D0,
+        #D9789B
+    );
+
+    color: white;
+    font-size: 30px;
+
+    box-shadow:
+        0 6px 18px rgba(217, 120, 155, .25);
+
+}
+
+#closet .closet-title {
+
+    margin: 0;
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: clamp(26px, 4vw, 40px);
+    font-weight: 600;
+
+    color: var(--cl-pink-dark);
+
+    letter-spacing: -.8px;
+
+}
+
+#closet .closet-subtitle {
+
+    margin: 5px 0 0;
+
+    color: var(--cl-muted);
+    font-size: 12px;
+
+    letter-spacing: 1.5px;
+
+}
+
+#closet .closet-header-actions {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+}
+
+
+/* =====================================================
+   MONEDAS Y ESTADÍSTICAS
+===================================================== */
+
+#closet .closet-wallet {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    padding: 10px 17px;
+
+    background: #FFF8E8;
+
+    border: 1px solid #ECD6AA;
+    border-radius: 50px;
+
+    color: #9A773F;
+    font-weight: 700;
+
+}
+
+#closet .closet-coin {
+
+    width: 27px;
+    height: 27px;
+
+    display: inline-grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        145deg,
+        #FFE8A7,
+        #D6AA53
+    );
+
+    border: 2px solid #E3BD70;
+
+    color: #A37B30;
+    font-size: 15px;
+
+    box-shadow:
+        inset 0 0 0 2px #F8D88C;
+
+}
+
+#closet .closet-wallet-value {
+
+    font-size: 18px;
+    font-variant-numeric: tabular-nums;
+
+}
+
+#closet .closet-stats {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+#closet .closet-stat {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+    padding: 10px 16px;
+
+    border-radius: 16px;
+
+    background: white;
+    border: 1px solid var(--cl-border);
+
+}
+
+#closet .closet-stat strong {
+
+    color: var(--cl-pink-dark);
+    font-size: 19px;
+
+}
+
+#closet .closet-stat span {
+
+    color: var(--cl-muted);
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   BOTONES GENERALES
+===================================================== */
+
+#closet .closet-btn {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 12px 18px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 14px;
+
+    background: white;
+    color: var(--cl-text);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition:
+        transform .2s ease,
+        background .2s ease,
+        box-shadow .2s ease,
+        border-color .2s ease;
+
+}
+
+#closet .closet-btn:hover:not(:disabled) {
+
+    transform: translateY(-2px);
+
+    border-color: var(--cl-pink);
+    background: var(--cl-pink-soft);
+
+    box-shadow: var(--cl-shadow);
+
+}
+
+#closet .closet-btn:active:not(:disabled) {
+
+    transform: scale(.97);
+
+}
+
+#closet .closet-btn-primary {
+
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #E99BB9,
+        #C76B91
+    );
+
+    border-color: transparent;
+
+}
+
+#closet .closet-btn-primary:hover:not(:disabled) {
+
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #DF8DAD,
+        #B9577E
+    );
+
+}
+
+#closet .closet-btn-gold {
+
+    background: linear-gradient(
+        135deg,
+        #FFF1D0,
+        #EAD1A4
+    );
+
+    color: #896536;
+    border-color: #E5CCA1;
+
+}
+
+#closet .closet-btn-danger {
+
+    color: #B95670;
+    background: #FFF0F3;
+
+}
+
+#closet .closet-icon-btn {
+
+    width: 42px;
+    height: 42px;
+
+    display: inline-grid;
+    place-items: center;
+
+    padding: 0;
+
+    background: white;
+    color: var(--cl-pink-dark);
+
+    border: 1px solid var(--cl-border);
+    border-radius: 13px;
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-icon-btn:hover {
+
+    background: var(--cl-pink-light);
+    transform: translateY(-2px);
+
+}
+
+#closet .closet-icon-btn svg,
+#closet .closet-btn svg {
+
+    width: 19px;
+    height: 19px;
+
+    flex-shrink: 0;
+
+}
+
+
+/* =====================================================
+   NAVEGACIÓN PRINCIPAL
+===================================================== */
+
+#closet .closet-navigation {
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+    padding: 7px;
+
+    margin-bottom: 20px;
+
+    overflow-x: auto;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 18px;
+
+}
+
+#closet .closet-nav-btn {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    flex: 1 0 auto;
+
+    padding: 13px 18px;
+
+    border: 0;
+    border-radius: 13px;
+
+    background: transparent;
+
+    color: var(--cl-muted);
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-nav-btn:hover {
+
+    background: var(--cl-pink-soft);
+    color: var(--cl-pink-dark);
+
+}
+
+#closet .closet-nav-btn.active,
+#closet .closet-nav-btn[aria-selected="true"] {
+
+    background: var(--cl-pink-light);
+    color: var(--cl-pink-dark);
+
+}
+
+#closet .closet-nav-btn svg {
+
+    width: 19px;
+    height: 19px;
+
+}
+
+
+/* =====================================================
+   PANTALLAS DEL JUEGO
+===================================================== */
+
+#closet .closet-view {
+
+    display: none;
+
+}
+
+#closet .closet-view.active {
+
+    display: block;
+
+    animation: closetFadeIn .35s ease;
+
+}
+
+
+/* =====================================================
+   DISTRIBUCIÓN DEL VESTIDOR
+===================================================== */
+
+#closet .closet-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        80px
+        minmax(0, 1fr)
+        minmax(260px, 330px);
+
+    align-items: start;
+
+    gap: 16px;
+
+}
+
+
+/* =====================================================
+   BARRA LATERAL DE CATEGORÍAS
+===================================================== */
+
+#closet .closet-sidebar {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+    padding: 10px 7px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 20px;
+
+}
+
+#closet .closet-category {
+
+    width: 100%;
+
+    min-height: 65px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+    padding: 9px 3px;
+
+    border: 1px solid transparent;
+    border-radius: 13px;
+
+    background: transparent;
+    color: var(--cl-muted);
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-category svg {
+
+    width: 27px;
+    height: 27px;
+
+    stroke-width: 1.6;
+
+}
+
+#closet .closet-category span {
+
+    font-size: 10px;
+    font-weight: 600;
+
+    text-align: center;
+
+}
+
+#closet .closet-category:hover {
+
+    color: var(--cl-pink-dark);
+    background: var(--cl-pink-soft);
+
+}
+
+#closet .closet-category.active,
+#closet .closet-category[aria-selected="true"] {
+
+    color: var(--cl-pink-dark);
+    background: var(--cl-pink-light);
+
+    border-color: #EAC5D6;
+
+}
+
+
+/* =====================================================
+   PANEL CENTRAL
+===================================================== */
+
+#closet .closet-center {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    min-width: 0;
+
+}
+
+#closet .closet-character-selector {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+    padding: 7px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 17px;
+
+}
+
+#closet .closet-character-btn {
+
+    flex: 1 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 12px 15px;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    color: var(--cl-muted);
+    background: transparent;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-character-btn:hover {
+
+    background: var(--cl-pink-soft);
+
+}
+
+#closet .closet-character-btn.active {
+
+    color: var(--cl-pink-dark);
+    background: var(--cl-pink-light);
+
+    border-color: #EDCAD9;
+
+}
+
+#closet .closet-character-btn svg {
+
+    width: 19px;
+    height: 19px;
+
+}
+
+
+/* =====================================================
+   ESCENARIO PRINCIPAL
+===================================================== */
+
+#closet .closet-stage {
+
+    width: 100%;
+
+    aspect-ratio: 800 / 720;
+
+    min-width: 0;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border: 5px solid white;
+    border-radius: 25px;
+
+    background: #F6DCE8;
+
+    box-shadow:
+        0 0 0 1px var(--cl-border),
+        var(--cl-shadow);
+
+    isolation: isolate;
+
+}
+
+#closet .closet-stage-background {
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 0;
+
+    pointer-events: none;
+
+}
+
+#closet .closet-scene-svg {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+}
+
+#closet .closet-stage-characters {
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+}
+
+#closet .closet-doll {
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 3%;
+
+    height: 90%;
+    width: 42%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    pointer-events: auto;
+
+    transition:
+        left .4s ease,
+        height .4s ease,
+        transform .4s ease;
+
+    animation: closetDollAppear .4s ease;
+
+}
+
+#closet .closet-doll svg {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: visible;
+
+}
+
+#closet .closet-stage[data-mode="couple"]
+.closet-doll[data-character="erica"] {
+
+    left: 31.25%;
+    height: 84%;
+
+}
+
+#closet .closet-stage[data-mode="couple"]
+.closet-doll[data-character="erick"] {
+
+    left: 68.75%;
+    height: 90%;
+
+}
+
+#closet .closet-doll-name {
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 0;
+
+    transform: translateX(-50%);
+
+    padding: 5px 15px;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, .90);
+
+    color: var(--cl-pink-dark);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    box-shadow:
+        0 3px 12px rgba(0, 0, 0, .06);
+
+}
+
+
+/* =====================================================
+   INFORMACIÓN DEL ESCENARIO
+===================================================== */
+
+#closet .closet-stage-label {
+
+    position: absolute;
+
+    top: 13px;
+    left: 13px;
+
+    z-index: 5;
+
+    padding: 9px 13px;
+
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, .90);
+
+    color: var(--cl-pink-dark);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, .06);
+
+}
+
+#closet .closet-stage-tools {
+
+    position: absolute;
+
+    top: 13px;
+    right: 13px;
+
+    z-index: 6;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+
+}
+
+#closet .closet-stage-tools .closet-icon-btn {
+
+    background: rgba(255, 255, 255, .94);
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, .07);
+
+}
+
+
+/* =====================================================
+   BURBUJAS DE DIÁLOGO
+===================================================== */
+
+#closet .closet-dialogue {
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    min-height: 100px;
+    padding: 16px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 18px;
+
+    position: relative;
+
+    box-shadow: var(--cl-shadow);
+
+}
+
+#closet .closet-dialogue-avatar {
+
+    width: 46px;
+    height: 46px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--cl-pink-light);
+    color: var(--cl-pink-dark);
+
+    font-size: 21px;
+
+    overflow: hidden;
+
+}
+
+#closet .closet-dialogue-avatar svg {
+
+    width: 100%;
+    height: 100%;
+
+}
+
+#closet .closet-dialogue-content {
+
+    flex: 1;
+
+    min-width: 0;
+
+}
+
+#closet .closet-dialogue-name {
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--cl-pink-dark);
+
+    font-size: 12px;
+    font-weight: 700;
+
+}
+
+#closet .closet-dialogue-text {
+
+    margin: 0;
+
+    color: var(--cl-text);
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+
+}
+
+#closet .closet-dialogue[data-character="erick"] {
+
+    background: #FCF9FF;
+    border-color: #E6DDF1;
+
+}
+
+#closet .closet-dialogue[data-character="erick"]
+.closet-dialogue-avatar {
+
+    background: #E9DFF3;
+    color: #8875A5;
+
+}
+
+#closet .closet-dialogue[data-character="erick"]
+.closet-dialogue-name {
+
+    color: #8875A5;
+
+}
+
+#closet .closet-dialogue-next {
+
+    align-self: flex-end;
+
+    display: grid;
+    place-items: center;
+
+    width: 30px;
+    height: 30px;
+
+    flex-shrink: 0;
+
+    border: 0;
+    border-radius: 10px;
+
+    background: var(--cl-pink-soft);
+    color: var(--cl-pink-dark);
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-dialogue-next:hover {
+
+    background: var(--cl-pink-light);
+
+}
+
+#closet .closet-dialogue-progress {
+
+    position: absolute;
+
+    bottom: 6px;
+    right: 12px;
+
+    color: var(--cl-muted);
+    font-size: 9px;
+
+}
+
+
+/* =====================================================
+   ACCIONES DE LOS PERSONAJES
+===================================================== */
+
+#closet .closet-actions {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+}
+
+#closet .closet-actions .closet-btn {
+
+    flex: 1 0 auto;
+
+}
+
+
+/* =====================================================
+   PANEL DEL GUARDARROPA
+===================================================== */
+
+#closet .closet-wardrobe {
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding: 16px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 22px;
+
+    box-shadow: var(--cl-shadow);
+
+}
+
+#closet .closet-panel-header {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 15px;
+
+}
+
+#closet .closet-panel-title {
+
+    margin: 0;
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: 23px;
+    font-weight: 600;
+
+    color: var(--cl-pink-dark);
+
+}
+
+#closet .closet-panel-subtitle {
+
+    margin: 5px 0 0;
+
+    color: var(--cl-muted);
+    font-size: 11px;
+
+}
+
+#closet .closet-item-count {
+
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    background: var(--cl-pink-soft);
+
+    color: var(--cl-pink-dark);
+    font-size: 10px;
+    font-weight: 600;
+
+}
+
+
+/* =====================================================
+   BUSCADOR Y FILTROS
+===================================================== */
+
+#closet .closet-search {
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 12px;
+
+    margin-bottom: 12px;
+
+    background: var(--cl-cream);
+
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+
+}
+
+#closet .closet-search svg {
+
+    width: 17px;
+    height: 17px;
+
+    color: var(--cl-muted);
+
+    flex-shrink: 0;
+
+}
+
+#closet .closet-search input {
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 0;
+
+    border: 0;
+    background: transparent;
+
+    color: var(--cl-text);
+
+    font-size: 12px;
+
+    outline: none;
+
+}
+
+#closet .closet-search input::placeholder {
+
+    color: var(--cl-muted);
+
+}
+
+#closet .closet-filters {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin-bottom: 14px;
+
+}
+
+#closet .closet-filter {
+
+    padding: 7px 11px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 30px;
+
+    background: white;
+
+    color: var(--cl-muted);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-filter:hover,
+#closet .closet-filter.active {
+
+    color: var(--cl-pink-dark);
+
+    background: var(--cl-pink-light);
+    border-color: #EAC5D6;
+
+}
+
+#closet .closet-select {
+
+    width: 100%;
+
+    padding: 10px 12px;
+
+    margin-bottom: 12px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+
+    background: var(--cl-cream);
+    color: var(--cl-text);
+
+    font-size: 12px;
+
+}
+
+
+/* =====================================================
+   CUADRÍCULA DE PRENDAS
+===================================================== */
+
+#closet .closet-item-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+
+    max-height: 620px;
+
+    overflow-y: auto;
+
+    padding: 3px 4px 8px;
+
+}
+
+#closet .closet-item {
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 7px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 15px;
+
+    background: white;
+
+    position: relative;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    transition:
+        transform .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+
+}
+
+#closet .closet-item:hover {
+
+    transform: translateY(-2px);
+
+    border-color: var(--cl-pink);
+
+    box-shadow:
+        0 6px 18px rgba(217, 120, 155, .15);
+
+}
+
+#closet .closet-item.selected,
+#closet .closet-item.equipped {
+
+    border-color: var(--cl-pink-dark);
+
+    box-shadow:
+        0 0 0 2px rgba(217, 120, 155, .16);
+
+    background: #FFF8FB;
+
+}
+
+#closet .closet-item-preview {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    padding: 13px;
+
+    background: linear-gradient(
+        145deg,
+        #FFF9FC,
+        #F7EDF2
+    );
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+}
+
+#closet .closet-item-svg {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    max-height: 130px;
+
+    transition: transform .25s ease;
+
+}
+
+#closet .closet-item:hover .closet-item-svg {
+
+    transform: scale(1.08);
+
+}
+
+#closet .closet-item-name {
+
+    display: block;
+
+    margin: 10px 0 5px;
+
+    min-height: 30px;
+
+    color: var(--cl-text);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+
+}
+
+#closet .closet-item-price {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+
+    margin-top: auto;
+    padding: 5px;
+
+    color: #A17B3D;
+
+    font-size: 11px;
+    font-weight: 700;
+
+}
+
+#closet .closet-item-price .closet-coin {
+
+    width: 17px;
+    height: 17px;
+
+    font-size: 10px;
+
+    border-width: 1px;
+
+}
+
+#closet .closet-item-owned {
+
+    color: var(--cl-green);
+
+    font-size: 10px;
+    font-weight: 600;
+
+}
+
+#closet .closet-item-collection {
+
+    color: var(--cl-muted);
+
+    font-size: 9px;
+
+    margin-bottom: 4px;
+
+}
+
+
+/* =====================================================
+   PRENDAS BLOQUEADAS Y EQUIPADAS
+===================================================== */
+
+#closet .closet-item.locked
+.closet-item-preview {
+
+    opacity: .8;
+
+}
+
+#closet .closet-item-lock {
+
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    width: 25px;
+    height: 25px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 8px;
+
+    background: rgba(255, 255, 255, .94);
+
+    color: #AA8B5B;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, .08);
+
+}
+
+#closet .closet-item-lock svg {
+
+    width: 14px;
+    height: 14px;
+
+}
+
+#closet .closet-equipped-badge {
+
+    position: absolute;
+
+    top: 12px;
+    left: 12px;
+
+    padding: 4px 7px;
+
+    background: var(--cl-pink-dark);
+    color: white;
+
+    border-radius: 7px;
+
+    font-size: 8px;
+    font-weight: 700;
+
+}
+
+#closet .closet-remove-item {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-top: 12px;
+
+    background: var(--cl-pink-soft);
+    color: var(--cl-pink-dark);
+
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-remove-item:hover {
+
+    background: var(--cl-pink-light);
+
+}
+
+
+/* =====================================================
+   PERSONALIZACIÓN DE ROSTRO Y CABELLO
+===================================================== */
+
+#closet .closet-customization {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+
+}
+
+#closet .closet-custom-group {
+
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid var(--cl-border);
+
+}
+
+#closet .closet-custom-group:last-child {
+
+    border-bottom: 0;
+
+}
+
+#closet .closet-custom-label {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: var(--cl-text);
+
+    font-size: 12px;
+    font-weight: 600;
+
+}
+
+#closet .closet-color-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(35px, 1fr));
+
+    gap: 9px;
+
+}
+
+#closet .closet-color-option {
+
+    width: 35px;
+    height: 35px;
+
+    padding: 0;
+
+    border: 3px solid white;
+    border-radius: 50%;
+
+    background: var(--swatch, #E99BB9);
+
+    box-shadow:
+        0 0 0 1px var(--cl-border);
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-color-option:hover {
+
+    transform: scale(1.12);
+
+}
+
+#closet .closet-color-option.active {
+
+    box-shadow:
+        0 0 0 2px var(--cl-pink-dark);
+
+}
+
+#closet .closet-style-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+
+}
+
+#closet .closet-style-option {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 7px;
+    padding: 8px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+
+    background: var(--cl-pink-soft);
+
+    color: var(--cl-text);
+    font-size: 10px;
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-style-option svg {
+
+    width: 100%;
+    height: 65px;
+
+}
+
+#closet .closet-style-option.active {
+
+    border-color: var(--cl-pink-dark);
+    background: var(--cl-pink-light);
+
+}
+
+
+/* =====================================================
+   SECCIÓN DE TIENDA
+===================================================== */
+
+#closet .closet-shop {
+
+    padding: 20px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 22px;
+
+}
+
+#closet .closet-shop-banner {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        120deg,
+        #F9DCE9,
+        #FFF2F7,
+        #F8EAD5
+    );
+
+}
+
+#closet .closet-shop-banner h2 {
+
+    margin: 0 0 8px;
+
+    font-family: Georgia, serif;
+
+    font-size: 30px;
+    font-weight: 500;
+
+    color: var(--cl-pink-dark);
+
+}
+
+#closet .closet-shop-banner p {
+
+    margin: 0;
+
+    color: var(--cl-muted);
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+}
+
+#closet .closet-shop-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(145px, 1fr));
+
+    gap: 15px;
+
+}
+
+#closet .closet-shop-grid .closet-item-preview {
+
+    aspect-ratio: 1 / 1.1;
+
+}
+
+#closet .closet-buy-btn {
+
+    width: 100%;
+
+    padding: 10px 8px;
+
+    margin-top: 8px;
+
+    border: 0;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #E99BB9,
+        #C76B91
+    );
+
+    color: white;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-buy-btn:hover:not(:disabled) {
+
+    background: var(--cl-pink-dark);
+
+}
+
+#closet .closet-buy-btn.owned {
+
+    color: var(--cl-green);
+    background: #EAF5ED;
+
+}
+
+
+/* =====================================================
+   COLECCIONES
+===================================================== */
+
+#closet .closet-collection-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+#closet .closet-collection {
+
+    min-height: 140px;
+
+    padding: 20px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        145deg,
+        #FFF7FB,
+        #F7E6EE
+    );
+
+    text-align: left;
+
+    position: relative;
+    overflow: hidden;
+
+    transition: .25s ease;
+
+}
+
+#closet .closet-collection:hover {
+
+    transform: translateY(-4px);
+    box-shadow: var(--cl-shadow-hover);
+
+}
+
+#closet .closet-collection.active {
+
+    border-color: var(--cl-pink-dark);
+
+}
+
+#closet .closet-collection h3 {
+
+    margin: 0 0 8px;
+
+    font-family: Georgia, serif;
+
+    color: var(--cl-pink-dark);
+
+    font-size: 19px;
+
+}
+
+#closet .closet-collection p {
+
+    margin: 0;
+
+    color: var(--cl-muted);
+
+    font-size: 11px;
+    line-height: 1.6;
+
+}
+
+#closet .closet-collection-progress {
+
+    height: 6px;
+
+    margin-top: 16px;
+
+    background: rgba(255, 255, 255, .8);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+}
+
+#closet .closet-collection-progress span {
+
+    display: block;
+
+    height: 100%;
+
+    background: var(--cl-pink);
+
+    border-radius: 20px;
+
+    transition: width .4s ease;
+
+}
+
+
+/* =====================================================
+   SELECTOR DE ESCENARIOS
+===================================================== */
+
+#closet .closet-scenes {
+
+    padding: 20px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 22px;
+
+}
+
+#closet .closet-scene-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 18px;
+
+}
+
+#closet .closet-scene-card {
+
+    padding: 8px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    transition: .25s ease;
+
+}
+
+#closet .closet-scene-card:hover {
+
+    transform: translateY(-3px);
+    box-shadow: var(--cl-shadow-hover);
+
+}
+
+#closet .closet-scene-card.active {
+
+    border-color: var(--cl-pink-dark);
+
+    box-shadow:
+        0 0 0 2px var(--cl-pink-light);
+
+}
+
+#closet .closet-scene-preview {
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: var(--cl-pink-light);
+
+}
+
+#closet .closet-scene-thumbnail {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    transition: transform .4s ease;
+
+}
+
+#closet .closet-scene-card:hover
+.closet-scene-thumbnail {
+
+    transform: scale(1.04);
+
+}
+
+#closet .closet-scene-info {
+
+    padding: 13px 8px 8px;
+
+}
+
+#closet .closet-scene-info h3 {
+
+    margin: 0 0 6px;
+
+    color: var(--cl-pink-dark);
+
+    font-family: Georgia, serif;
+
+    font-size: 19px;
+
+}
+
+#closet .closet-scene-info p {
+
+    margin: 0 0 12px;
+
+    color: var(--cl-muted);
+
+    font-size: 12px;
+    line-height: 1.5;
+
+}
+
+#closet .closet-scene-info .closet-btn {
+
+    width: 100%;
+
+}
+
+#closet .closet-scene-lock {
+
+    position: absolute;
+
+    top: 16px;
+    right: 16px;
+
+    padding: 8px 12px;
+
+    background: rgba(255, 255, 255, .94);
+
+    border-radius: 10px;
+
+    color: #A17B3D;
+
+    font-size: 11px;
+    font-weight: 600;
+
+}
+
+
+/* =====================================================
+   EVENTOS ESPECIALES
+===================================================== */
+
+#closet .closet-events {
+
+    padding: 20px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 22px;
+
+}
+
+#closet .closet-event-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 16px;
+
+}
+
+#closet .closet-event-card {
+
+    padding: 18px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        145deg,
+        #FFFFFF,
+        #FFF4F8
+    );
+
+}
+
+#closet .closet-event-card.completed {
+
+    background: linear-gradient(
+        145deg,
+        #FFFFFF,
+        #EDF7EF
+    );
+
+    border-color: #D3E7D8;
+
+}
+
+#closet .closet-event-icon {
+
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    margin-bottom: 14px;
+
+    border-radius: 15px;
+
+    background: var(--cl-pink-light);
+    color: var(--cl-pink-dark);
+
+    font-size: 24px;
+
+}
+
+#closet .closet-event-card h3 {
+
+    margin: 0 0 8px;
+
+    color: var(--cl-pink-dark);
+
+    font-family: Georgia, serif;
+
+    font-size: 20px;
+
+}
+
+#closet .closet-event-card p {
+
+    margin: 0 0 15px;
+
+    color: var(--cl-muted);
+
+    font-size: 12px;
+    line-height: 1.6;
+
+}
+
+#closet .closet-event-reward {
+
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 10px;
+
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    background: #FFF6E5;
+    color: #A17B3D;
+
+    font-size: 12px;
+    font-weight: 600;
+
+}
+
+#closet .closet-event-card .closet-btn {
+
+    width: 100%;
+
+}
+
+
+/* =====================================================
+   ÁLBUM DE CONJUNTOS
+===================================================== */
+
+#closet .closet-album {
+
+    padding: 20px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 22px;
+
+}
+
+#closet .closet-album-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(190px, 1fr));
+
+    gap: 20px;
+
+}
+
+#closet .closet-album-card {
+
+    padding: 10px 10px 15px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 8px;
+
+    box-shadow: var(--cl-shadow);
+
+    transition: .25s ease;
+
+}
+
+#closet .closet-album-card:nth-child(3n + 1) {
+
+    transform: rotate(-1deg);
+
+}
+
+#closet .closet-album-card:nth-child(3n + 2) {
+
+    transform: rotate(1deg);
+
+}
+
+#closet .closet-album-card:hover {
+
+    transform: translateY(-4px) rotate(0);
+
+    box-shadow: var(--cl-shadow-hover);
+
+}
+
+#closet .closet-album-preview {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 4 / 5;
+
+    background: var(--cl-pink-light);
+
+    border-radius: 5px;
+
+    overflow: hidden;
+
+}
+
+#closet .closet-album-preview img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+#closet .closet-album-preview > svg {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+}
+
+#closet .closet-album-name {
+
+    margin: 14px 0 5px;
+
+    color: var(--cl-pink-dark);
+
+    font-family: Georgia, serif;
+
+    font-size: 18px;
+
+    text-align: center;
+
+    overflow-wrap: anywhere;
+
+}
+
+#closet .closet-album-date {
+
+    display: block;
+
+    color: var(--cl-muted);
+
+    font-size: 10px;
+
+    text-align: center;
+
+}
+
+#closet .closet-album-actions {
+
+    display: flex;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-top: 12px;
+
+}
+
+#closet .closet-album-actions .closet-icon-btn {
+
+    width: 34px;
+    height: 34px;
+
+}
+
+
+/* =====================================================
+   PREGUNTAS PARA GANAR MONEDAS
+===================================================== */
+
+#closet .closet-quiz {
+
+    max-width: 680px;
+
+    margin: 0 auto;
+
+    padding: 28px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 24px;
+
+    box-shadow: var(--cl-shadow);
+
+}
+
+#closet .closet-quiz-header {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+}
+
+#closet .closet-quiz-subject {
+
+    padding: 7px 13px;
+
+    border-radius: 20px;
+
+    background: var(--cl-pink-light);
+
+    color: var(--cl-pink-dark);
+
+    font-size: 12px;
+    font-weight: 600;
+
+}
+
+#closet .closet-quiz-streak {
+
+    color: #B28B49;
+
+    font-size: 12px;
+    font-weight: 600;
+
+}
+
+#closet .closet-quiz-question {
+
+    margin: 20px 0;
+
+    color: var(--cl-text);
+
+    font-size: 20px;
+    font-weight: 600;
+
+    line-height: 1.6;
+
+}
+
+#closet .closet-quiz-options {
+
+    display: grid;
+
+    gap: 10px;
+
+}
+
+#closet .closet-quiz-option {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    background: var(--cl-cream);
+
+    border: 1px solid var(--cl-border);
+    border-radius: 13px;
+
+    color: var(--cl-text);
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    text-align: left;
+
+    transition: .2s ease;
+
+}
+
+#closet .closet-quiz-option:hover:not(:disabled) {
+
+    border-color: var(--cl-pink);
+
+    background: var(--cl-pink-soft);
+
+}
+
+#closet .closet-quiz-letter {
+
+    width: 30px;
+    height: 30px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 9px;
+
+    background: white;
+
+    color: var(--cl-pink-dark);
+
+    font-weight: 700;
+
+}
+
+#closet .closet-quiz-option.correct {
+
+    background: #EAF6ED;
+    border-color: #A7D0B2;
+    color: #477A55;
+
+    opacity: 1;
+
+}
+
+#closet .closet-quiz-option.incorrect {
+
+    background: #FFF0F2;
+    border-color: #E7A8B6;
+    color: #A64C63;
+
+    opacity: 1;
+
+}
+
+#closet .closet-quiz-feedback {
+
+    padding: 16px;
+
+    margin-top: 18px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 13px;
+
+    background: var(--cl-pink-soft);
+
+    color: var(--cl-text);
+
+    font-size: 13px;
+    line-height: 1.7;
+
+}
+
+#closet .closet-quiz-feedback.correct {
+
+    background: #EDF7EF;
+    border-color: #C5E2CD;
+
+}
+
+#closet .closet-quiz-feedback.incorrect {
+
+    background: #FFF1F4;
+    border-color: #EAC4CE;
+
+}
+
+#closet .closet-quiz-footer {
+
+    display: flex;
+    justify-content: flex-end;
+
+    margin-top: 20px;
+
+}
+
+
+/* =====================================================
+   ESTADOS VACÍOS
+===================================================== */
+
+#closet .closet-empty {
+
+    grid-column: 1 / -1;
+
+    padding: 40px 15px;
+
+    text-align: center;
+
+    color: var(--cl-muted);
+
+}
+
+#closet .closet-empty-icon {
+
+    width: 65px;
+    height: 65px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 0 auto 15px;
+
+    border-radius: 22px;
+
+    background: var(--cl-pink-light);
+
+    color: var(--cl-pink-dark);
+
+    font-size: 28px;
+
+}
+
+#closet .closet-empty h3 {
+
+    margin: 0 0 10px;
+
+    color: var(--cl-pink-dark);
+
+    font-size: 17px;
+
+}
+
+#closet .closet-empty p {
+
+    margin: 0 0 18px;
+
+    font-size: 12px;
+    line-height: 1.7;
+
+}
+
+
+/* =====================================================
+   VENTANAS EMERGENTES
+===================================================== */
+
+#closet .closet-modal-backdrop {
+
+    position: fixed;
+    inset: 0;
+
+    z-index: 100;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(65, 40, 53, .42);
+
+    backdrop-filter: blur(6px);
+
+    animation: closetFadeIn .2s ease;
+
+}
+
+#closet .closet-modal {
+
+    width: 100%;
+    max-width: 420px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 28px;
+
+    background: white;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 70px rgba(73, 59, 64, .20);
+
+    position: relative;
+
+    animation: closetPopIn .3s ease;
+
+}
+
+#closet .closet-modal-close {
+
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    width: 32px;
+    height: 32px;
+
+    display: grid;
+    place-items: center;
+
+    border: 0;
+    border-radius: 10px;
+
+    background: var(--cl-pink-soft);
+    color: var(--cl-pink-dark);
+
+}
+
+#closet .closet-modal h2 {
+
+    margin: 0 0 12px;
+
+    color: var(--cl-pink-dark);
+
+    font-family: Georgia, serif;
+
+    font-size: 26px;
+
+    text-align: center;
+
+}
+
+#closet .closet-modal p {
+
+    color: var(--cl-muted);
+
+    font-size: 13px;
+
+    text-align: center;
+    line-height: 1.7;
+
+}
+
+#closet .closet-modal-preview {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 180px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    background: var(--cl-pink-soft);
+
+    border-radius: 17px;
+
+}
+
+#closet .closet-modal-preview svg {
+
+    width: 100%;
+    height: 100%;
+
+    max-height: 160px;
+
+}
+
+#closet .closet-modal-input {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin: 12px 0;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+
+    background: var(--cl-cream);
+
+    color: var(--cl-text);
+
+    font-size: 13px;
+
+}
+
+#closet .closet-modal-actions {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+}
+
+#closet .closet-modal-actions .closet-btn {
+
+    flex: 1 0 auto;
+
+}
+
+
+/* =====================================================
+   NOTIFICACIONES
+===================================================== */
+
+#closet .closet-toast-container {
+
+    position: fixed;
+
+    right: 22px;
+    bottom: 22px;
+
+    z-index: 120;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    pointer-events: none;
+
+}
+
+#closet .closet-toast {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    max-width: min(350px, 85vw);
+
+    padding: 14px 18px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 15px;
+
+    background: white;
+
+    color: var(--cl-text);
+
+    font-size: 12px;
+    font-weight: 500;
+
+    box-shadow: var(--cl-shadow-hover);
+
+    animation: closetToastIn .3s ease;
+
+}
+
+#closet .closet-toast.success {
+
+    border-color: #C7E1CE;
+
+}
+
+#closet .closet-toast.error {
+
+    border-color: #E9B7C4;
+
+}
+
+#closet .closet-toast-icon {
+
+    width: 30px;
+    height: 30px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--cl-pink-light);
+
+    color: var(--cl-pink-dark);
+
+}
+
+#closet .closet-toast.success
+.closet-toast-icon {
+
+    background: #EAF5ED;
+    color: var(--cl-green);
+
+}
+
+
+/* =====================================================
+   EFECTOS VISUALES
+===================================================== */
+
+#closet .closet-effects {
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 8;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+}
+
+#closet .closet-heart-particle {
+
+    position: absolute;
+
+    left: var(--x, 50%);
+    bottom: var(--y, 30%);
+
+    color: var(--particle-color, #D9789B);
+
+    font-size: var(--particle-size, 22px);
+
+    animation:
+        closetFloatingHeart 1.8s ease-out forwards;
+
+    animation-delay: var(--delay, 0s);
+
+    opacity: 0;
+
+}
+
+#closet .closet-sparkle {
+
+    position: absolute;
+
+    left: var(--x, 50%);
+    top: var(--y, 50%);
+
+    color: #FFF4CD;
+
+    font-size: var(--particle-size, 25px);
+
+    animation:
+        closetSparkle 1s ease-out forwards;
+
+    animation-delay: var(--delay, 0s);
+
+    opacity: 0;
+
+}
+
+#closet .closet-confetti {
+
+    position: absolute;
+
+    left: var(--x, 50%);
+    top: -20px;
+
+    width: 8px;
+    height: 13px;
+
+    border-radius: 2px;
+
+    background: var(--particle-color, #E99BB9);
+
+    animation:
+        closetConfetti 2s linear forwards;
+
+    animation-delay: var(--delay, 0s);
+
+    opacity: 0;
+
+}
+
+
+/* =====================================================
+   EFECTO DE FOTOGRAFÍA
+===================================================== */
+
+#closet .closet-camera-flash {
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 10;
+
+    background: white;
+
+    pointer-events: none;
+
+    animation: closetCameraFlash .45s ease forwards;
+
+}
+
+
+/* =====================================================
+   MENSAJE ROMÁNTICO
+===================================================== */
+
+#closet .closet-love-note {
+
+    padding: 20px;
+
+    margin-top: 20px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        120deg,
+        #FFF4F8,
+        #FFFAF1
+    );
+
+    text-align: center;
+
+}
+
+#closet .closet-love-note p {
+
+    margin: 0;
+
+    font-family: Georgia, serif;
+
+    color: var(--cl-pink-dark);
+
+    font-size: 16px;
+    font-style: italic;
+
+    line-height: 1.8;
+
+}
+
+#closet .closet-love-note span {
+
+    display: block;
+
+    margin-top: 10px;
+
+    color: var(--cl-muted);
+
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   PANTALLA DE BIENVENIDA
+===================================================== */
+
+#closet .closet-welcome {
+
+    padding: 50px 25px;
+
+    border: 1px solid var(--cl-border);
+    border-radius: 25px;
+
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            #F6D5E5,
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            #EEDCC0,
+            transparent 40%
+        ),
+        #FFF8FB;
+
+    text-align: center;
+
+    position: relative;
+    overflow: hidden;
+
+}
+
+#closet .closet-welcome-logo {
+
+    width: 90px;
+    height: 90px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 0 auto 20px;
+
+    background: linear-gradient(
+        145deg,
+        #F1B5CF,
+        #D9789B
+    );
+
+    color: white;
+
+    border-radius: 28px;
+
+    font-size: 40px;
+
+    box-shadow: var(--cl-shadow-hover);
+
+    animation: closetFloat 3s ease-in-out infinite;
+
+}
+
+#closet .closet-welcome h2 {
+
+    margin: 0 0 10px;
+
+    font-family: Georgia, serif;
+
+    color: var(--cl-pink-dark);
+
+    font-size: clamp(30px, 5vw, 48px);
+
+    font-weight: 500;
+
+}
+
+#closet .closet-welcome p {
+
+    max-width: 440px;
+
+    margin: 0 auto 25px;
+
+    color: var(--cl-muted);
+
+    font-size: 14px;
+    line-height: 1.8;
+
+}
+
+#closet .closet-welcome .closet-btn {
+
+    padding: 15px 35px;
+
+    font-size: 14px;
+
+}
+
+
+/* =====================================================
+   BARRAS DE DESPLAZAMIENTO
+===================================================== */
+
+#closet .closet-item-grid,
+#closet .closet-navigation,
+#closet .closet-sidebar,
+#closet .closet-modal {
+
+    scrollbar-width: thin;
+
+    scrollbar-color:
+        #E6B5CA
+        #FFF5F9;
+
+}
+
+#closet .closet-item-grid::-webkit-scrollbar,
+#closet .closet-navigation::-webkit-scrollbar,
+#closet .closet-sidebar::-webkit-scrollbar,
+#closet .closet-modal::-webkit-scrollbar {
+
+    width: 6px;
+    height: 6px;
+
+}
+
+#closet .closet-item-grid::-webkit-scrollbar-thumb,
+#closet .closet-navigation::-webkit-scrollbar-thumb,
+#closet .closet-sidebar::-webkit-scrollbar-thumb,
+#closet .closet-modal::-webkit-scrollbar-thumb {
+
+    background: #E6B5CA;
+
+    border-radius: 20px;
+
+}
+
+
+/* =====================================================
+   ANIMACIONES
+===================================================== */
+
+@keyframes closetFadeIn {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(7px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+@keyframes closetPopIn {
+
+    from {
+
+        opacity: 0;
+        transform: scale(.92);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: scale(1);
+
+    }
+
+}
+
+@keyframes closetDollAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateX(-50%)
+            translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateX(-50%)
+            translateY(0);
+
+    }
+
+}
+
+@keyframes closetFloatingHeart {
+
+    0% {
+
+        opacity: 0;
+        transform: translateY(0) scale(.5);
+
+    }
+
+    20% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateY(-130px)
+            rotate(15deg)
+            scale(1.3);
+
+    }
+
+}
+
+@keyframes closetSparkle {
+
+    0% {
+
+        opacity: 0;
+        transform: scale(0) rotate(0);
+
+    }
+
+    40% {
+
+        opacity: 1;
+        transform: scale(1.3) rotate(90deg);
+
+    }
+
+    100% {
+
+        opacity: 0;
+        transform: scale(0) rotate(180deg);
+
+    }
+
+}
+
+@keyframes closetConfetti {
+
+    0% {
+
+        opacity: 1;
+        transform: translateY(0) rotate(0);
+
+    }
+
+    100% {
+
+        opacity: 0;
+        transform: translateY(700px) rotate(720deg);
+
+    }
+
+}
+
+@keyframes closetCameraFlash {
+
+    0% {
+
+        opacity: 0;
+
+    }
+
+    20% {
+
+        opacity: .95;
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+    }
+
+}
+
+@keyframes closetToastIn {
+
+    from {
+
+        opacity: 0;
+        transform: translateX(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateX(0);
+
+    }
+
+}
+
+@keyframes closetFloat {
+
+    0%, 100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-7px);
+
+    }
+
+}
+
+
+/* =====================================================
+   DISEÑO RESPONSIVO - COMPUTADORAS PEQUEÑAS
+===================================================== */
+
+@media (max-width: 1200px) {
+
+    #closet .closet-app {
+
+        padding: 15px;
+
+    }
+
+    #closet .closet-layout {
+
+        grid-template-columns:
+            65px
+            minmax(0, 1fr)
+            minmax(220px, 270px);
+
+        gap: 10px;
+
+    }
+
+    #closet .closet-wardrobe {
+
+        padding: 12px;
+
+    }
+
+    #closet .closet-item-grid {
+
+        gap: 7px;
+
+    }
+
+    #closet .closet-category {
+
+        min-height: 58px;
+
+    }
+
+}
+
+
+/* =====================================================
+   DISEÑO RESPONSIVO - TABLETS
+===================================================== */
+
+@media (max-width: 950px) {
+
+    #closet .closet-layout {
+
+        grid-template-columns:
+            65px
+            minmax(0, 1fr);
+
+    }
+
+    #closet .closet-wardrobe {
+
+        grid-column: 1 / -1;
+
+    }
+
+    #closet .closet-item-grid {
+
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+
+        max-height: 450px;
+
+    }
+
+    #closet .closet-stage {
+
+        max-width: 650px;
+
+        margin: 0 auto;
+
+    }
+
+    #closet .closet-header {
+
+        padding: 16px;
+
+    }
+
+    #closet .closet-header-actions {
+
+        justify-content: flex-start;
+
+    }
+
+}
+
+
+/* =====================================================
+   DISEÑO RESPONSIVO - CELULARES
+===================================================== */
+
+@media (max-width: 600px) {
+
+    #closet .closet-app {
+
+        padding: 10px;
+
+        border-radius: 20px;
+
+    }
+
+    #closet .closet-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        padding: 15px;
+
+        border-radius: 18px;
+
+    }
+
+    #closet .closet-logo {
+
+        width: 48px;
+        height: 48px;
+
+        font-size: 24px;
+
+        border-radius: 16px;
+
+    }
+
+    #closet .closet-title {
+
+        font-size: 27px;
+
+    }
+
+    #closet .closet-subtitle {
+
+        font-size: 10px;
+
+        letter-spacing: .8px;
+
+    }
+
+    #closet .closet-navigation {
+
+        gap: 4px;
+
+        padding: 5px;
+
+    }
+
+    #closet .closet-nav-btn {
+
+        padding: 11px 13px;
+
+        font-size: 11px;
+
+    }
+
+    #closet .closet-layout {
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 12px;
+
+    }
+
+    #closet .closet-center {
+
+        order: 0;
+
+        width: 100%;
+
+    }
+
+    #closet .closet-sidebar {
+
+        order: 1;
+
+        width: 100%;
+
+        flex-direction: row;
+
+        overflow-x: auto;
+
+        gap: 5px;
+        padding: 7px;
+
+    }
+
+    #closet .closet-category {
+
+        flex: 0 0 60px;
+
+        min-height: 58px;
+
+    }
+
+    #closet .closet-category svg {
+
+        width: 23px;
+        height: 23px;
+
+    }
+
+    #closet .closet-wardrobe {
+
+        order: 2;
+
+        width: 100%;
+
+        padding: 12px;
+
+    }
+
+    #closet .closet-item-grid {
+
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        max-height: 420px;
+
+    }
+
+    #closet .closet-stage {
+
+        border-width: 3px;
+        border-radius: 18px;
+
+    }
+
+    #closet .closet-stage-label {
+
+        top: 8px;
+        left: 8px;
+
+        padding: 6px 9px;
+
+        font-size: 9px;
+
+    }
+
+    #closet .closet-stage-tools {
+
+        top: 8px;
+        right: 8px;
+
+        gap: 5px;
+
+    }
+
+    #closet .closet-stage-tools .closet-icon-btn {
+
+        width: 32px;
+        height: 32px;
+
+        border-radius: 9px;
+
+    }
+
+    #closet .closet-stage-tools svg {
+
+        width: 16px;
+        height: 16px;
+
+    }
+
+    #closet .closet-character-btn {
+
+        padding: 10px;
+
+        font-size: 11px;
+
+    }
+
+    #closet .closet-dialogue {
+
+        min-height: 90px;
+
+        padding: 12px;
+
+        gap: 9px;
+
+    }
+
+    #closet .closet-dialogue-avatar {
+
+        width: 36px;
+        height: 36px;
+
+    }
+
+    #closet .closet-dialogue-text {
+
+        font-size: 12px;
+
+    }
+
+    #closet .closet-actions .closet-btn {
+
+        font-size: 11px;
+
+        padding: 10px 12px;
+
+    }
+
+    #closet .closet-shop,
+    #closet .closet-scenes,
+    #closet .closet-events,
+    #closet .closet-album {
+
+        padding: 12px;
+
+    }
+
+    #closet .closet-shop-banner {
+
+        padding: 20px;
+
+    }
+
+    #closet .closet-shop-banner h2 {
+
+        font-size: 24px;
+
+    }
+
+    #closet .closet-shop-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+
+    }
+
+    #closet .closet-scene-grid,
+    #closet .closet-event-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    #closet .closet-album-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+    }
+
+    #closet .closet-album-name {
+
+        font-size: 14px;
+
+    }
+
+    #closet .closet-quiz {
+
+        padding: 18px;
+
+    }
+
+    #closet .closet-quiz-question {
+
+        font-size: 17px;
+
+    }
+
+    #closet .closet-modal {
+
+        padding: 22px;
+
+    }
+
+    #closet .closet-toast-container {
+
+        right: 12px;
+        bottom: 12px;
+
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    #closet .closet-item-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+    #closet .closet-character-btn {
+
+        padding: 8px 6px;
+
+    }
+
+}
+
+
+/* =====================================================
+   ACCESIBILIDAD
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #closet *,
+    #closet *::before,
+    #closet *::after {
+
+        animation-duration: .01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: .01ms !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+
+/* =====================================================
+   FIN DE ERICA'S CLOSET CSS
+===================================================== */
+
+/* =====================================================
+   ERICA'S CLOSET
+   ACTUALIZACIÓN DE ROTACIÓN Y PRENDAS
+===================================================== */
+
+
+/* =====================================================
+   ESCENARIO
+===================================================== */
+
+#closet .closet-stage {
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    perspective: 1200px;
+
+}
+
+#closet .closet-stage-background {
+
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+}
+
+#closet .closet-stage-characters {
+
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+
+}
+
+
+/* =====================================================
+   PERSONAJES
+===================================================== */
+
+#closet .closet-doll {
+
+    position: absolute;
+    left: 50%;
+    bottom: 3%;
+
+    transform: translateX(-50%);
+    transform-origin: center center;
+
+    pointer-events: auto;
+    backface-visibility: hidden;
+
+}
+
+#closet .closet-doll .closet-character {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: visible;
+
+    transform-origin: center center;
+
+}
+
+#closet .closet-doll svg {
+
+    shape-rendering: geometricPrecision;
+
+}
+
+
+/* =====================================================
+   MODO PAREJA
+===================================================== */
+
+#closet .closet-stage[data-mode="couple"]
+.closet-doll[data-character="erica"] {
+
+    left: 31.25%;
+    height: 84%;
+
+}
+
+#closet .closet-stage[data-mode="couple"]
+.closet-doll[data-character="erick"] {
+
+    left: 68.75%;
+    height: 90%;
+
+}
+
+
+/* =====================================================
+   VISTA POSTERIOR
+===================================================== */
+
+#closet .closet-character[data-direction="back"]
+.closet-layer-face,
+
+#closet .closet-character[data-direction="back"]
+.closet-layer-makeup,
+
+#closet .closet-character[data-direction="back"]
+.closet-layer-glasses,
+
+#closet .closet-character[data-direction="back"]
+.closet-layer-jewelry,
+
+#closet .closet-character[data-direction="back"]
+.closet-layer-front-hair,
+
+#closet .closet-character[data-direction="back"]
+.closet-layer-back-hair {
+
+    display: none !important;
+
+}
+
+#closet .closet-rear-hair {
+
+    display: inline;
+    opacity: 1;
+    pointer-events: none;
+
+}
+
+
+/* =====================================================
+   CONTROLES DEL ESCENARIO
+===================================================== */
+
+#closet .closet-stage-tools {
+
+    position: absolute;
+    z-index: 15;
+    pointer-events: auto;
+
+}
+
+#closet .closet-stage-tools button {
+
+    pointer-events: auto;
+    touch-action: manipulation;
+
+}
+
+
+/* =====================================================
+   BOTÓN DE ROTACIÓN
+===================================================== */
+
+#closet .closet-rotate-btn {
+
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    padding: 0;
+
+    background: #FFFFFF;
+    color: #B9577E;
+
+    border: 1px solid #EBC5D5;
+    border-radius: 14px;
+
+    box-shadow: 0 4px 12px
+        rgba(185, 87, 126, 0.12);
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease,
+        box-shadow .2s ease,
+        transform .2s ease;
+
+}
+
+#closet .closet-rotate-btn svg {
+
+    width: 22px;
+    height: 22px;
+
+    pointer-events: none;
+
+    transition: transform .35s ease;
+
+}
+
+#closet .closet-rotate-btn:hover {
+
+    background: #F9E4ED;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px
+        rgba(185, 87, 126, 0.18);
+
+}
+
+#closet .closet-rotate-btn:active {
+
+    transform: scale(.92);
+
+}
+
+#closet .closet-rotate-btn.active {
+
+    background: #B9577E;
+    color: #FFFFFF;
+
+    border-color: #B9577E;
+
+}
+
+#closet .closet-rotate-btn.active svg {
+
+    transform: rotate(180deg);
+
+}
+
+#closet .closet-rotate-btn:focus-visible {
+
+    outline: 3px solid #E99BB9;
+    outline-offset: 3px;
+
+}
+
+
+/* =====================================================
+   PRENDAS DEL VESTIDOR
+===================================================== */
+
+#closet .closet-item {
+
+    position: relative;
+
+    cursor: pointer;
+    touch-action: manipulation;
+
+    transition:
+        border-color .2s ease,
+        background .2s ease,
+        box-shadow .2s ease,
+        transform .2s ease;
+
+}
+
+#closet .closet-item:hover {
+
+    transform: translateY(-3px);
+
+    border-color: #E99BB9;
+
+}
+
+#closet .closet-item:active {
+
+    transform: scale(.96);
+
+}
+
+#closet .closet-item.selected,
+
+#closet .closet-item.equipped {
+
+    background: #FFF0F6;
+
+    border: 2px solid #D9789B;
+
+    box-shadow: 0 0 0 3px
+        rgba(217, 120, 155, .12);
+
+}
+
+#closet .closet-item-preview {
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    pointer-events: none;
+
+}
+
+#closet .closet-item-svg {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+
+}
+
+#closet .closet-item-name {
+
+    pointer-events: none;
+
+}
+
+
+/* =====================================================
+   INDICADOR DE PRENDA EQUIPADA
+===================================================== */
+
+#closet .closet-equipped-badge {
+
+    position: absolute;
+
+    top: 7px;
+    right: 7px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 23px;
+    min-height: 23px;
+
+    padding: 4px;
+
+    background: #B9577E;
+    color: #FFFFFF;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    z-index: 4;
+
+    pointer-events: none;
+
+}
+
+
+/* =====================================================
+   EFECTOS VISUALES
+===================================================== */
+
+#closet .closet-effects,
+
+#closet .closet-heart-particle,
+
+#closet .closet-sparkle,
+
+#closet .closet-confetti,
+
+#closet .closet-camera-flash {
+
+    pointer-events: none !important;
+
+}
+
+
+/* =====================================================
+   DISPOSITIVOS MÓVILES
+===================================================== */
+
+@media (max-width: 600px) {
+
+    #closet .closet-rotate-btn {
+
+        width: 36px;
+        height: 36px;
+
+        border-radius: 11px;
+
+    }
+
+    #closet .closet-rotate-btn svg {
+
+        width: 19px;
+        height: 19px;
+
+    }
+
+    #closet .closet-stage-tools {
+
+        gap: 5px;
+
+    }
+
+    #closet .closet-equipped-badge {
+
+        top: 4px;
+        right: 4px;
+
+        min-width: 19px;
+        min-height: 19px;
+
+        font-size: 9px;
+
+    }
+
+}
+
+
+/* =====================================================
+   ACCESIBILIDAD
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #closet .closet-doll,
+
+    #closet .closet-character,
+
+    #closet .closet-rotate-btn,
+
+    #closet .closet-rotate-btn svg,
+
+    #closet .closet-item {
+
+        animation: none !important;
+        transition: none !important;
+
+    }
+
+}
+
+
+/* =====================================================
+   FIN DE LA ACTUALIZACIÓN
+===================================================== */
+/* CORRECCIÓN DE SELECCIÓN DE PRENDAS */
+
+#closet .closet-item {
+    pointer-events: auto !important;
+}
+
+#closet .closet-item-preview {
+    pointer-events: auto !important;
+    cursor: pointer;
+}
+
+#closet .closet-item-preview svg {
+    pointer-events: none;
+}
+
+#closet button[data-action="equip-item"],
+#closet button[data-action="shop-item"] {
+    pointer-events: auto !important;
+    cursor: pointer;
+}

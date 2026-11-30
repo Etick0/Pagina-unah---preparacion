@@ -1007,3 +1007,154 @@
         transition: none !important;
     }
 }
+/* =========================================
+   CHECKPOINT DEL AMOR
+========================================= */
+
+.k-love-progress {
+    background: #fff5f8;
+    border: 1px solid #efd0de;
+    border-radius: 18px;
+    padding: 16px;
+    margin: 15px 0;
+}
+
+.k-love-progress-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #a94c71;
+    font-size: 14px;
+}
+
+.k-love-hearts {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin: 14px 0;
+}
+
+.k-love-hearts span {
+    background: #f1e2e8;
+    color: #d3b4c2;
+    text-align: center;
+    padding: 8px 3px;
+    border-radius: 10px;
+    font-size: 24px;
+    transition: all .3s ease;
+}
+
+.k-love-hearts span.filled {
+    background: #e995b4;
+    color: white;
+    box-shadow: 0 3px 8px #e995b440;
+    animation: k-heart-pop .4s ease;
+}
+
+.k-love-progress small {
+    display: block;
+    text-align: center;
+    color: #997080;
+    font-size: 12px;
+}
+
+.k-checkpoint-banner {
+    background: linear-gradient(
+        120deg,
+        #f9dce9,
+        #fff5f8,
+        #f9dce9
+    );
+
+    border: 1px solid #e9a8c3;
+    color: #a94c71;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+    animation: k-love-glow 2s infinite;
+}
+
+.k-checkpoint-banner strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.k-checkpoint-banner small {
+    font-size: 12px;
+}
+
+.k-infinite-patience {
+    background: #e8f3e5;
+    border: 1px solid #b5d4ac;
+    color: #608451;
+    border-radius: 15px;
+    padding: 14px;
+    margin-top: 15px;
+}
+
+.k-infinite-patience strong {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.k-checkpoint-scene {
+    background: linear-gradient(
+        #f9dce9 0 62%,
+        #e8d5bd 62%
+    );
+}
+
+.k-boyfriend-label {
+    background: #f5e7f0;
+    border-color: #dbb7ce;
+    color: #995879;
+}
+
+.k-love-visit {
+    color: #a94c71;
+    font-weight: bold;
+}
+
+@keyframes k-heart-pop {
+
+    0% {
+        transform: scale(.7);
+    }
+
+    60% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+@keyframes k-love-glow {
+
+    0%, 100% {
+        box-shadow: 0 0 5px #e995b430;
+    }
+
+    50% {
+        box-shadow: 0 0 20px #e995b470;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .k-love-hearts {
+        gap: 4px;
+    }
+
+    .k-love-hearts span {
+        font-size: 19px;
+    }
+
+}

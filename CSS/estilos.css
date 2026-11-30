@@ -951,3 +951,582 @@ footer {
         white-space: nowrap;
     }
 }
+/* =========================================
+   CORRECCIÓN DE ESTILOS PHUMA
+   COMPATIBILIDAD CON SCRIPT.JS
+========================================= */
+
+/* MENÚ DE MATERIAS */
+
+#estudiar .subject-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid var(--borde);
+    border-radius: 17px;
+    box-shadow: var(--sombra);
+}
+
+#estudiar .subject-list button {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 13px 14px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    background: transparent;
+    color: var(--texto);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+#estudiar .subject-list button:hover,
+#estudiar .subject-list button.active {
+    background: var(--rosa-claro);
+    border-color: #efd1dd;
+    color: var(--rosa-oscuro);
+}
+
+#estudiar .subject-list button span,
+#estudiar .subject-list button small {
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+/* CONTENEDOR DE PREGUNTAS */
+
+#estudiar .study-layout {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+#questionArea {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#questionArea h2 {
+    font-family: Georgia, serif;
+    color: var(--texto);
+    font-size: 28px;
+    margin: 0 0 12px;
+}
+
+/* BUSCADOR DE PREGUNTAS */
+
+#questionArea input {
+    width: 100%;
+    padding: 13px 18px;
+    background: white;
+    border: 1px solid var(--borde);
+    border-radius: 30px;
+    color: var(--texto);
+    font-size: 13px;
+    outline: none;
+    margin: 10px 0 18px;
+    transition: .2s ease;
+}
+
+#questionArea input:focus {
+    border-color: var(--rosa);
+    box-shadow: 0 0 0 3px var(--rosa-claro);
+}
+
+#questionArea input::placeholder {
+    color: var(--muted);
+}
+
+/* TARJETAS DE PREGUNTAS */
+
+#questionArea .question-card {
+    background: #fff;
+    border: 1px solid var(--borde);
+    border-radius: 17px;
+    padding: 22px 24px;
+    margin-bottom: 14px;
+    box-shadow: var(--sombra);
+    transition: .2s ease;
+}
+
+#questionArea .question-card:hover {
+    border-color: #e9c2d1;
+}
+
+#questionArea .question-card h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--texto);
+    margin: 12px 0 17px;
+}
+
+#questionArea .question-number {
+    color: var(--rosa-oscuro);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* BOTÓN MOSTRAR RESPUESTA */
+
+#questionArea .question-card button {
+    background: var(--rosa-claro);
+    border: 1px solid #efd1dd;
+    border-radius: 25px;
+    color: var(--rosa-oscuro);
+    padding: 10px 18px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+#questionArea .question-card button:hover {
+    background: var(--rosa-oscuro);
+    border-color: var(--rosa-oscuro);
+    color: white;
+    transform: translateY(-1px);
+}
+
+/* RESPUESTAS */
+
+#questionArea .answer,
+#questionArea .answer-content,
+#questionArea .question-answer {
+    background: #fff5f8;
+    border-left: 3px solid var(--rosa);
+    border-radius: 0 12px 12px 0;
+    padding: 15px 18px;
+    margin-top: 16px;
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   ELEMENTOS QUÍMICOS
+========================================= */
+
+#elementGrid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 15px;
+}
+
+#elementGrid .element-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 145px;
+    background: white;
+    border: 1px solid var(--borde);
+    border-radius: 17px;
+    padding: 20px 12px 16px;
+    box-shadow: var(--sombra);
+    transition: .2s ease;
+}
+
+#elementGrid .element-card:hover {
+    background: var(--rosa-suave);
+    border-color: var(--rosa);
+    transform: translateY(-4px);
+}
+
+/* NÚMERO ATÓMICO */
+
+#elementGrid .element-number,
+#elementGrid .element-card .number {
+    position: absolute;
+    top: 12px;
+    left: 14px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+/* SÍMBOLO QUÍMICO */
+
+#elementGrid .element-symbol,
+#elementGrid .element-card .symbol {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--rosa-oscuro);
+    line-height: 1.2;
+    margin: 12px 0 9px;
+}
+
+/* NOMBRE DEL ELEMENTO */
+
+#elementGrid .element-name,
+#elementGrid .element-card .name {
+    display: block;
+    color: var(--texto);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+#elementGrid > p {
+    grid-column: 1 / -1;
+    padding: 30px;
+    text-align: center;
+    color: var(--muted);
+}
+
+/* =========================================
+   BOTONES DEL SIMULACRO
+========================================= */
+
+#simulacro .btn.primary,
+#simulacro .btn-primary {
+    background: var(--rosa-oscuro);
+    color: white;
+    border: 0;
+    border-radius: 30px;
+    padding: 14px 22px;
+    font-weight: 700;
+    box-shadow: 0 7px 17px #b9577e35;
+    transition: .2s ease;
+}
+
+#simulacro .btn.primary:hover,
+#simulacro .btn-primary:hover {
+    background: #a94c71;
+    transform: translateY(-2px);
+}
+
+#simulacro .btn.secondary {
+    background: var(--beige-claro);
+    color: #927c68;
+    border: 1px solid var(--beige);
+    border-radius: 30px;
+    padding: 13px 20px;
+    font-weight: 700;
+}
+
+#simulacro button:disabled {
+    cursor: default;
+}
+
+/* =========================================
+   PREGUNTAS DEL SIMULACRO
+========================================= */
+
+#quizCard .quiz-header,
+#quizCard .quiz-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+#quizCard .quiz-header span:first-child {
+    background: var(--rosa-claro);
+    color: var(--rosa-oscuro);
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* BARRA DE PROGRESO */
+
+#quizCard .progress-bar,
+#quizCard .progress {
+    height: 9px;
+    background: var(--rosa-claro);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0 28px;
+}
+
+#quizCard .progress-fill,
+#quizCard .progress span {
+    display: block;
+    height: 100%;
+    background: var(--rosa);
+    border-radius: 20px;
+    transition: width .3s ease;
+}
+
+/* PREGUNTA */
+
+#quizCard > h2 {
+    font-family: Georgia, serif;
+    color: var(--texto);
+    font-size: 23px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+/* OPCIONES */
+
+#quizCard .quiz-options,
+#quizCard .options {
+    display: grid;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+#quizCard .quiz-option,
+#quizCard .option {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 18px;
+    border: 1px solid var(--borde);
+    border-radius: 13px;
+    background: #fffafb;
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: left;
+    transition: .2s ease;
+}
+
+#quizCard .quiz-option strong {
+    color: var(--rosa-oscuro);
+}
+
+#quizCard .quiz-option:hover:not(:disabled),
+#quizCard .option:hover:not(:disabled) {
+    background: var(--rosa-claro);
+    border-color: var(--rosa);
+}
+
+/* RESPUESTA CORRECTA */
+
+#quizCard .quiz-option.correct,
+#quizCard .option.correct {
+    background: #edf7ef;
+    border-color: #9ac6a4;
+    color: #467653;
+}
+
+/* RESPUESTA INCORRECTA */
+
+#quizCard .quiz-option.incorrect,
+#quizCard .option.wrong {
+    background: #fff0f0;
+    border-color: #dfa0a0;
+    color: #a74e4e;
+}
+
+/* =========================================
+   EXPLICACIONES DEL SIMULACRO
+========================================= */
+
+#quizCard .feedback {
+    padding: 17px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+#quizCard .feedback p {
+    margin: 8px 0 0;
+}
+
+#quizCard .feedback.correct {
+    background: #edf7ef;
+    border: 1px solid #b9d9c0;
+    color: #467653;
+}
+
+#quizCard .feedback.incorrect {
+    background: #fff0f0;
+    border: 1px solid #eac1c1;
+    color: #a74e4e;
+}
+
+/* =========================================
+   RESULTADOS DEL SIMULACRO
+========================================= */
+
+#quizCard .quiz-results {
+    text-align: center;
+    padding: 20px 5px;
+}
+
+#quizCard .quiz-results h2 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+}
+
+#quizCard .result-score {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    color: var(--rosa-oscuro);
+    margin: 20px 0;
+}
+
+#quizCard .quiz-results h3 {
+    color: var(--rosa-oscuro);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+#quizCard .result-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 25px 0;
+}
+
+#quizCard .result-details p {
+    background: var(--rosa-suave);
+    border: 1px solid var(--borde);
+    border-radius: 13px;
+    padding: 17px 10px;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#quizCard .quiz-results .btn {
+    margin: 5px;
+}
+
+#quizCard #mistakesArea {
+    margin-top: 25px;
+    display: grid;
+    gap: 14px;
+    text-align: left;
+}
+
+#quizCard #mistakesArea .question-card {
+    box-shadow: none;
+    background: #fffafb;
+}
+
+#quizCard #mistakesArea p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+#estudiar button:focus-visible,
+#elementos input:focus-visible,
+#simulacro button:focus-visible {
+    outline: 2px solid var(--rosa);
+    outline-offset: 3px;
+}
+
+#estudiar [hidden],
+#simulacro [hidden] {
+    display: none !important;
+}
+
+/* =========================================
+   ADAPTACIÓN A TABLETS Y CELULARES
+========================================= */
+
+@media (max-width: 900px) {
+
+    #estudiar .study-layout {
+        grid-template-columns: 210px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    #elementGrid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    #estudiar .study-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #estudiar .subject-list {
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    #estudiar .subject-list button {
+        flex: 0 0 auto;
+        width: auto;
+        min-width: 135px;
+        white-space: nowrap;
+        background: var(--rosa-suave);
+    }
+
+    #questionArea .question-card {
+        padding: 18px;
+    }
+
+    #questionArea .question-card h3 {
+        font-size: 17px;
+    }
+
+    #elementGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    #elementGrid .element-card {
+        min-height: 125px;
+    }
+
+    #elementGrid .element-symbol {
+        font-size: 32px;
+    }
+
+    #quizCard > h2 {
+        font-size: 20px;
+    }
+
+    #quizCard .quiz-option {
+        font-size: 13px;
+        padding: 13px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    #elementGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #questionArea h2 {
+        font-size: 24px;
+    }
+
+    #quizCard .result-details {
+        grid-template-columns: 1fr;
+    }
+
+    #quizCard .quiz-results .btn {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+}

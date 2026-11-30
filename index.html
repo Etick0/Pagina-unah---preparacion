@@ -1,196 +1,781 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
     <meta name="theme-color" content="#d9789b">
 
     <title>PHUMA UNAH | Preparación</title>
 
+    <!-- ESTILOS PRINCIPALES -->
+
     <link rel="stylesheet" href="CSS/estilos.css">
+
+    <!-- ESTILOS DE LOS JUEGOS -->
+
     <link rel="stylesheet" href="CSS/kitchen.css">
+
+    <link rel="stylesheet" href="CSS/closet.css">
+
+    <link rel="stylesheet" href="CSS/closet-animations.css">
+
+    <!-- ESTILOS DEL SELECTOR DE JUEGOS -->
+
+    <style>
+
+        .games-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+
+            gap: 24px;
+
+            margin: 30px 0;
+
+        }
+
+        .game-card {
+
+            background: #ffffff;
+
+            border: 1px solid #f0e3e8;
+
+            border-radius: 24px;
+
+            overflow: hidden;
+
+            box-shadow: 0 12px 35px rgba(130,75,97,.09);
+
+            transition: transform .25s, box-shadow .25s;
+
+        }
+
+        .game-card:hover {
+
+            transform: translateY(-5px);
+
+            box-shadow: 0 18px 40px rgba(130,75,97,.15);
+
+        }
+
+        .game-cover {
+
+            height: 230px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+        .game-cover.kitchen-cover {
+
+            background: linear-gradient(
+                135deg,
+                #f9e8ef,
+                #e9dccb
+            );
+
+        }
+
+        .game-cover.closet-cover {
+
+            background: linear-gradient(
+                135deg,
+                #fff4f7,
+                #efb8cd
+            );
+
+        }
+
+        .game-cover svg {
+
+            width: 210px;
+
+            height: 190px;
+
+            filter: drop-shadow(
+                0 10px 12px rgba(130,75,97,.12)
+            );
+
+        }
+
+        .game-decoration {
+
+            position: absolute;
+
+            color: white;
+
+            font-size: 30px;
+
+            pointer-events: none;
+
+        }
+
+        .game-decoration.one {
+
+            top: 25px;
+
+            left: 30px;
+
+        }
+
+        .game-decoration.two {
+
+            bottom: 25px;
+
+            right: 30px;
+
+        }
+
+        .game-card-content {
+
+            padding: 26px;
+
+        }
+
+        .game-card-content h2 {
+
+            color: #493b40;
+
+            margin: 10px 0;
+
+            font-size: 25px;
+
+        }
+
+        .game-card-content p {
+
+            color: #8c7b82;
+
+            line-height: 1.7;
+
+            min-height: 80px;
+
+        }
+
+        .game-tag {
+
+            display: inline-block;
+
+            background: #f9e8ef;
+
+            color: #b9577e;
+
+            padding: 7px 13px;
+
+            border-radius: 20px;
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 1px;
+
+        }
+
+        .game-play {
+
+            width: 100%;
+
+            margin-top: 15px;
+
+            justify-content: center;
+
+        }
+
+        .game-back {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            border: 1px solid #f0e3e8;
+
+            background: #ffffff;
+
+            color: #b9577e;
+
+            padding: 12px 18px;
+
+            border-radius: 12px;
+
+            cursor: pointer;
+
+            font: inherit;
+
+            font-weight: 600;
+
+            margin-bottom: 22px;
+
+            transition: background .2s;
+
+        }
+
+        .game-back:hover {
+
+            background: #f9e8ef;
+
+        }
+
+        .games-note {
+
+            text-align: center;
+
+            color: #8c7b82;
+
+            padding: 20px;
+
+            line-height: 1.8;
+
+        }
+
+        .games-note strong {
+
+            color: #b9577e;
+
+        }
+
+        #gameSelection[hidden],
+
+        #kitchenPanel[hidden] {
+
+            display: none !important;
+
+        }
+
+        #closet {
+
+            width: 100%;
+
+            min-width: 0;
+
+        }
+
+        @media (max-width: 700px) {
+
+            .games-grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 18px;
+
+            }
+
+            .game-cover {
+
+                height: 190px;
+
+            }
+
+            .game-card-content {
+
+                padding: 20px;
+
+            }
+
+            .game-card-content p {
+
+                min-height: auto;
+
+            }
+
+        }
+
+    </style>
+
 </head>
+
 <body>
 
+    <!-- =========================================
+         BARRA DE NAVEGACIÓN
+    ========================================== -->
+
     <header class="topbar">
+
         <a class="brand" href="#" data-view="inicio">
+
             <span class="brand-mark">P</span>
+
             <span>
+
                 PHUMA<span class="brand-light"> UNAH</span>
+
                 <small>Tu espacio de preparación</small>
+
             </span>
+
         </a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Abrir menú">
+
+            ☰
+
+        </button>
 
         <nav id="mainNav">
-            <button class="nav-link active" data-view="inicio">Inicio</button>
-            <button class="nav-link" data-view="estudiar">Estudiar</button>
-            <button class="nav-link" data-view="elementos">Elementos químicos</button>
-            <button class="nav-link" data-view="simulacro">Simulacro</button>
-            <button class="nav-link" data-view="juegos">Juegos</button>
+
+            <button class="nav-link active"
+                    data-view="inicio">
+
+                Inicio
+
+            </button>
+
+            <button class="nav-link"
+                    data-view="estudiar">
+
+                Estudiar
+
+            </button>
+
+            <button class="nav-link"
+                    data-view="elementos">
+
+                Elementos químicos
+
+            </button>
+
+            <button class="nav-link"
+                    data-view="simulacro">
+
+                Simulacro
+
+            </button>
+
+            <button class="nav-link"
+                    data-view="juegos">
+
+                Juegos
+
+            </button>
+
         </nav>
+
     </header>
+
 
     <main class="container">
 
-        <!-- INICIO -->
+        <!-- =====================================
+             INICIO
+        ====================================== -->
 
         <section class="view active" id="inicio">
+
             <div class="hero">
+
                 <div class="hero-copy">
-                    <span class="eyebrow">PREPÁRATE A TU RITMO</span>
 
-                    <h1>¡Tu próxima meta<br><em>comienza aquí!</em></h1>
+                    <span class="eyebrow">
 
-                    <p>Un espacio para repasar, aprender y practicar para la Prueba PHUMA de la UNAH.</p>
+                        PREPÁRATE A TU RITMO
 
-                    <button class="btn btn-primary" data-go="estudiar">
-                        Comenzar a estudiar <span>→</span>
+                    </span>
+
+                    <h1>
+
+                        ¡Tu próxima meta<br>
+
+                        <em>comienza aquí!</em>
+
+                    </h1>
+
+                    <p>
+
+                        Un espacio para repasar, aprender
+                        y practicar para la Prueba PHUMA
+                        de la UNAH.
+
+                    </p>
+
+                    <button class="btn btn-primary"
+                            data-go="estudiar">
+
+                        Comenzar a estudiar
+
+                        <span>→</span>
+
                     </button>
+
                 </div>
 
                 <div class="hero-art" aria-hidden="true">
+
                     <div class="art-circle circle-one"></div>
+
                     <div class="art-circle circle-two"></div>
+
                     <div class="book-emoji">📚</div>
+
                     <span class="sparkle s1">✦</span>
+
                     <span class="sparkle s2">✧</span>
 
                     <div class="art-note">
+
                         Paso a paso<br>
+
                         <b>¡Tú puedes amor, confío en ti!</b>
+
                     </div>
+
                 </div>
+
             </div>
+
 
             <div class="section-heading">
+
                 <div>
-                    <span class="eyebrow">TU ESPACIO DE ESTUDIO</span>
+
+                    <span class="eyebrow">
+
+                        TU ESPACIO DE ESTUDIO
+
+                    </span>
+
                     <h2>¿Qué quieres hacer hoy?</h2>
+
                 </div>
 
-                <span class="soft-pill">Material ampliado</span>
+                <span class="soft-pill">
+
+                    Material ampliado
+
+                </span>
+
             </div>
+
 
             <div class="feature-grid">
 
-                <button class="feature-card" data-go="estudiar">
-                    <span class="feature-icon pink-icon">✎</span>
-                    <span class="feature-title">Repasar preguntas</span>
-                    <span class="feature-desc">Lee las preguntas y descubre sus respuestas.</span>
-                    <span class="card-arrow">Explorar →</span>
+                <button class="feature-card"
+                        data-go="estudiar">
+
+                    <span class="feature-icon pink-icon">
+
+                        ✎
+
+                    </span>
+
+                    <span class="feature-title">
+
+                        Repasar preguntas
+
+                    </span>
+
+                    <span class="feature-desc">
+
+                        Lee las preguntas y descubre
+                        sus respuestas.
+
+                    </span>
+
+                    <span class="card-arrow">
+
+                        Explorar →
+
+                    </span>
+
                 </button>
 
-                <button class="feature-card" data-go="elementos">
-                    <span class="feature-icon beige-icon">⚗</span>
-                    <span class="feature-title">Elementos químicos</span>
-                    <span class="feature-desc">Practica los nombres y símbolos de los elementos.</span>
-                    <span class="card-arrow">Explorar →</span>
+
+                <button class="feature-card"
+                        data-go="elementos">
+
+                    <span class="feature-icon beige-icon">
+
+                        ⚗
+
+                    </span>
+
+                    <span class="feature-title">
+
+                        Elementos químicos
+
+                    </span>
+
+                    <span class="feature-desc">
+
+                        Practica los nombres y símbolos
+                        de los elementos.
+
+                    </span>
+
+                    <span class="card-arrow">
+
+                        Explorar →
+
+                    </span>
+
                 </button>
 
-                <button class="feature-card" data-go="simulacro">
-                    <span class="feature-icon white-icon">✓</span>
-                    <span class="feature-title">Hacer un simulacro</span>
-                    <span class="feature-desc">Responde preguntas aleatorias y revisa tu resultado.</span>
-                    <span class="card-arrow">Comenzar →</span>
+
+                <button class="feature-card"
+                        data-go="simulacro">
+
+                    <span class="feature-icon white-icon">
+
+                        ✓
+
+                    </span>
+
+                    <span class="feature-title">
+
+                        Hacer un simulacro
+
+                    </span>
+
+                    <span class="feature-desc">
+
+                        Responde preguntas aleatorias
+                        y revisa tu resultado.
+
+                    </span>
+
+                    <span class="card-arrow">
+
+                        Comenzar →
+
+                    </span>
+
                 </button>
 
             </div>
 
-            <button class="btn btn-primary" data-go="juegos" style="margin-top:22px">
-                🍳 Zona de juegos →
+
+            <button class="btn btn-primary"
+                    data-go="juegos"
+                    style="margin-top:22px">
+
+                ♡ Zona de juegos →
+
             </button>
 
+
             <div class="welcome-strip">
+
                 <span>🌷</span>
+
                 <p>
-                    <b>Mateo 11:28</b><br>
-                    Vamos amor, tú puedes, tú serás mi doctora, así que con calma y un pasito a la vez.
+
+                    <b>Mateo 11:28</b>
+
+                    <br>
+
+                    Vamos amor, tú puedes, tú serás mi
+                    doctora, así que con calma y un
+                    pasito a la vez.
+
                 </p>
+
             </div>
+
         </section>
 
-        <!-- MATERIAL DE ESTUDIO -->
+
+        <!-- =====================================
+             PREGUNTAS Y RESPUESTAS
+        ====================================== -->
 
         <section class="view" id="estudiar">
 
             <div class="page-heading">
-                <span class="eyebrow">MATERIAL DE ESTUDIO</span>
+
+                <span class="eyebrow">
+
+                    MATERIAL DE ESTUDIO
+
+                </span>
+
                 <h1>Preguntas y respuestas</h1>
-                <p>Preguntas organizadas por materia para preparar la PHUMA.</p>
+
+                <p>
+
+                    Preguntas organizadas por materia
+                    para preparar la PHUMA.
+
+                </p>
+
             </div>
 
             <div class="study-layout">
 
                 <aside class="subject-list">
 
-                    <button class="subject active" data-subject="Historia de Honduras">
-                        Historia de Honduras <span>6</span>
+                    <button class="subject active"
+                            data-subject="Historia de Honduras">
+
+                        Historia de Honduras
+
+                        <span>6</span>
+
                     </button>
 
-                    <button class="subject" data-subject="Historia Universal">
-                        Historia Universal <span>1</span>
+                    <button class="subject"
+                            data-subject="Historia Universal">
+
+                        Historia Universal
+
+                        <span>1</span>
+
                     </button>
 
-                    <button class="subject" data-subject="Geografía">
-                        Geografía <span>1</span>
+                    <button class="subject"
+                            data-subject="Geografía">
+
+                        Geografía
+
+                        <span>1</span>
+
                     </button>
 
-                    <button class="subject" data-subject="Educación Cívica">
-                        Educación Cívica <span>2</span>
+                    <button class="subject"
+                            data-subject="Educación Cívica">
+
+                        Educación Cívica
+
+                        <span>2</span>
+
                     </button>
 
-                    <button class="subject" data-subject="Sociología">
-                        Sociología <span>1</span>
+                    <button class="subject"
+                            data-subject="Sociología">
+
+                        Sociología
+
+                        <span>1</span>
+
                     </button>
 
-                    <button class="subject" data-subject="Filosofía">
-                        Filosofía <span>1</span>
+                    <button class="subject"
+                            data-subject="Filosofía">
+
+                        Filosofía
+
+                        <span>1</span>
+
                     </button>
 
-                    <button class="subject" data-subject="Antropología">
-                        Antropología <span>1</span>
+                    <button class="subject"
+                            data-subject="Antropología">
+
+                        Antropología
+
+                        <span>1</span>
+
                     </button>
 
-                    <button class="subject" data-subject="Días relevantes de Honduras">
-                        Días relevantes de Honduras <span>30</span>
+                    <button class="subject"
+                            data-subject="Días relevantes de Honduras">
+
+                        Días relevantes de Honduras
+
+                        <span>30</span>
+
                     </button>
 
                 </aside>
 
-                <div class="question-area" id="questionArea"></div>
+                <div class="question-area"
+                     id="questionArea">
+
+                </div>
 
             </div>
+
         </section>
 
-        <!-- ELEMENTOS QUÍMICOS -->
+
+        <!-- =====================================
+             ELEMENTOS QUÍMICOS
+        ====================================== -->
 
         <section class="view" id="elementos">
 
             <div class="page-heading">
-                <span class="eyebrow">REPASO DE QUÍMICA</span>
+
+                <span class="eyebrow">
+
+                    REPASO DE QUÍMICA
+
+                </span>
+
                 <h1>Elementos químicos</h1>
-                <p>Aprende los nombres y símbolos incluidos en la tabla que compartiste.</p>
+
+                <p>
+
+                    Aprende los nombres y símbolos
+                    incluidos en la tabla que compartiste.
+
+                </p>
+
             </div>
 
             <div class="element-tools">
-                <input id="elementSearch" type="search" placeholder="Buscar elemento o símbolo...">
-                <span id="elementCount">40 elementos</span>
+
+                <input id="elementSearch"
+                       type="search"
+                       placeholder="Buscar elemento o símbolo...">
+
+                <span id="elementCount">
+
+                    40 elementos
+
+                </span>
+
             </div>
 
-            <div class="element-grid" id="elementGrid"></div>
+            <div class="element-grid"
+                 id="elementGrid">
+
+            </div>
 
         </section>
 
-        <!-- SIMULACRO -->
+
+        <!-- =====================================
+             SIMULACRO
+        ====================================== -->
 
         <section class="view" id="simulacro">
 
             <div class="page-heading">
-                <span class="eyebrow">PON A PRUEBA LO QUE SABES</span>
+
+                <span class="eyebrow">
+
+                    PON A PRUEBA LO QUE SABES
+
+                </span>
+
                 <h1>Mini simulacro</h1>
-                <p>Una práctica corta con preguntas de los documentos disponibles.</p>
+
+                <p>
+
+                    Una práctica corta con preguntas
+                    de los documentos disponibles.
+
+                </p>
+
             </div>
 
             <div class="quiz-card" id="quizCard">
@@ -201,66 +786,717 @@
 
                     <h2>¿Lista para practicar?</h2>
 
-                    <p>Elige cuántas preguntas quieres responder. Al terminar podrás revisar tu resultado.</p>
+                    <p>
+
+                        Elige cuántas preguntas quieres
+                        responder. Al terminar podrás
+                        revisar tu resultado.
+
+                    </p>
 
                     <div class="quiz-count">
 
-                        <label for="quizCount">Cantidad de preguntas</label>
+                        <label for="quizCount">
+
+                            Cantidad de preguntas
+
+                        </label>
 
                         <select id="quizCount">
-                            <option value="5">5 preguntas</option>
-                            <option value="10">10 preguntas</option>
-                            <option value="25">25 preguntas</option>
-                            <option value="50">50 preguntas</option>
-                            <option value="100">100 preguntas</option>
-                            <option value="all">Todas las preguntas</option>
+
+                            <option value="5">
+
+                                5 preguntas
+
+                            </option>
+
+                            <option value="10">
+
+                                10 preguntas
+
+                            </option>
+
+                            <option value="25">
+
+                                25 preguntas
+
+                            </option>
+
+                            <option value="50">
+
+                                50 preguntas
+
+                            </option>
+
+                            <option value="100">
+
+                                100 preguntas
+
+                            </option>
+
+                            <option value="all">
+
+                                Todas las preguntas
+
+                            </option>
+
                         </select>
 
                     </div>
 
-                    <button class="btn btn-primary" id="startQuiz">
-                        Iniciar simulacro <span>→</span>
+                    <button class="btn btn-primary"
+                            id="startQuiz">
+
+                        Iniciar simulacro
+
+                        <span>→</span>
+
                     </button>
 
                 </div>
+
             </div>
+
         </section>
 
-        <!-- ZONA DE JUEGOS -->
+
+        <!-- =====================================
+             ZONA DE JUEGOS
+        ====================================== -->
 
         <section class="view" id="juegos">
 
-            <div class="page-heading">
+            <!-- SELECTOR DE JUEGOS -->
 
-                <span class="eyebrow">
-                    UN DESCANSO PARA MI FUTURA DOCTORA
-                </span>
+            <div id="gameSelection">
 
-                <h1>Zona de juegos ♡</h1>
+                <div class="page-heading">
 
-                <p>Cocina, diviértete y aprende a tu ritmo.</p>
+                    <span class="eyebrow">
+
+                        UN DESCANSO PARA MI FUTURA DOCTORA
+
+                    </span>
+
+                    <h1>Zona de juegos ♡</h1>
+
+                    <p>
+
+                        Porque también mereces descansar,
+                        divertirte y disfrutar mientras
+                        persigues tus sueños.
+
+                    </p>
+
+                </div>
+
+
+                <div class="games-grid">
+
+                    <!-- ERICA'S KITCHEN -->
+
+                    <article class="game-card">
+
+                        <div class="game-cover kitchen-cover">
+
+                            <span class="game-decoration one">
+
+                                ✦
+
+                            </span>
+
+                            <span class="game-decoration two">
+
+                                ♡
+
+                            </span>
+
+                            <svg viewBox="0 0 240 220"
+                                 aria-hidden="true">
+
+                                <ellipse cx="120"
+                                         cy="197"
+                                         rx="95"
+                                         ry="13"
+                                         fill="#d6b6a5"
+                                         opacity=".35"/>
+
+                                <rect x="25"
+                                      y="85"
+                                      width="190"
+                                      height="110"
+                                      rx="15"
+                                      fill="#fff8ed"/>
+
+                                <rect x="37"
+                                      y="103"
+                                      width="100"
+                                      height="80"
+                                      rx="10"
+                                      fill="#d9789b"/>
+
+                                <rect x="49"
+                                      y="116"
+                                      width="76"
+                                      height="53"
+                                      rx="7"
+                                      fill="#71515e"/>
+
+                                <rect x="57"
+                                      y="109"
+                                      width="60"
+                                      height="5"
+                                      rx="2"
+                                      fill="#fff4f7"/>
+
+                                <rect x="148"
+                                      y="103"
+                                      width="54"
+                                      height="80"
+                                      rx="7"
+                                      fill="#e9dccb"/>
+
+                                <rect x="157"
+                                      y="120"
+                                      width="5"
+                                      height="30"
+                                      rx="2"
+                                      fill="#b79782"/>
+
+                                <rect x="18"
+                                      y="78"
+                                      width="204"
+                                      height="15"
+                                      rx="6"
+                                      fill="#b9577e"/>
+
+                                <ellipse cx="85"
+                                         cy="75"
+                                         rx="46"
+                                         ry="8"
+                                         fill="#7d5365"/>
+
+                                <path d="M45 74 L51 45
+                                         Q85 32 119 45
+                                         L125 74 Z"
+                                      fill="#d9789b"/>
+
+                                <path d="M46 46
+                                         Q85 29 124 46"
+                                      stroke="#b9577e"
+                                      stroke-width="6"
+                                      fill="none"/>
+
+                                <path d="M124 56 H165"
+                                      stroke="#b9577e"
+                                      stroke-width="9"
+                                      stroke-linecap="round"/>
+
+                                <path d="M70 30
+                                         Q60 20 70 8
+                                         M90 28
+                                         Q80 17 90 5
+                                         M108 30
+                                         Q98 20 108 8"
+                                      stroke="#ffffff"
+                                      stroke-width="5"
+                                      stroke-linecap="round"
+                                      fill="none"/>
+
+                                <circle cx="184"
+                                        cy="65"
+                                        r="14"
+                                        fill="#c9a46e"/>
+
+                                <path d="M176 65 H192
+                                         M184 57 V73"
+                                      stroke="#fff8ed"
+                                      stroke-width="3"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div class="game-card-content">
+
+                            <span class="game-tag">
+
+                                COCINA Y APRENDIZAJE
+
+                            </span>
+
+                            <h2>Erica's Kitchen ♡</h2>
+
+                            <p>
+
+                                Conviértete en una gran chef,
+                                prepara pedidos, atiende
+                                clientes y desbloquea nuevos
+                                restaurantes mientras estudias.
+
+                            </p>
+
+                            <button class="btn btn-primary game-play"
+                                    id="openKitchen">
+
+                                Jugar a cocinar →
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ERICA'S CLOSET -->
+
+                    <article class="game-card">
+
+                        <div class="game-cover closet-cover">
+
+                            <span class="game-decoration one">
+
+                                ♡
+
+                            </span>
+
+                            <span class="game-decoration two">
+
+                                ✦
+
+                            </span>
+
+                            <svg viewBox="0 0 240 220"
+                                 aria-hidden="true">
+
+                                <ellipse cx="120"
+                                         cy="202"
+                                         rx="92"
+                                         ry="10"
+                                         fill="#c58da3"
+                                         opacity=".25"/>
+
+                                <rect x="35"
+                                      y="12"
+                                      width="170"
+                                      height="185"
+                                      rx="12"
+                                      fill="#c6a58c"/>
+
+                                <rect x="43"
+                                      y="20"
+                                      width="154"
+                                      height="169"
+                                      rx="7"
+                                      fill="#fff8ee"/>
+
+                                <rect x="50"
+                                      y="34"
+                                      width="140"
+                                      height="5"
+                                      rx="2"
+                                      fill="#b79782"/>
+
+                                <path d="M108 36
+                                         Q103 18 114 21
+                                         Q127 25 116 34
+                                         L76 56
+                                         H155
+                                         L116 34"
+                                      fill="none"
+                                      stroke="#b79782"
+                                      stroke-width="3"
+                                      stroke-linecap="round"
+                                      stroke-linejoin="round"/>
+
+                                <path d="M83 49
+                                         L99 56
+                                         Q115 72 131 56
+                                         L147 49
+                                         L161 72
+                                         L145 84
+                                         L136 72
+                                         L130 103
+                                         L165 169
+                                         Q115 188 65 169
+                                         L100 103
+                                         L94 72
+                                         L85 84
+                                         L69 72 Z"
+                                      fill="#d9789b"/>
+
+                                <path d="M100 103 H130"
+                                      stroke="#b9577e"
+                                      stroke-width="6"/>
+
+                                <path d="M106 110 L90 167
+                                         M123 110 L140 167"
+                                      stroke="#f5b9d0"
+                                      stroke-width="3"
+                                      fill="none"/>
+
+                                <path d="M115 91
+                                         C100 80 100 71 108 72
+                                         Q115 72 115 78
+                                         Q122 66 128 75
+                                         Q133 82 115 91"
+                                      fill="#fff4f7"/>
+
+                                <path d="M177 51
+                                         L181 62
+                                         L192 66
+                                         L181 70
+                                         L177 81
+                                         L173 70
+                                         L162 66
+                                         L173 62 Z"
+                                      fill="#c9a46e"/>
+
+                                <path d="M56 109
+                                         L59 116
+                                         L66 119
+                                         L59 122
+                                         L56 129
+                                         L53 122
+                                         L46 119
+                                         L53 116 Z"
+                                      fill="#d7b57c"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div class="game-card-content">
+
+                            <span class="game-tag">
+
+                                MODA Y NUESTRO FUTURO
+
+                            </span>
+
+                            <h2>Erica's Closet ♡</h2>
+
+                            <p>
+
+                                Crea tus conjuntos favoritos,
+                                cambia nuestros estilos,
+                                descubre nuevos escenarios
+                                y guarda nuestros recuerdos.
+
+                            </p>
+
+                            <button class="btn btn-primary game-play"
+                                    id="openCloset">
+
+                                Entrar al vestidor →
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="games-note">
+
+                    <strong>Un pequeño regalo para ti ♡</strong>
+
+                    <p>
+
+                        No todo tiene que ser estudiar,
+                        mi niña hermosa. También quiero
+                        que te diviertas.
+
+                    </p>
+
+                </div>
 
             </div>
 
-            <div id="kitchen"></div>
+
+            <!-- CONTENEDOR DEL JUEGO DE COCINA -->
+
+            <div id="kitchenPanel" hidden>
+
+                <button class="game-back"
+                        id="backFromKitchen">
+
+                    ← Volver a los juegos
+
+                </button>
+
+                <div id="kitchen"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ERICA'S CLOSET
+        ====================================== -->
+
+        <section class="view" id="vestidor">
+
+            <button class="game-back"
+                    id="backFromCloset">
+
+                ← Volver a los juegos
+
+            </button>
+
+            <div id="closet"></div>
 
         </section>
 
     </main>
 
-    <!-- PIE DE PÁGINA -->
+
+    <!-- =========================================
+         PIE DE PÁGINA
+    ========================================== -->
 
     <footer>
+
         <span class="footer-mark">P</span>
-        <span>PHUMA UNAH · Página de prueba</span>
-        <span>Hecho para aprender con calma ♡</span>
+
+        <span>
+
+            PHUMA UNAH · Página de preparación
+
+        </span>
+
+        <span>
+
+            Hecho para aprender con calma ♡
+
+        </span>
+
     </footer>
 
-    <!-- JAVASCRIPT -->
+
+    <!-- =========================================
+         JAVASCRIPT PRINCIPAL
+    ========================================== -->
 
     <script src="JS/script.js"></script>
+
+
+    <!-- =========================================
+         ERICA'S KITCHEN
+    ========================================== -->
+
     <script src="JS/kitchen-food.js"></script>
+
     <script src="JS/kitchen-characters.js"></script>
+
+    <script src="JS/kitchen-checkpoint.js"></script>
+
     <script src="JS/kitchen.js"></script>
+
+
+    <!-- =========================================
+         ERICA'S CLOSET
+    ========================================== -->
+
+    <script src="JS/closet-character.js"></script>
+
+    <script src="JS/closet-items.js"></script>
+
+    <script src="JS/closet-scenes.js"></script>
+
+    <script src="JS/closet-dialogues.js"></script>
+
+    <script src="JS/closet.js"></script>
+
+    <script src="JS/closet-animations.js"></script>
+
+
+    <!-- =========================================
+         NAVEGACIÓN ENTRE LOS JUEGOS
+    ========================================== -->
+
+    <script>
+
+        (() => {
+
+            const selection = document.getElementById(
+                "gameSelection"
+            );
+
+            const kitchenPanel = document.getElementById(
+                "kitchenPanel"
+            );
+
+            const gamesView = document.getElementById(
+                "juegos"
+            );
+
+            const closetView = document.getElementById(
+                "vestidor"
+            );
+
+            const gamesNav = document.querySelector(
+                '.nav-link[data-view="juegos"]'
+            );
+
+            function scrollTop() {
+
+                window.scrollTo({
+
+                    top: 0,
+
+                    behavior: "smooth"
+
+                });
+
+            }
+
+            function showGamesMenu() {
+
+                selection.hidden = false;
+
+                kitchenPanel.hidden = true;
+
+                if (gamesNav) {
+
+                    gamesNav.click();
+
+                }
+
+                scrollTop();
+
+            }
+
+            function openKitchen() {
+
+                selection.hidden = true;
+
+                kitchenPanel.hidden = false;
+
+                scrollTop();
+
+            }
+
+            function openCloset() {
+
+                document.querySelectorAll(
+                    ".view"
+                ).forEach(view => {
+
+                    view.classList.remove("active");
+
+                });
+
+                closetView.classList.add("active");
+
+                document.querySelectorAll(
+                    ".nav-link"
+                ).forEach(button => {
+
+                    button.classList.remove("active");
+
+                });
+
+                if (gamesNav) {
+
+                    gamesNav.classList.add("active");
+
+                }
+
+                if (window.ClosetGame) {
+
+                    window.ClosetGame.refresh();
+
+                }
+
+                scrollTop();
+
+            }
+
+            document.getElementById(
+                "openKitchen"
+            ).addEventListener(
+
+                "click",
+
+                openKitchen
+
+            );
+
+            document.getElementById(
+                "openCloset"
+            ).addEventListener(
+
+                "click",
+
+                openCloset
+
+            );
+
+            document.getElementById(
+                "backFromKitchen"
+            ).addEventListener(
+
+                "click",
+
+                showGamesMenu
+
+            );
+
+            document.getElementById(
+                "backFromCloset"
+            ).addEventListener(
+
+                "click",
+
+                showGamesMenu
+
+            );
+
+            if (gamesNav) {
+
+                gamesNav.addEventListener(
+
+                    "click",
+
+                    () => {
+
+                        selection.hidden = false;
+
+                        kitchenPanel.hidden = true;
+
+                    }
+
+                );
+
+            }
+
+            document.querySelectorAll(
+                '[data-go="juegos"]'
+            ).forEach(button => {
+
+                button.addEventListener(
+
+                    "click",
+
+                    () => {
+
+                        selection.hidden = false;
+
+                        kitchenPanel.hidden = true;
+
+                    }
+
+                );
+
+            });
+
+        })();
+
+    </script>
+
 </body>
+
 </html>
